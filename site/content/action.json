@@ -1,0 +1,1045 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "action.about",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet our team",
+        "target": {
+          "to": "page",
+          "page": "about"
+        }
+      }
+    },
+    {
+      "id": "action.book",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/contact.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Online booking",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/"
+        }
+      }
+    },
+    {
+      "id": "action.book-angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/angieblandford.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book with Angie",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/1"
+        }
+      }
+    },
+    {
+      "id": "action.book-consultation",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Schedule a complimentary consultation",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/"
+        }
+      }
+    },
+    {
+      "id": "action.book-danielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/daniellekirshenbaum.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book with Danielle",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/6"
+        }
+      }
+    },
+    {
+      "id": "action.book-natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/natashasudenis.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book with Natasha",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/11"
+        }
+      }
+    },
+    {
+      "id": "action.book-now",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:src/components/NavBar.jsx",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book now",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/"
+        }
+      }
+    },
+    {
+      "id": "action.book-session",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book a therapy session",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/"
+        }
+      }
+    },
+    {
+      "id": "action.call-988",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Call or text 988",
+        "target": {
+          "to": "external",
+          "url": "tel:988"
+        }
+      }
+    },
+    {
+      "id": "action.contact",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Get in touch",
+        "target": {
+          "to": "page",
+          "page": "contact"
+        }
+      }
+    },
+    {
+      "id": "action.cpt",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/trauma.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Cognitive Processing Therapy",
+        "target": {
+          "to": "external",
+          "url": "https://cptforptsd.com/about-cpt/"
+        }
+      }
+    },
+    {
+      "id": "action.crisis-lines",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Find a crisis line",
+        "target": {
+          "to": "page",
+          "page": "resources"
+        }
+      }
+    },
+    {
+      "id": "action.email-angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/angieblandford.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Email Angie",
+        "target": {
+          "to": "external",
+          "url": "mailto:angie@groundedminds.ca"
+        }
+      }
+    },
+    {
+      "id": "action.email-danielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/daniellekirshenbaum.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Email Danielle",
+        "target": {
+          "to": "external",
+          "url": "mailto:danielle@groundedminds.ca"
+        }
+      }
+    },
+    {
+      "id": "action.email-natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/natashasudenis.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Email Natasha",
+        "target": {
+          "to": "external",
+          "url": "mailto:natasha@groundedminds.ca"
+        }
+      }
+    },
+    {
+      "id": "action.faq",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Learn more",
+        "target": {
+          "to": "page",
+          "page": "faq"
+        }
+      }
+    },
+    {
+      "id": "action.home",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Go to the home page",
+        "target": {
+          "to": "page",
+          "page": "home"
+        }
+      }
+    },
+    {
+      "id": "action.meet-angie",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet Angie",
+        "target": {
+          "to": "page",
+          "page": "angie-blandford"
+        }
+      }
+    },
+    {
+      "id": "action.meet-danielle",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet Danielle",
+        "target": {
+          "to": "page",
+          "page": "danielle-kirshenbaum"
+        }
+      }
+    },
+    {
+      "id": "action.meet-natasha",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet Natasha",
+        "target": {
+          "to": "page",
+          "page": "natasha-sudenis"
+        }
+      }
+    },
+    {
+      "id": "action.res-01",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "call or text 988",
+        "target": {
+          "to": "external",
+          "url": "tel:988"
+        }
+      }
+    },
+    {
+      "id": "action.res-02",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "988.ca",
+        "target": {
+          "to": "external",
+          "url": "https://988.ca/"
+        }
+      }
+    },
+    {
+      "id": "action.res-03",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "dcontario.org",
+        "target": {
+          "to": "external",
+          "url": "https://www.dcontario.org/"
+        }
+      }
+    },
+    {
+      "id": "action.res-04",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "1-866-863-0511",
+        "target": {
+          "to": "external",
+          "url": "tel:+18668630511"
+        }
+      }
+    },
+    {
+      "id": "action.res-05",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "awhl.org",
+        "target": {
+          "to": "external",
+          "url": "https://www.awhl.org/"
+        }
+      }
+    },
+    {
+      "id": "action.res-06",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "1-866-299-1011",
+        "target": {
+          "to": "external",
+          "url": "tel:+18662991011"
+        }
+      }
+    },
+    {
+      "id": "action.res-07",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "1-855-242-3310",
+        "target": {
+          "to": "external",
+          "url": "tel:+18552423310"
+        }
+      }
+    },
+    {
+      "id": "action.res-08",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "hopeforwellness.ca",
+        "target": {
+          "to": "external",
+          "url": "https://hopeforwellness.ca/"
+        }
+      }
+    },
+    {
+      "id": "action.res-09",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "1-866-925-5454",
+        "target": {
+          "to": "external",
+          "url": "tel:+18669255454"
+        }
+      }
+    },
+    {
+      "id": "action.res-10",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "1-800-668-6868",
+        "target": {
+          "to": "external",
+          "url": "tel:+18006686868"
+        }
+      }
+    },
+    {
+      "id": "action.res-11",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "kidshelpphone.ca",
+        "target": {
+          "to": "external",
+          "url": "https://kidshelpphone.ca/"
+        }
+      }
+    },
+    {
+      "id": "action.res-12",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "1-866-531-2600",
+        "target": {
+          "to": "external",
+          "url": "tel:+18665312600"
+        }
+      }
+    },
+    {
+      "id": "action.res-13",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "connexontario.ca",
+        "target": {
+          "to": "external",
+          "url": "https://www.connexontario.ca/"
+        }
+      }
+    },
+    {
+      "id": "action.res-14",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "1-866-345-0224",
+        "target": {
+          "to": "external",
+          "url": "tel:+18663450224"
+        }
+      }
+    },
+    {
+      "id": "action.res-15",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "bouncebackontario.ca",
+        "target": {
+          "to": "external",
+          "url": "https://bouncebackontario.ca/"
+        }
+      }
+    },
+    {
+      "id": "action.res-16",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Waypoint Centre (Simcoe Muskoka)",
+        "target": {
+          "to": "external",
+          "url": "https://www.waypointcentre.ca/programs_and_services/ontario_structured_psychotherapy"
+        }
+      }
+    },
+    {
+      "id": "action.res-17",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "The Royal (Ottawa area)",
+        "target": {
+          "to": "external",
+          "url": "https://www.theroyal.ca/osp"
+        }
+      }
+    },
+    {
+      "id": "action.res-18",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "CAMH (GTA)",
+        "target": {
+          "to": "external",
+          "url": "https://www.camh.ca/en/your-care/programs-and-services/ontario-structured-psychotherapy-osp-program"
+        }
+      }
+    },
+    {
+      "id": "action.res-19",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Ontario Shores (Whitby area)",
+        "target": {
+          "to": "external",
+          "url": "https://www.ontarioshores.ca/services/ontario-structured-psychotherapy-program"
+        }
+      }
+    },
+    {
+      "id": "action.res-20",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "cmha.ca/find-your-cmha",
+        "target": {
+          "to": "external",
+          "url": "https://cmha.ca/find-your-cmha"
+        }
+      }
+    },
+    {
+      "id": "action.res-21",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "647-694-4275",
+        "target": {
+          "to": "external",
+          "url": "tel:+16476944275"
+        }
+      }
+    },
+    {
+      "id": "action.res-22",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "youthline.ca",
+        "target": {
+          "to": "external",
+          "url": "https://www.youthline.ca/"
+        }
+      }
+    },
+    {
+      "id": "action.res-23",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "affordabletherapynetwork.com",
+        "target": {
+          "to": "external",
+          "url": "https://www.affordabletherapynetwork.com/"
+        }
+      }
+    },
+    {
+      "id": "action.res-24",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "openpathcollective.org",
+        "target": {
+          "to": "external",
+          "url": "https://www.openpathcollective.org/"
+        }
+      }
+    },
+    {
+      "id": "action.res-25",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "hardfeelings.org",
+        "target": {
+          "to": "external",
+          "url": "https://www.hardfeelings.org/"
+        }
+      }
+    },
+    {
+      "id": "action.res-26",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "tirp-lowcost-therapy.ca",
+        "target": {
+          "to": "external",
+          "url": "https://www.tirp-lowcost-therapy.ca/"
+        }
+      }
+    },
+    {
+      "id": "action.res-27",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "costi.org",
+        "target": {
+          "to": "external",
+          "url": "https://www.costi.org/"
+        }
+      }
+    },
+    {
+      "id": "action.res-28",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "OCSWSSW online register",
+        "target": {
+          "to": "external",
+          "url": "https://www.ocswssw.org/members/online-register/"
+        }
+      }
+    },
+    {
+      "id": "action.res-29",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Angie Blandford on LinkedIn",
+        "target": {
+          "to": "external",
+          "url": "https://www.linkedin.com/in/angie-blandford/"
+        }
+      }
+    },
+    {
+      "id": "action.res-30",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Grounded Minds on Psychology Today",
+        "target": {
+          "to": "external",
+          "url": "https://www.psychologytoday.com/ca/therapists/grounded-minds-therapy-orillia-on/976632"
+        }
+      }
+    },
+    {
+      "id": "action.resources",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "See free and low-cost resources",
+        "target": {
+          "to": "page",
+          "page": "resources"
+        }
+      }
+    },
+    {
+      "id": "action.services",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Virtual therapy",
+        "target": {
+          "to": "page",
+          "page": "services"
+        }
+      }
+    }
+  ]
+}

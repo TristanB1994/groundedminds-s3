@@ -1,0 +1,62 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "business",
+      "status": "in_review",
+      "revision": 3,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:src/components/Footer.jsx",
+          "note": "Mailing address from the footer; phone and email from pages/contact.js and src/data/seoSchema.js",
+          "retrieved": "2026-11-28"
+        },
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:src/data/seoSchema.js",
+          "note": "MedicalBusiness type, Ontario, sameAs profiles",
+          "retrieved": "2026-11-28"
+        },
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:src/components/Footer.jsx",
+          "note": "Mailing address addressee and social profiles",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "business",
+        "name": "Grounded Minds Therapy",
+        "summary": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.",
+        "email": "hello@groundedminds.ca",
+        "phone": "289-212-6486",
+        "address": {
+          "recipient": "Angie Blandford",
+          "street": "PO Box 99900 QF 685 798, STN Main",
+          "locality": "Orillia",
+          "region": "ON",
+          "postal_code": "L3V 0G1",
+          "country": "Canada"
+        },
+        "hours": [],
+        "profiles": [
+          {
+            "label": "groundedmindstherapy",
+            "url": "https://www.instagram.com/groundedmindstherapy/",
+            "icon": "media.instagram"
+          },
+          {
+            "label": "groundedmindstherapy",
+            "url": "https://www.facebook.com/groundedmindstherapy",
+            "icon": "media.facebook"
+          },
+          {
+            "label": "Psychology Today profile",
+            "url": "https://www.psychologytoday.com/ca/therapists/grounded-minds-therapy-orillia-on/976632",
+            "icon": "media.psychology-today"
+          }
+        ],
+        "schema_type": "medical_business",
+        "area_served": "Ontario"
+      }
+    }
+  ]
+}

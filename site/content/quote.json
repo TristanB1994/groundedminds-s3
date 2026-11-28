@@ -1,0 +1,22 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "quote.gibran",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "quote",
+        "text": "Our anxiety does not come from thinking about the future, but from wanting to control it.",
+        "attribution": "Kahlil Gibran"
+      }
+    }
+  ]
+}

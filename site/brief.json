@@ -1,0 +1,58 @@
+{
+  "schema": "sitekit.brief/1",
+  "site_id": "groundedminds",
+  "business_record": "business",
+  "audience": [
+    "People in Ontario looking for virtual therapy for anxiety, OCD or trauma",
+    "Therapists looking for clinical consultation on ERP for OCD or CBT for anxiety"
+  ],
+  "objectives": [
+    {
+      "id": "consultations",
+      "statement": "Visitors book a free consultation call or a session through online booking",
+      "measure": "Online bookings attributed to the website per month"
+    }
+  ],
+  "scope": [
+    "Static informational website",
+    "Booking happens on Jane App, outside this site"
+  ],
+  "restrictions": [
+    "Grounded Minds offers no crisis services: crisis guidance stays on every page",
+    "Show only credentials verified against the regulator's public register",
+    "No direct-billing or insurance-coverage promises"
+  ],
+  "required_routes": [
+    "/",
+    "/about/",
+    "/services/",
+    "/services/anxiety/",
+    "/services/ocd/",
+    "/services/trauma/",
+    "/faq/",
+    "/resources/",
+    "/contact/"
+  ],
+  "acceptance": {
+    "additional_required_checks": [],
+    "max_page_bytes": 300000,
+    "require_source_for": [
+      "business",
+      "service",
+      "faq",
+      "person"
+    ],
+    "forbidden_phrases": [
+      "TODO",
+      "guaranteed",
+      "24/7"
+    ]
+  },
+  "rule_packs": [
+    "healthcare"
+  ],
+  "owners": {
+    "content": "Grounded Minds clinical director",
+    "release": "Rootstack"
+  }
+}

@@ -1,0 +1,1358 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "copy.about",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Experts in Anxiety & OCD Treatment",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.about-approach",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Do you...",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "find it hard to stop worrying?",
+              "think about worst-case scenarios?",
+              "feel weighed down by \"what ifs?\"",
+              "feel anxious or on edge?",
+              "feel uncomfortable with uncertainty or doubt?",
+              "have \"sticky\" intrusive thoughts?",
+              "have rituals or compulsions you feel the need to perform?",
+              "fear or dread certain things or experiences?",
+              "struggle to fall asleep or stay asleep?",
+              "have panic attacks?",
+              "struggle to slow down and enjoy the moment?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If any of these fit for you, we can help."
+          },
+          {
+            "type": "paragraph",
+            "text": "Our team specializes in supporting individuals with obsessive compulsive disorder (OCD) and anxiety disorders. With extensive training and experience, we welcome the opportunity to work with you."
+          },
+          {
+            "type": "paragraph",
+            "text": "Perhaps you've been to therapy before and felt like it wasn't the best fit. You may have liked your therapist but didn't see the changes you were looking for."
+          },
+          {
+            "type": "paragraph",
+            "text": "Our therapists are skilled experts in anxiety and OCD treatment and use the most up to date, evidence-based practices. At Grounded Minds, our mission is to help you feel understood and supported while also seeing a significant improvement in the symptoms that brought you to us."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.about-meet-angie",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Angie Blandford",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.about-meet-danielle",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Danielle Kirshenbaum",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.about-meet-natasha",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Natasha Sudenis",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.about-team",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Our Team",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Anxiety + OCD therapists."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/angieblandford.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Angie Blandford",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Pronouns: she/her"
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.angie-about",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/angieblandford.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "About Angie",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.angie-approach",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/angieblandford.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Angie's Approach",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Anxiety and OCD symptoms are awful, but you don't have to go through them alone. Over time, the tools you learn in therapy can help you feel more confident and less afraid. I love being a therapist because I get to help people just like you learn how to manage distressing emotions like anxiety."
+          },
+          {
+            "type": "paragraph",
+            "text": "I am a supportive and compassionate therapist. I enjoy helping people identify their needs, better understand their emotions, and learn meaningful coping strategies in a warm, easy-going environment."
+          },
+          {
+            "type": "paragraph",
+            "text": "Working authentically and flexibly are some of my core values as a therapist. I don't believe there is a one-size-fits-all approach to therapy. What works best for you might not work best for someone else. Some folks thrive when doing this work in a structured, guided way. Other people prefer that we take a more exploratory, conversational approach. Some enjoy a mixture of both solution-focused and supportive counselling."
+          },
+          {
+            "type": "paragraph",
+            "text": "You are the expert on you. Shortly after beginning therapy, you'll likely get a sense of what's helpful and what's not so helpful. I value your input and strive to tailor my approach to best support you."
+          },
+          {
+            "type": "paragraph",
+            "text": "I incorporate elements from the following evidence-based therapies in my practice: Cognitive Behaviour Therapy, Cognitive Processing Therapy, Exposure and Response Prevention, Acceptance and Commitment Therapy, Person-Centered Therapy, Somatic Therapy, Mindfulness and Motivational Interviewing."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.angie-availability",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/angieblandford.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Availability",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Caseload is full."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.angie-contact",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/angieblandford.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Contact Angie",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.angie-specialties",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/angieblandford.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Specialties",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "generalized anxiety disorder",
+              "social anxiety disorder",
+              "agoraphobia",
+              "specific fears and phobias",
+              "emetophobia",
+              "obsessive-compulsive disorder (OCD)",
+              "depression",
+              "trauma and post-traumatic stress disorder (PTSD)",
+              "sleep issues and insomnia",
+              "stress and burnout",
+              "anger management and emotion regulation"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.book-angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/consultation.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Book a consultation with Angie",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.card-contact",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "If you're ready to feel more grounded, please reach out. Online booking is available for quick and easy scheduling.",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.card-faq",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Wondering what to expect at your first session? Curious about virtual therapy? Click below for answers to our FAQs.",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.card-team",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Are you looking for OCD therapy or anxiety disorder treatment? You're in the right place.",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.card-virtual",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Our therapists help people overcome anxiety, OCD and trauma. Meet with a therapist from anywhere in Ontario.",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.consultants",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/consultation.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Meet Our Consultants",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.contact",
+      "status": "in_review",
+      "revision": 3,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/contact.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Get In Touch",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Get in touch to schedule a free consultation call, book a therapy session, or ask any questions you might have. We'd love to hear from you!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.coverage",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Note on Therapy Coverage",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Many extended health care plans cover services provided by a Registered Social Worker (RSW) with their Masters in Social Work (MSW) or a Registered Psychotherapist (RP or RP qualifying) with their Master of Arts in Counselling Psychology (MACP). Please contact your insurance provider to confirm coverage."
+          },
+          {
+            "type": "paragraph",
+            "text": "Grounded Minds does not offer direct billing and cannot guarantee that services will be covered under your insurance plan. Receipts will be provided for you to submit for reimbursement, if applicable. Services provided are tax deductible as a medical expense."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.crisis-lines",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Crisis + Distress Resources",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Canada's Suicide Crisis Helpline: call or text 988 (988.ca)",
+              "Distress and Crisis Ontario: dcontario.org",
+              "Assaulted Women's Helpline: 1-866-863-0511 (awhl.org)",
+              "Seniors Safety Line: 1-866-299-1011",
+              "Hope for Wellness Help Line (for all Indigenous peoples): 1-855-242-3310 (hopeforwellness.ca)",
+              "Good2Talk Helpline (for post-secondary students): 1-866-925-5454 or text GOOD2TALKON to 686868",
+              "Kids Help Phone: 1-800-668-6868 or text CONNECT to 686868 (kidshelpphone.ca)"
+            ],
+            "links": [
+              {
+                "text": "call or text 988",
+                "action": "action.res-01"
+              },
+              {
+                "text": "988.ca",
+                "action": "action.res-02"
+              },
+              {
+                "text": "dcontario.org",
+                "action": "action.res-03"
+              },
+              {
+                "text": "1-866-863-0511",
+                "action": "action.res-04"
+              },
+              {
+                "text": "awhl.org",
+                "action": "action.res-05"
+              },
+              {
+                "text": "1-866-299-1011",
+                "action": "action.res-06"
+              },
+              {
+                "text": "1-855-242-3310",
+                "action": "action.res-07"
+              },
+              {
+                "text": "hopeforwellness.ca",
+                "action": "action.res-08"
+              },
+              {
+                "text": "1-866-925-5454",
+                "action": "action.res-09"
+              },
+              {
+                "text": "1-800-668-6868",
+                "action": "action.res-10"
+              },
+              {
+                "text": "kidshelpphone.ca",
+                "action": "action.res-11"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.danielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/daniellekirshenbaum.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Danielle Kirshenbaum",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Pronouns: she/her"
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.danielle-about",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/daniellekirshenbaum.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "About Danielle",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.danielle-approach",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/daniellekirshenbaum.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Danielle's Approach",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "I will collaboratively and non-judgmentally work with you to uncover your own strengths and employ them (as well as provide you with new tools) to overcome this tough period."
+          },
+          {
+            "type": "paragraph",
+            "text": "Through my years of working with individuals experiencing a wide spectrum of challenges, I have come to see that we, as humans, have incredible and unique strengths to overcome adversity - but there are times when intrusive negative thoughts are so loud, or life stressors are so plentiful - that it is very easy to feel completely overwhelmed and lost. You may even worry that these distressing feelings will last forever. Let's get you feeling like yourself again."
+          },
+          {
+            "type": "paragraph",
+            "text": "I come from a strengths-based perspective and very much tailor the tools and approach I use to the individual I am working with. This means that while we will no doubt utilize evidence-based approaches to guide us in our work together, my approach with you will very much be centered around your unique history, challenges, needs, and strengths."
+          },
+          {
+            "type": "paragraph",
+            "text": "I incorporate elements from the following evidence-based therapies in my practice: Cognitive Behavioural Therapy, Dialectical Behaviour Therapy, Exposure and Response Prevention, Trauma-Informed Therapy and Mindfulness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.danielle-availability",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/daniellekirshenbaum.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Availability",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Limited availability for new clients. Please send me an e-mail to schedule an appointment."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.danielle-contact",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/daniellekirshenbaum.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Contact Danielle",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.danielle-specialties",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/daniellekirshenbaum.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Specialties",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "anxiety disorders",
+              "obsessive-compulsive disorder (OCD)",
+              "perinatal and postpartum concerns",
+              "psychosis",
+              "bipolar disorder",
+              "depressive disorders",
+              "eating disorders + disordered eating",
+              "stress + life changes",
+              "relationship issues",
+              "personal growth"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.details",
+      "status": "in_review",
+      "revision": 3,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/contact.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Welcoming new clients",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.faq",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/faq.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "FAQ",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Answers to commonly asked questions about therapy with Grounded Minds."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.faq-list",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/faq.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Questions about virtual therapy",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.faq-more",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/faq.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Have a question that's not answered here?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Let's chat."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.free-resources",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Free Resources",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "ConnexOntario (discover services in Ontario): 1-866-531-2600 (connexontario.ca)",
+              "BounceBack (guided self-help for anxiety + depression): 1-866-345-0224 (bouncebackontario.ca)",
+              "Ontario Structured Psychotherapy Program (OSP): Waypoint Centre (Simcoe Muskoka), The Royal (Ottawa area), CAMH (GTA) or Ontario Shores (Whitby area)",
+              "Canadian Mental Health Association (CMHA): cmha.ca/find-your-cmha",
+              "LGBT Youthline Ontario (peer support for LGBTQ2S+ young people): 647-694-4275 (youthline.ca)"
+            ],
+            "links": [
+              {
+                "text": "1-866-531-2600",
+                "action": "action.res-12"
+              },
+              {
+                "text": "connexontario.ca",
+                "action": "action.res-13"
+              },
+              {
+                "text": "1-866-345-0224",
+                "action": "action.res-14"
+              },
+              {
+                "text": "bouncebackontario.ca",
+                "action": "action.res-15"
+              },
+              {
+                "text": "Waypoint Centre (Simcoe Muskoka)",
+                "action": "action.res-16"
+              },
+              {
+                "text": "The Royal (Ottawa area)",
+                "action": "action.res-17"
+              },
+              {
+                "text": "CAMH (GTA)",
+                "action": "action.res-18"
+              },
+              {
+                "text": "Ontario Shores (Whitby area)",
+                "action": "action.res-19"
+              },
+              {
+                "text": "cmha.ca/find-your-cmha",
+                "action": "action.res-20"
+              },
+              {
+                "text": "647-694-4275",
+                "action": "action.res-21"
+              },
+              {
+                "text": "youthline.ca",
+                "action": "action.res-22"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.get-started",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/anxiety.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Ready to get started?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Book a free 15 minute consultation call to see if we're a good fit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.home",
+      "status": "in_review",
+      "revision": 3,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Virtual Therapy for Anxiety + OCD",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.home-contact",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Ready to feel more grounded?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If you're ready to feel more grounded, please reach out. Online booking is available for quick and easy scheduling."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.home-faq",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Wondering what to expect at your first session?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Curious about virtual therapy? Read the answers to our most common questions."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.home-services",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Virtual therapy",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Our therapists help people overcome anxiety, OCD and trauma. Meet with a therapist from anywhere in Ontario."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.home-tagline",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Let's break up with anxiety",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.home-team",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Meet our team",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Our therapists are skilled experts in anxiety and OCD treatment."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.low-cost-resources",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Low Cost + Sliding Scale Resources",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Affordable Therapy Network: affordabletherapynetwork.com",
+              "Open Path Collective: openpathcollective.org",
+              "Hard Feelings: hardfeelings.org",
+              "Toronto Institute for Relational Psychotherapy: tirp-lowcost-therapy.ca",
+              "COSTI Immigrant Services: costi.org"
+            ],
+            "links": [
+              {
+                "text": "affordabletherapynetwork.com",
+                "action": "action.res-23"
+              },
+              {
+                "text": "openpathcollective.org",
+                "action": "action.res-24"
+              },
+              {
+                "text": "hardfeelings.org",
+                "action": "action.res-25"
+              },
+              {
+                "text": "tirp-lowcost-therapy.ca",
+                "action": "action.res-26"
+              },
+              {
+                "text": "costi.org",
+                "action": "action.res-27"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/natashasudenis.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Natasha Sudenis",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Pronouns: she/her"
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.natasha-about",
+      "status": "retired",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/natashasudenis.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "About Natasha",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.natasha-approach",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/natashasudenis.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Natasha's Approach",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "My approach emphasizes building psychological flexibility and self-trust, helping clients face uncertainty without being pulled back into old mental habits."
+          },
+          {
+            "type": "paragraph",
+            "text": "My style is warm, optimistic, and direct. I connect easily with people and aim to create a space that encourages exploration, curiosity, and the discovery of new possibilities. Together, we’ll look at what’s driving your current struggles while developing practical tools for meaningful change."
+          },
+          {
+            "type": "paragraph",
+            "text": "Therapy with me often involves:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Examining the way your mind automatically interprets experiences and how these interpretations shape emotions and behaviour.",
+              "Noticing recurring patterns in thoughts, relationships, or self-talk that may keep you feeling stuck.",
+              "Building tools to navigate difficult emotions and moments of stress, so you can respond rather than react.",
+              "Clarifying the personal meaning behind your goals, exploring why change matters to you and what it means to live in alignment with your values."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "I draw on evidence-based approaches including Exposure and Response Prevention (ERP), Cognitive Behavioural Therapy (CBT), trauma-informed nervous-system-aware psychotherapy and Acceptance and Commitment Therapy (ACT) to support symptom reduction and lasting change. With over a decade of experience in the mental health field, I’ve developed a deep focus on Obsessive-Compulsive Disorder (OCD), complex anxiety presentations, and eating disorders."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.natasha-availability",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/natashasudenis.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Availability",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Availability for new clients! Please send me an e-mail or use \"Book with Natasha\" to schedule an appointment. I also have some limited availability for sliding scale sessions."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.natasha-contact",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/natashasudenis.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Contact Natasha",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.natasha-specialties",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/natashasudenis.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Specialties",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "obsessive-compulsive disorder",
+              "worry and generalized anxiety",
+              "panic attacks and panic disorder",
+              "social anxiety",
+              "health anxiety",
+              "phobias",
+              "eating disorders",
+              "perfectionism and burnout",
+              "chronic pain and illness"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.not-found",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Page not found",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The page you were looking for doesn't exist or has moved."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.profile-links",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Links",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "OCSWSSW online register",
+              "Angie Blandford on LinkedIn",
+              "Grounded Minds on Psychology Today"
+            ],
+            "links": [
+              {
+                "text": "OCSWSSW online register",
+                "action": "action.res-28"
+              },
+              {
+                "text": "Angie Blandford on LinkedIn",
+                "action": "action.res-29"
+              },
+              {
+                "text": "Grounded Minds on Psychology Today",
+                "action": "action.res-30"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.resources",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Resources",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Free services and affordable therapy options, Canadian helplines and mental health services in Ontario."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.resources-missing",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Know of a resource we're missing?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Reach out and let us know!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.services",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Services",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Grounded Minds offers virtual counselling and psychotherapy services to individuals across Ontario."
+          },
+          {
+            "type": "paragraph",
+            "text": "We combine compassionate talk therapy with skills-based techniques so that you feel understood, supported and equipped to manage life's ups and downs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.services-free",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Looking for OHIP-covered or free mental health services?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Our resources page lists free, low-cost and sliding scale options in Ontario."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.services-list",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "What we offer",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.therapist-match",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/individual-therapy.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Our Team",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Not sure who you'd like to work with? No problem. Reach out and we'll point you in the right direction."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -38,3 +38,7 @@ Folder Structure
 	•	public/: Static assets, including images and other public-facing content.
 	•	terraform/: Infrastructure as code for deployment automation.
 	•	dist/: Production build files.
+
+## sitekit
+
+`site/` holds the site rebuilt with [sitekit](https://github.com/rootstack-ai/sitekit) (Rust). It does not deploy yet; the Next.js app above is still what ships. See [docs/sitekit.md](docs/sitekit.md).

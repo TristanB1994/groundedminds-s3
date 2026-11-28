@@ -1,0 +1,68 @@
+{
+  "schema": "sitekit.design/1",
+  "name": "Grounded Minds",
+  "colors": {
+    "background": "#ffffff",
+    "surface": "#f5f9f3",
+    "text": "#111111",
+    "text_muted": "#4b5a4e",
+    "accent": "#bed6b3",
+    "on_accent": "#111111",
+    "link": "#3b6634",
+    "border": "#bed6b3",
+    "focus": "#111111"
+  },
+  "typography": {
+    "body": [
+      "Open Sans",
+      "Segoe UI",
+      "Roboto"
+    ],
+    "heading": [
+      "Open Sans",
+      "Segoe UI",
+      "Roboto"
+    ],
+    "base_px": 15,
+    "display": [
+      "Petit Formal Script"
+    ],
+    "heading_weight": 400,
+    "tracking_em": 0.1,
+    "heading_tracking_em": 0.2,
+    "heading_case": "upper",
+    "label_case": "upper",
+    "align": "center",
+    "heading_rule": true
+  },
+  "shape": {
+    "radius_px": 0,
+    "space_px": 8,
+    "content_width_rem": 60,
+    "portrait": "circle",
+    "brand": "label",
+    "dividers": false
+  },
+  "fonts": [
+    {
+      "family": "Open Sans",
+      "file": "fonts/open-sans-latin-300-normal.woff2",
+      "weight": 300
+    },
+    {
+      "family": "Open Sans",
+      "file": "fonts/open-sans-latin-400-normal.woff2",
+      "weight": 400
+    },
+    {
+      "family": "Open Sans",
+      "file": "fonts/open-sans-latin-600-normal.woff2",
+      "weight": 600
+    },
+    {
+      "family": "Petit Formal Script",
+      "file": "fonts/petit-formal-script-latin-400-normal.woff2",
+      "weight": 400
+    }
+  ]
+}

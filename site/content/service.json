@@ -1,0 +1,458 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "service.anxiety",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/anxiety.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "service",
+        "name": "Therapy for Anxiety",
+        "summary": "Learn how to manage and overcome anxiety with evidence-based therapy, including Cognitive Behavioural Therapy (CBT).",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "We have all experienced anxiety: the butterflies, sweating, heart pounding, difficulty thinking. Maybe you feel anxious when you meet new people, travel somewhere new, or have to give a presentation at work. Some anxiety and worry is a natural part of life."
+          },
+          {
+            "type": "paragraph",
+            "text": "But what if you feel anxious way more than \"sometimes?\" What if you feel anxious so often and so intensely that it gets in the way and makes life miserable? Anxiety becomes problematic when it is persistent or debilitating."
+          },
+          {
+            "type": "paragraph",
+            "text": "We work with folks struggling with anxiety every day. You don't have to live with unmanageable levels of fear and discomfort. We can help you learn how to manage anxiety so that you feel calmer and more grounded. Anxiety disorders are treatable and there are several effective, evidence-based therapies we can use to support you."
+          },
+          {
+            "type": "figure",
+            "media": "media.sitting"
+          },
+          {
+            "type": "heading",
+            "text": "Signs That Anxiety May Be A Problem"
+          },
+          {
+            "type": "list",
+            "items": [
+              "you often feel anxious or on edge",
+              "you find it hard to stop worrying",
+              "you're constantly thinking about worst-case scenarios",
+              "you feel weighed down by \"what ifs?\"",
+              "you fear or dread certain things or experiences",
+              "you procrastinate or avoid things",
+              "you experience physical symptoms like difficulty breathing, sweating or a racing heart",
+              "worry or anxiety affects your daily life",
+              "you struggle to fall asleep or stay asleep",
+              "you have anxiety or panic attacks"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "What is anxiety?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Anxiety is our body's natural alarm system, and it's incredibly useful when it functions properly. Our brains are pre-programmed to sound an alarm when threatened. We experience that alarm as anxiety. To protect us from danger, our body prepares us to fight, flight, or freeze. This biological function helps us react quickly and keeps us safe. If we never experienced anxiety or fear, we wouldn't be able to react swiftly in the face of danger."
+          },
+          {
+            "type": "paragraph",
+            "text": "Anxiety disorders occur when the fight or flight system is overly reactive or sensitive."
+          },
+          {
+            "type": "figure",
+            "media": "media.anxiety-vs-disorder",
+            "caption": "What's the difference between anxiety and an anxiety disorder?"
+          },
+          {
+            "type": "paragraph",
+            "text": "We don't need to get rid of anxiety entirely (and wouldn't want to!), but it's not helpful for your stress response system to go off when there is no actual threat. If your body is sending you false alarms left and right, you probably feel restless, jumpy, on edge, overwhelmed and exhausted. We need to kick anxiety out of the driver's seat. Our experienced anxiety therapists can help you learn how to calm your nervous system when it misfires. Over time, we can work together to re-wire your fight or flight system so that it's only sounding the alarm when it really needs to."
+          },
+          {
+            "type": "heading",
+            "text": "Anxiety Treatment"
+          },
+          {
+            "type": "paragraph",
+            "text": "Our experienced therapists will start with a detailed assessment to better understand how anxiety is affecting your life. Using a variety of evidence-based therapies, we will help you learn how to manage and overcome anxiety. This usually involves calming your nervous system, learning how to manage distressing emotions, slowly facing your fears, re-wiring anxious thinking, reducing worry, and supporting you in building a life that is in line with your values."
+          },
+          {
+            "type": "heading",
+            "text": "Cognitive Behavioural Therapy (CBT) for Anxiety"
+          },
+          {
+            "type": "paragraph",
+            "text": "One of the most effective treatments for anxiety disorders is Cognitive Behavioural Therapy (CBT). In CBT, we'll break down anxiety into more manageable parts. This includes identifying links between triggering situations, feelings, thoughts and behaviours."
+          },
+          {
+            "type": "paragraph",
+            "text": "Often anxiety involves unhelpful behaviours like avoidance and negative thoughts such as jumping to worst-case scenarios. CBT addresses these symptoms by slowly helping you face feared situations, building your confidence and teaching you how to challenge your worries."
+          },
+          {
+            "type": "paragraph",
+            "text": "Our therapists are also trained in other evidence-based therapies for anxiety. During the assessment, you and your therapist will talk about what approach is the best fit for you."
+          },
+          {
+            "type": "heading",
+            "text": "What You Could Expect After Anxiety Treatment"
+          },
+          {
+            "type": "list",
+            "items": [
+              "feel calmer and more grounded",
+              "less time spent worrying",
+              "worries feel more manageable and less intense",
+              "more confidence in your ability to cope with anxiety-provoking situations",
+              "more energy",
+              "better sleep",
+              "you don't experience as many physical symptoms like muscle tension or difficulty breathing",
+              "you are able to do the things you used to avoid",
+              "overall improvements in your mood and relationships"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "service.consultation",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/consultation.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "service",
+        "name": "Clinical Consultation",
+        "summary": "Virtual clinical consultation for therapists who want support implementing ERP for OCD or CBT for anxiety disorders.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Grounded Minds offers clinical consultation to fellow therapists. There is a growing need for clinicians with expertise in OCD and anxiety disorders. We are passionate about supporting you in doing this important work."
+          },
+          {
+            "type": "paragraph",
+            "text": "Angie Blandford is the founder of Grounded Minds. Angie started Grounded Minds after identifying a growing need for specialized anxiety and OCD treatment. In addition to her clinical practice, Angie is available to support therapists who are doing this important work with their clients."
+          },
+          {
+            "type": "paragraph",
+            "text": "Angie offers virtual clinical consultation to fellow therapists who are looking for support implementing ERP for OCD or CBT for anxiety disorders. Angie has been formally trained in CBT for depression, generalized anxiety disorder, panic disorder, agoraphobia, specific fears and phobias, OCD, and PTSD. She has specialized training in ERP for OCD and CPT for PTSD. She spent several years offering structured psychotherapy to adults in Simcoe Muskoka prior to founding Grounded Minds."
+          },
+          {
+            "type": "figure",
+            "media": "media.laptop"
+          },
+          {
+            "type": "heading",
+            "text": "Consultation topics may include"
+          },
+          {
+            "type": "list",
+            "items": [
+              "CBT protocols for various anxiety disorders",
+              "CBT for OCD",
+              "ERP rationale",
+              "Supporting friends or family members of folks with OCD",
+              "Implementing CBT interventions",
+              "Implementing ERP for OCD",
+              "Identifying exposure exercises",
+              "Treating BFRBs",
+              "Trouble shooting and problem solving",
+              "Private practice questions",
+              "Managing client motivation",
+              "Case conceptualization"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Please note that Grounded Minds does not offer formal supervision services that may be required for licensure."
+          }
+        ]
+      }
+    },
+    {
+      "id": "service.consultation-call",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/index.js",
+          "note": "Initial Consultation Calls section",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "service",
+        "name": "Free Consultation Calls",
+        "summary": "15 minute telephone meetings, free of charge, to get to know a therapist before starting therapy.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "15 minute telephone meetings are available if you'd like to learn more about a particular therapist's approach, chat about how they can help you, and ask any questions you have before starting therapy. Research consistently shows that a good relationship with your therapist is one of the best predictors of successful therapy. These meetings are free of charge."
+          }
+        ]
+      }
+    },
+    {
+      "id": "service.individual-therapy",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/individual-therapy.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        },
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/index.js",
+          "note": "Rate and sliding-scale note",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "service",
+        "name": "Individual Therapy",
+        "summary": "Virtual therapy by phone or video for individuals across Ontario. $180 per 50 minute session.",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Grounded Minds offers virtual therapy to individuals across Ontario. We are passionate about providing counselling that is accessible, compassionate + down to earth. No waitlist, commute, or parking fees. You can meet with an experienced therapist from the comfort of your home."
+          },
+          {
+            "type": "paragraph",
+            "text": "Easy online booking and flexible options: meet with your therapist by phone or video, morning or night, weekday or weekend. Grounded Minds offers therapy that works for you."
+          },
+          {
+            "type": "paragraph",
+            "text": "Grounded Minds specializes in providing therapy to individuals who are struggling with anxiety and OCD. Although this is our primary focus, several of our therapists have a great deal of experience working with other concerns as well."
+          },
+          {
+            "type": "heading",
+            "text": "Sliding scale"
+          },
+          {
+            "type": "paragraph",
+            "text": "Several of our therapists offer a limited number of appointments at a sliding scale rate. If this is something you are interested in, please contact us."
+          }
+        ]
+      }
+    },
+    {
+      "id": "service.ocd",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/ocd.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "service",
+        "name": "Therapy for OCD",
+        "summary": "Exposure and Response Prevention (ERP), the gold-standard treatment for OCD, with experienced ERP therapists.",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "What is Obsessive-Compulsive Disorder (OCD)?"
+          },
+          {
+            "type": "paragraph",
+            "text": "OCD is a chronic mental health disorder. It consists of two distinct parts: obsessions and compulsions. Obsessions are repeated, persistent and unwanted thoughts, urges or images that are intrusive and cause fear, anxiety or disgust. Compulsions are repetitive actions, rituals or routines (either overt or mental) that the individual feels an urge to perform in order to get rid of obsessions or reduce distress."
+          },
+          {
+            "type": "heading",
+            "text": "Common OCD Subtypes or Themes"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Contamination OCD",
+              "Harm OCD",
+              "Sexual Orientation OCD",
+              "Relationship OCD",
+              "Perinatal or Postpartum OCD",
+              "Religious or Moral Scrupulosity OCD",
+              "Checking OCD",
+              "Pedophilia OCD",
+              "Symmetry OCD",
+              "\"Just Right\" OCD",
+              "Counting OCD",
+              "Existential OCD",
+              "False Memory OCD",
+              "Sensorimotor OCD",
+              "Real Events OCD",
+              "Magical Thinking or Superstitious OCD"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "People with OCD often suffer for many years before receiving help. You don't need to keep suffering. There is an effective, evidence-based treatment for OCD called Exposure and Response Prevention (ERP). ERP is a type of Cognitive Behavioural Therapy (CBT) specifically designed to treat OCD. No matter what OCD theme you're struggling with, our experienced ERP therapists can help."
+          },
+          {
+            "type": "figure",
+            "media": "media.sitting"
+          },
+          {
+            "type": "heading",
+            "text": "Signs That You Might Benefit from OCD Treatment"
+          },
+          {
+            "type": "list",
+            "items": [
+              "you often feel anxious or on edge",
+              "you feel uncomfortable with uncertainty or doubt",
+              "you have \"sticky\" intrusive thoughts",
+              "you get stuck in thought loops or rumination",
+              "you have routines, rituals or compulsions that you feel the need to perform",
+              "obsessions and/or compulsions are getting in the way of your daily life"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Treatment for OCD"
+          },
+          {
+            "type": "paragraph",
+            "text": "Exposure and Response Prevention (ERP) therapy works by disrupting the cycle of OCD. In OCD, obsessions trigger feelings of distress. The sufferer attempts to eliminate their distress with compulsions, a behaviour they feel an intense urge to perform. This usually provides temporary relief, but it never lasts for long. Engaging in compulsions reinforces the OCD cycle by sending the signal to your brain that the obsession was important, that something needed to be done to get rid of the obsessions or distress. Responding to obsessions with compulsions teaches your brain over and over again to respond to obsessions with compulsions, even if that is not helpful for you long-term. In fact, this constant cycle makes OCD worse."
+          },
+          {
+            "type": "figure",
+            "media": "media.ocd-cycle",
+            "caption": "The OCD cycle"
+          },
+          {
+            "type": "heading",
+            "text": "What is Exposure and Response Prevention (ERP) Therapy?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Exposure and Response Prevention (ERP) works by disrupting the OCD cycle. In ERP, we confront situations that provoke obsessions on purpose (that's exposure) while resisting the urge to perform compulsions (that's response prevention). We slowly expose ourselves to our fears and do nothing. We allow obsessions to be present, we resist the urge to perform compulsions, and we sit with the discomfort, doubt and uncertainty. If you don't do compulsions, the distress will not last forever. It is temporary and will go away all by itself."
+          },
+          {
+            "type": "paragraph",
+            "text": "Over time, eliminating compulsions will teach your brain that the anxiety from obsessions will dissipate without any intervention from you. You don't need to do anything. When your brain and body learns this important lesson, intrusive thoughts and obsessions won't feel so important anymore. They won't feel so urgent. They won't feel so meaningful. The intense urge to ritualize won't feel so strong."
+          },
+          {
+            "type": "paragraph",
+            "text": "If this scares you and sounds totally awful, you're not alone. That's almost everyone's initial reaction to ERP. After completing ERP treatment, you may wish you had done it sooner! It's effective, and taking your life back from OCD is powerful stuff. Treatment is challenging, but so is living with OCD! You deserve to take your life back."
+          },
+          {
+            "type": "paragraph",
+            "text": "ERP is the gold-standard treatment for OCD, and all of our Grounded Minds therapists are skilled in helping you overcome OCD with this therapy. Even if it feels impossible, recovery from OCD is absolutely possible. We see it every day."
+          },
+          {
+            "type": "heading",
+            "text": "What You Could Expect After Completing OCD Treatment"
+          },
+          {
+            "type": "list",
+            "items": [
+              "intrusive thoughts feel less important and less meaningful",
+              "feelings of anxiety, distress, or disgust don't feel so intense",
+              "less of an urge to engage in compulsions",
+              "the things that used to trigger obsessions, distress and compulsions won't bother you as much (or at all!)",
+              "you'll have more time and energy",
+              "improved mood",
+              "you will be able to tolerate uncertainty and doubt",
+              "you'll know exactly how to respond to intrusive thoughts or obsessions when they do occur",
+              "better relationships",
+              "living life according to your values instead of what OCD dictates"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "service.trauma",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/trauma.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "service",
+        "name": "Therapy for Trauma and PTSD",
+        "summary": "Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.",
+        "blocks": [
+          {
+            "type": "figure",
+            "media": "media.armchair"
+          },
+          {
+            "type": "heading",
+            "text": "Common Symptoms of Post-Traumatic Stress Disorder (PTSD)"
+          },
+          {
+            "type": "list",
+            "items": [
+              "nightmares or thoughts about the event(s) that feel intrusive",
+              "you try not to think about what happened",
+              "go out of your way to avoid people, places or situations that remind you of what happened",
+              "you feel on guard or easily startled",
+              "feel detached from other people or your surroundings",
+              "feel upset or distressed when reminded of the trauma",
+              "struggle with guilt or shame",
+              "blaming yourself or others for what happened"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "What is trauma?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Trauma encompasses single events, multiple events, or events that were repeated and long-lasting. Traumatic events can leave our bodies flooded with thoughts and emotions that are difficult to process, and make it challenging for our nervous system to escape a state of fight, flight or freeze. Trauma includes experiences like war, assault, and car accidents. It also includes events such as childhood abuse or neglect. Post-traumatic stress disorder symptoms can develop from a wide range of events, including experiences where our lives are in immediate danger."
+          },
+          {
+            "type": "paragraph",
+            "text": "After a distressing event occurs, it is normal to experience strong emotions. If these challenges persist, you may be struggling with post-traumatic stress disorder symptoms. Trauma can impact your sense of safety, trust, power, control, self-esteem, and intimacy. It can harm your overall mental health, relationships and your ability to function day to day."
+          },
+          {
+            "type": "figure",
+            "media": "media.path"
+          },
+          {
+            "type": "heading",
+            "text": "Trauma Treatment"
+          },
+          {
+            "type": "paragraph",
+            "text": "Our experienced therapists will start with a detailed assessment to better understand how trauma has affected your life. Using a variety of evidence-based techniques, we will help you recover from the symptoms you're experiencing. This usually involves learning how to calm your nervous system, teaching you to challenge and change any unhelpful thoughts you have about the trauma and supporting you in building a life worth living."
+          },
+          {
+            "type": "heading",
+            "text": "Cognitive Processing Therapy (CPT) for PTSD Symptoms"
+          },
+          {
+            "type": "paragraph",
+            "text": "One of the most effective treatments for PTSD is Cognitive Processing Therapy (CPT). CPT is a trauma-focused talk therapy. It teaches you to identify, examine, and change negative thoughts. We can't directly change how we feel. Think about this: if someone told you to \"just feel better\" you'd probably laugh. It's not an effective strategy! By changing our thoughts, we can actually improve how we feel (and research backs this up). CPT is an evidence-based treatment for PTSD. You can read more about CPT at cptforptsd.com.",
+            "links": [
+              {
+                "text": "cptforptsd.com",
+                "action": "action.cpt"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Our therapists use trauma-informed practices to support you in healing from difficult experiences. During the assessment, you and your therapist will talk about what approach is the best fit for you."
+          }
+        ]
+      }
+    }
+  ]
+}
