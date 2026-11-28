@@ -21,6 +21,8 @@ const ServicesAll = () => {
                 <meta property="og:image:alt" content={descriptionString} />
                 <meta property="og:image:height" content="300" />
                 <meta property="og:image:width" content="300" />
+                <link rel="canonical" href="https://www.groundedminds.ca/services/" />
+                <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: '{\"@context\": \"https://schema.org\", \"@type\": [\"MedicalBusiness\", \"LocalBusiness\"], \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/services/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"areaServed\": {\"@type\": \"AdministrativeArea\", \"name\": \"Ontario, Canada\"}, \"priceRange\": \"$$\", \"description\": \"Grounded Minds offers virtual counselling and consultation services to individuals across Ontario. We combine compassionate talk therapy with skills-based techniques to support people with anxiety, OCD and PTSD.\"}' }} />
             </Head>
             <section className="content">        
                 <p className="pb40 pt20" id="servicetag">       

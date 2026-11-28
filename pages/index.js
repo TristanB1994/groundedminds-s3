@@ -16,11 +16,12 @@ const Home = () => {
             />
             
             {/* Main Content */}
-            <section className="content hfit widemb">    
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: '{\"@context\": \"https://schema.org\", \"@type\": [\"MedicalBusiness\", \"LocalBusiness\"], \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"areaServed\": {\"@type\": \"AdministrativeArea\", \"name\": \"Ontario, Canada\"}, \"priceRange\": \"$$\", \"description\": \"Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.\"}' }} />
+        <section className="content hfit widemb">    
                 <div id="homer">           
-                    <p className="caps" id="stretchhome">
+                    <h1 className="caps" id="stretchhome">
                         let's break up with anxiety
-                    </p>
+                    </h1>
                     <p className="caps">               
                         let's break up with anxiety    
                     </p>

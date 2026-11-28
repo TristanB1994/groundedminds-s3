@@ -24,10 +24,11 @@ const About = () => {
                 imageAlt={descriptionString}
             />
             
-            <section className="content">        
-                <p className="question">            
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: '{\"@context\": \"https://schema.org\", \"@type\": [\"MedicalBusiness\", \"LocalBusiness\"], \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/about/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"areaServed\": {\"@type\": \"AdministrativeArea\", \"name\": \"Ontario, Canada\"}, \"priceRange\": \"$$\", \"description\": \"Our team specializes in supporting individuals with obsessive-compulsive disorder and anxiety disorders. With extensive training and experience, we welcome the opportunity to work with you.\"}' }} />
+        <section className="content">        
+                <h1 className="question">            
                     Do you...
-                </p>
+                </h1>
                 <div className="pb10 specialtiesli">           
                     <ul className="aaa aaaL">             
                         <li>find it hard to stop worrying?</li>      

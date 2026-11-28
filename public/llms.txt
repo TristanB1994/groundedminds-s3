@@ -1,0 +1,24 @@
+# Grounded Minds Therapy
+
+Grounded Minds is a virtual therapy practice for adults across Ontario, Canada.
+The team specializes in supporting individuals with obsessive-compulsive disorder
+(OCD), anxiety disorders and trauma/PTSD, combining compassionate talk therapy
+with skills-based techniques. Grounded Minds provides individual counselling and
+psychotherapy to teens and adults who reside in Ontario. Services are
+fee-for-service and insurance-receiptable; a free consultation call can be booked.
+
+Contact: hello@groundedminds.ca · +1 289-212-6486
+
+## Pages
+
+- [Home](https://www.groundedminds.ca/)
+- [Our Team](https://www.groundedminds.ca/about/)
+- [Services](https://www.groundedminds.ca/services/)
+- [Individual Therapy](https://www.groundedminds.ca/services/individual-therapy/)
+- [Therapy for Anxiety](https://www.groundedminds.ca/services/anxiety/)
+- [Therapy for OCD](https://www.groundedminds.ca/services/ocd/)
+- [Therapy for Trauma and PTSD](https://www.groundedminds.ca/services/trauma/)
+- [Clinical Consultation](https://www.groundedminds.ca/services/consultation/)
+- [FAQ](https://www.groundedminds.ca/faq/)
+- [Contact](https://www.groundedminds.ca/contact/)
+- [Resources](https://www.groundedminds.ca/resources/)
