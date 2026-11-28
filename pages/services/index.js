@@ -45,6 +45,18 @@ const ServicesAll = () => {
                         ],
                     }) }}
                 />
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "WebPage",
+                        "@id": "https://www.groundedminds.ca/services/#webpage",
+                        url: "https://www.groundedminds.ca/services/",
+                        name: titleString,
+                        description: descriptionString,
+                        about: { "@id": "https://www.groundedminds.ca/#organization" },
+                    }) }}
+                />
             </Head>
             <section className="content">        
                 <p className="pb40 pt20" id="servicetag">       

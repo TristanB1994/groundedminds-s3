@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import SEO from '../src/components/SEO';
-import { orgJsonLd } from '../src/data/seoSchema';
+import { orgJsonLd, webPageJsonLd, ENTITY_IDS } from '../src/data/seoSchema';
 
 const About = () => {
     const bannerLabel = "Experts in Anxiety & OCD Treatment";
@@ -23,7 +23,7 @@ const About = () => {
                 description={descriptionString}
                 image="https://www.groundedminds.ca/homepage.jpeg"
                 imageAlt={descriptionString}
-                jsonLd={orgJsonLd()}
+                jsonLd={[orgJsonLd(), webPageJsonLd({ url: "https://www.groundedminds.ca/about/", name: titleString, description: descriptionString, about: ENTITY_IDS.org })]}
                 imageWidth={3500}
                 imageHeight={2333}
             />

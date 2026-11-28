@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import SEO from '../src/components/SEO';
-import { orgJsonLd, faqJsonLd } from '../src/data/seoSchema';
+import { orgJsonLd, faqJsonLd, webPageJsonLd, ENTITY_IDS } from '../src/data/seoSchema';
 
 const FAQ_QUESTIONS = [
     {
@@ -56,7 +56,7 @@ const FAQ = () => {
           imageAlt={descriptionString}
           imageWidth={4608}
           imageHeight={3456}
-          jsonLd={[orgJsonLd(), faqJsonLd(FAQ_QUESTIONS)]}
+          jsonLd={[orgJsonLd(), faqJsonLd(FAQ_QUESTIONS), webPageJsonLd({ url: "https://www.groundedminds.ca/faq/", name: titleString, description: descriptionString, about: ENTITY_IDS.faqSchema })]}
         />
         <section className="content">
             <h2 className="question">

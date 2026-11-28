@@ -22,6 +22,18 @@ function Resources() {
         <meta property="og:image:alt" content={ descriptionString } />
         <meta property="og:image:height" content="2574" />
         <meta property="og:image:width" content="3861" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": "https://www.groundedminds.ca/resources/#webpage",
+            url: "https://www.groundedminds.ca/resources/",
+            name: titleString,
+            description: descriptionString,
+            about: { "@id": "https://www.groundedminds.ca/#organization" },
+          }) }}
+        />
       </Head>
 
       <main>

@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { personJsonLd } from '../../src/data/seoSchema';
+import { personJsonLd, webPageJsonLd } from '../../src/data/seoSchema';
 
 const AboutNatashaSudenis = () => {
     const bannerLabel = "Meet Natasha";
@@ -16,7 +16,7 @@ const AboutNatashaSudenis = () => {
                 imageAlt="Natasha Sudenis therapist specialized in anxiety, OCD, PTSD, eating disorders and borderline personality disorder"
                 imageWidth={1024}
                 imageHeight={1024}
-                jsonLd={personJsonLd({"name": "Natasha Sudenis", "jobTitle": "Registered Psychotherapist (Qualifying), MA", "url": "https://www.groundedminds.ca/about/natashasudenis/", "description": "Natasha Sudenis is a Registered Social Worker who specializes in OCD, anxiety disorders, eating disorders, perfectionism, chronic illness."})}
+                jsonLd={[personJsonLd({"name": "Natasha Sudenis", "jobTitle": "Registered Psychotherapist (Qualifying), MA", "url": "https://www.groundedminds.ca/about/natashasudenis/", "description": "Natasha Sudenis is a Registered Social Worker who specializes in OCD, anxiety disorders, eating disorders, perfectionism, chronic illness."}), webPageJsonLd({"url": "https://www.groundedminds.ca/about/natashasudenis/", "name": "Natasha Sudenis | Grounded Minds Therapy", "description": "Natasha Sudenis is a Registered Social Worker who specializes in OCD, anxiety disorders, eating disorders, perfectionism, chronic illness.", "about": "https://www.groundedminds.ca/about/natashasudenis/#person"})]}
             />
             <div>
                 <h2 className="question">Natasha Sudenis</h2>
