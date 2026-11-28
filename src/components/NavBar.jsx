@@ -399,9 +399,9 @@ const NavBar = ({ isHome = false, bannerLabel = "" }) => {
         )}
         {/* or for subpage: label, if you need it (like nav-subpage.html) */}
         {!isHome && (
-          <p className="label">
+          <h2 className="label">
             {bannerLabel}
-          </p>
+          </h2>
         )}
       </nav>
 

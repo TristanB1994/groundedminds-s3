@@ -1,10 +1,10 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { orgJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, serviceJsonLd } from '../../src/data/seoSchema';
 
 const ServicesAnxiety = () => {
     const bannerLabel = "Anxiety";
-    const titleString = "Therapy for Anxiety | Grounded Minds";
+    const titleString = "Therapy for Anxiety | Grounded Minds Therapy";
     const descriptionString = "Discover relief from anxiety with Grounded Minds. Our therapists can help you learn how to manage and overcome anxiety.";
 
     return (
@@ -16,7 +16,7 @@ const ServicesAnxiety = () => {
                 imageAlt={descriptionString}
                 imageWidth={3000}
                 imageHeight={2000}
-                jsonLd={orgJsonLd()}
+                jsonLd={[orgJsonLd(), serviceJsonLd({ name: "Therapy for Anxiety", description: descriptionString, url: "https://www.groundedminds.ca/services/anxiety/" })]}
             />
             <section className="content">
                 <p className="pb10 aaa">
@@ -33,9 +33,9 @@ const ServicesAnxiety = () => {
                 </div>
                 <div className="sidesplt">
                     <div className="pb30" id="consult">
-                        <h3 className="sessions caps up">
+                        <h2 className="sessions caps up">
                             Signs That Anxiety May Be A Problem:
-                        </h3>
+                        </h2>
                         <section className="content">
                             <div className="pb10 specialtiesli">
                                 <ul className="aaa aaaL">

@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { orgJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, serviceJsonLd } from '../../src/data/seoSchema';
 import TeamMember from '../../src/components/TeamMember';
 import teamMembers from '../../src/data/teamMembers';
 
@@ -18,14 +18,14 @@ const ServicesIndividualTherapy = () => {
                 imageAlt={descriptionString}
                 imageWidth={8192}
                 imageHeight={5464}
-                jsonLd={orgJsonLd()}
+                jsonLd={[orgJsonLd(), serviceJsonLd({ name: "Individual Therapy", description: descriptionString, url: "https://www.groundedminds.ca/services/individual-therapy/" })]}
             />
             <section className="content">        
                 <div className="sidesplt">            
                     <div className="">                
-                        <h3 className="caps sessions">             
+                        <h2 className="caps sessions">             
                             Virtual Therapy           
-                        </h3>        
+                        </h2>        
                     </div>         
                     <div className="">        
                         Grounded Minds offers virtual therapy to individuals across Ontario. We are passionate about providing counselling that is <span style={{ color: "rgb(158, 187, 145)" }}><i>accessible, compassionate + down to earth.</i></span>
@@ -47,9 +47,9 @@ const ServicesIndividualTherapy = () => {
                         <br/><br/>        
                     </div>
                     <div>      
-                        <p className="question">   
+                        <h2 className="question">   
                             Our Team           
-                        </p>
+                        </h2>
                     </div>
                 </div>
             </section>
