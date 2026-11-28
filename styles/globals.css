@@ -2352,6 +2352,13 @@ input[type=text], select, textarea {
         display: none;
     }
 
+    /* h1#stretchhome keeps the exact mobile typography of the old p:first-of-type rule */
+    #homer h1:first-of-type
+    {
+        font-size: 22px;
+        letter-spacing: 3px;
+    }
+
     .homebanner 
     {
         font-size: 20px;
