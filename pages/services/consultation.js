@@ -20,11 +20,12 @@ const ServicesClinicalConsult = () => {
                 image="https://www.groundedminds.ca/homepage.jpeg"
                 imageAlt={descriptionString}
             />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@type\": \"Service\", \"@id\": \"https://www.groundedminds.ca/#organization\", \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/services/consultation/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Orillia\", \"addressRegion\": \"ON\", \"addressCountry\": \"CA\"}, \"areaServed\": \"Ontario, Canada\", \"sameAs\": [\"https://www.instagram.com/groundedmindstherapy\", \"https://www.facebook.com/groundedmindstherapy\"], \"serviceType\": \"Clinical consultation for therapists\"}]" }} />
             <div>
                 {/* <!-- Jump Angie's Picture to Angie's title -->  */}
-                <p className="question">
-                    Meet Our Consultants        
-                </p>
+                <h1 className="question">
+                    Meet Our Consultants                        
+                </h1>
             </div>
             <section className="content consultation_thumbnail_grid">
                 {/* Angie Consultation Section */}

@@ -36,6 +36,7 @@ const Home = () => {
                 </div>
             </div>
             <br/>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@type\": \"MedicalBusiness\", \"@id\": \"https://www.groundedminds.ca/#organization\", \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Orillia\", \"addressRegion\": \"ON\", \"addressCountry\": \"CA\"}, \"areaServed\": \"Ontario, Canada\", \"sameAs\": [\"https://www.instagram.com/groundedmindstherapy\", \"https://www.facebook.com/groundedmindstherapy\"]}, {\"@type\": \"WebSite\", \"url\": \"https://www.groundedminds.ca/\", \"name\": \"Grounded Minds Therapy\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}]" }} />
             <section className="content hfit">       
                 <div className="homedivert">           
                     <div className="card">              

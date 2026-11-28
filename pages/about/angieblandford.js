@@ -14,8 +14,9 @@ const AboutAngieBlandford = () => {
                 image="https://www.groundedminds.ca/portrait.jpeg"
                 imageAlt="Angie Blandford OCD, PTSD and anxiety Specialist"
             />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@type\": \"MedicalBusiness\", \"@id\": \"https://www.groundedminds.ca/#organization\", \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Orillia\", \"addressRegion\": \"ON\", \"addressCountry\": \"CA\"}, \"areaServed\": \"Ontario, Canada\", \"sameAs\": [\"https://www.instagram.com/groundedmindstherapy\", \"https://www.facebook.com/groundedmindstherapy\"]}, {\"@type\": \"Person\", \"name\": \"Angie Blandford\", \"jobTitle\": \"Registered Social Worker (MSW, RSW), Founder\", \"url\": \"https://www.groundedminds.ca/about/angieblandford/\", \"worksFor\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"knowsAbout\": [\"anxiety disorders\", \"OCD\", \"PTSD\"]}]" }} />
             <div>
-                <p className="question">Angie Blandford</p>
+                <h1 className="question">Angie Blandford</h1>
             </div>
             <section className="content">
                 <div className="portrait">

@@ -14,6 +14,7 @@ const ServicesOcd = () => {
                 image="https://www.groundedminds.ca/aboutmidbanner.jpg"
                 imageAlt={descriptionString}
             />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@type\": \"Service\", \"@id\": \"https://www.groundedminds.ca/#organization\", \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/services/ocd/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Orillia\", \"addressRegion\": \"ON\", \"addressCountry\": \"CA\"}, \"areaServed\": \"Ontario, Canada\", \"sameAs\": [\"https://www.instagram.com/groundedmindstherapy\", \"https://www.facebook.com/groundedmindstherapy\"], \"serviceType\": \"Therapy for OCD (ERP, ACT, ICBT)\"}]" }} />
             <section className="content">
                 <div id="consult">
                     <h3 className="caps sessions">What is Obsessive-Compulsive Disorder (OCD)?</h3>

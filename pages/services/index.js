@@ -15,6 +15,7 @@ const ServicesAll = () => {
 
                 <meta property="og:url" content="https://www.groundedminds.ca/services" />
                 <meta property="og:type" content="website" />
+            <link rel="canonical" href="https://www.groundedminds.ca/services/" />
                 <meta property="og:title" content={titleString} />
                 <meta property="og:description" content={descriptionString} />
                 <meta property="og:image" content="https://www.groundedminds.ca/virtualtherapy.jpeg" />
@@ -22,6 +23,7 @@ const ServicesAll = () => {
                 <meta property="og:image:height" content="300" />
                 <meta property="og:image:width" content="300" />
             </Head>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@type\": \"MedicalBusiness\", \"@id\": \"https://www.groundedminds.ca/#organization\", \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Orillia\", \"addressRegion\": \"ON\", \"addressCountry\": \"CA\"}, \"areaServed\": \"Ontario, Canada\", \"sameAs\": [\"https://www.instagram.com/groundedmindstherapy\", \"https://www.facebook.com/groundedmindstherapy\"]}, {\"@type\": \"ItemList\", \"url\": \"https://www.groundedminds.ca/services/\", \"name\": \"Services | Grounded Minds Therapy\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Individual Therapy\", \"item\": \"https://www.groundedminds.ca/services/individual-therapy/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Therapy for Anxiety\", \"item\": \"https://www.groundedminds.ca/services/anxiety/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Therapy for OCD\", \"item\": \"https://www.groundedminds.ca/services/ocd/\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"Therapy for Trauma and PTSD\", \"item\": \"https://www.groundedminds.ca/services/trauma/\"}, {\"@type\": \"ListItem\", \"position\": 5, \"name\": \"Clinical Consultation\", \"item\": \"https://www.groundedminds.ca/services/consultation/\"}]}]" }} />
             <section className="content">        
                 <p className="pb40 pt20" id="servicetag">       
                     Grounded Minds offers virtual counselling and psychotherapy services to individuals across Ontario.      

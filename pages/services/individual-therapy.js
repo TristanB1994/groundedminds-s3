@@ -16,6 +16,7 @@ const ServicesIndividualTherapy = () => {
                 image="https://www.groundedminds.ca/virtualtherapy.jpeg"
                 imageAlt={descriptionString}
             />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@type\": \"Service\", \"@id\": \"https://www.groundedminds.ca/#organization\", \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/services/individual-therapy/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Orillia\", \"addressRegion\": \"ON\", \"addressCountry\": \"CA\"}, \"areaServed\": \"Ontario, Canada\", \"sameAs\": [\"https://www.instagram.com/groundedmindstherapy\", \"https://www.facebook.com/groundedmindstherapy\"], \"serviceType\": \"Individual therapy\"}]" }} />
             <section className="content">        
                 <div className="sidesplt">            
                     <div className="">                

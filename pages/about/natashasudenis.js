@@ -14,8 +14,9 @@ const AboutNatashaSudenis = () => {
                 image="https://www.groundedminds.ca/natasha.jpeg"
                 imageAlt="Natasha Sudenis therapist specialized in anxiety, OCD, PTSD, eating disorders and borderline personality disorder"
             />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@type\": \"MedicalBusiness\", \"@id\": \"https://www.groundedminds.ca/#organization\", \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Orillia\", \"addressRegion\": \"ON\", \"addressCountry\": \"CA\"}, \"areaServed\": \"Ontario, Canada\", \"sameAs\": [\"https://www.instagram.com/groundedmindstherapy\", \"https://www.facebook.com/groundedmindstherapy\"]}, {\"@type\": \"Person\", \"name\": \"Natasha Sudenis\", \"jobTitle\": \"Registered Social Worker (RSW)\", \"url\": \"https://www.groundedminds.ca/about/natashasudenis/\", \"worksFor\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"knowsAbout\": [\"OCD\", \"anxiety disorders\", \"eating disorders\", \"perfectionism\", \"chronic illness\"]}]" }} />
             <div>
-                <p className="question">Natasha Sudenis</p>
+                <h1 className="question">Natasha Sudenis</h1>
             </div>
             <section className="content pb10">
                 <div className="portrait-reverse">

@@ -14,8 +14,9 @@ const AboutDanielleKirshenbaum = () => {
                 image="https://www.groundedminds.ca/headshotdanielle.png"
                 imageAlt="Danielle Kirshenbaum, therapist specialized in anxiety, OCD, Perinatal mental health and psychosis."
             />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@type\": \"MedicalBusiness\", \"@id\": \"https://www.groundedminds.ca/#organization\", \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Orillia\", \"addressRegion\": \"ON\", \"addressCountry\": \"CA\"}, \"areaServed\": \"Ontario, Canada\", \"sameAs\": [\"https://www.instagram.com/groundedmindstherapy\", \"https://www.facebook.com/groundedmindstherapy\"]}, {\"@type\": \"Person\", \"name\": \"Danielle Kirshenbaum\", \"jobTitle\": \"Registered Social Worker (MSW, RSW)\", \"url\": \"https://www.groundedminds.ca/about/daniellekirshenbaum/\", \"worksFor\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"knowsAbout\": [\"anxiety disorders\", \"OCD\", \"perinatal mental health\", \"psychosis\"]}]" }} />
             <div>
-                <p className="question">Danielle Kirshenbaum</p>
+                <h1 className="question">Danielle Kirshenbaum</h1>
             </div>
             <section className="content">
                 <div className="portrait portrait-reverse">

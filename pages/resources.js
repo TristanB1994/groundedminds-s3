@@ -15,6 +15,7 @@ function Resources() {
         <meta name="description" content={descriptionString} />
         <meta property="og:url" content="https://www.groundedminds.ca/resources" />
         <meta property="og:type" content="website" />
+        <link rel="canonical" href="https://www.groundedminds.ca/resources/" />
         <meta property="og:title" content={ titleString } />
         <meta property="og:description" content={ descriptionString } />
         <meta property="og:image" content="https://www.groundedminds.ca/eucs.jpeg" />
@@ -22,11 +23,12 @@ function Resources() {
         <meta property="og:image:height" content="300" />
         <meta property="og:image:width" content="300" />
       </Head>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@type\": \"MedicalBusiness\", \"@id\": \"https://www.groundedminds.ca/#organization\", \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Orillia\", \"addressRegion\": \"ON\", \"addressCountry\": \"CA\"}, \"areaServed\": \"Ontario, Canada\", \"sameAs\": [\"https://www.instagram.com/groundedmindstherapy\", \"https://www.facebook.com/groundedmindstherapy\"]}, {\"@type\": \"WebPage\", \"url\": \"https://www.groundedminds.ca/resources/\", \"name\": \"Resources | Grounded Minds Therapy\"}]" }} />
 
       <main>
-        <section className="question">
+        <h1 className="question">
           Crisis + Distress Resources
-        </section>
+        </h1>
 
         <section className="availability">
             Canada's Suicide Crisis Hotline: 
