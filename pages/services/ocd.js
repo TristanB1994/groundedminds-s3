@@ -1,4 +1,5 @@
 import React from 'react';
+import Head from 'next/head';
 import SEO from '../../src/components/SEO';
 
 const ServicesOcd = () => {
@@ -14,6 +15,9 @@ const ServicesOcd = () => {
                 image="https://www.groundedminds.ca/aboutmidbanner.jpg"
                 imageAlt={descriptionString}
             />
+            <Head>
+                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"@id\":\"https://www.groundedminds.ca/services/ocd/#service\",\"name\":\"Therapy for OCD | Grounded Minds Therapy\",\"description\":\"Our therapists are OCD experts. We offer Exposure and Response Prevention (ERP), Acceptance and Commitment Therapy (ACT) and Inference-Based Cognitive Behavioural Therapy (I-CBT).\",\"serviceType\":\"Therapy for OCD | Grounded Minds Therapy\",\"provider\":{\"@id\":\"https://www.groundedminds.ca/#organization\"},\"url\":\"https://www.groundedminds.ca/services/ocd/\"}"}} />
+            </Head>
             <section className="content">
                 <div id="consult">
                     <h3 className="caps sessions">What is Obsessive-Compulsive Disorder (OCD)?</h3>

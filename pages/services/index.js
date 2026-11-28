@@ -20,7 +20,7 @@ const ServicesAll = () => {
                 <meta property="og:image" content="https://www.groundedminds.ca/virtualtherapy.jpeg" />
                 <meta property="og:image:alt" content={descriptionString} />
                 <meta property="og:image:height" content="300" />
-                <meta property="og:image:width" content="300" />
+                <meta property="og:image:width" content="300" />                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"@id\":\"https://www.groundedminds.ca/services/#itemlist\",\"name\":\"Services | Grounded Minds Therapy\",\"description\":\"Grounded Minds offers virtual counselling and consultation services to individuals across Ontario. We combine compassionate talk therapy with skills-based techniques to support people with anxiety, OCD and PTSD.\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@id\":\"https://www.groundedminds.ca/services/anxiety/#service\"}},{\"@type\":\"ListItem\",\"position\":2,\"item\":{\"@id\":\"https://www.groundedminds.ca/services/ocd/#service\"}},{\"@type\":\"ListItem\",\"position\":3,\"item\":{\"@id\":\"https://www.groundedminds.ca/services/trauma/#service\"}},{\"@type\":\"ListItem\",\"position\":4,\"item\":{\"@id\":\"https://www.groundedminds.ca/services/individual-therapy/#service\"}},{\"@type\":\"ListItem\",\"position\":5,\"item\":{\"@id\":\"https://www.groundedminds.ca/services/consultation/#service\"}}]}"}} />                <link rel="canonical" href="https://www.groundedminds.ca/services/" />
             </Head>
             <section className="content">        
                 <p className="pb40 pt20" id="servicetag">       

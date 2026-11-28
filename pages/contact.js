@@ -1,4 +1,5 @@
 import React from 'react';
+import Head from 'next/head';
 import SEO from '../src/components/SEO';
 
 const Contact = () => {
@@ -14,6 +15,9 @@ const Contact = () => {
                 image="https://www.groundedminds.ca/contact_banner.jpg"
                 imageAlt={descriptionString}
             />
+            <Head>
+                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"ContactPage\",\"@id\":\"https://www.groundedminds.ca/contact/#webpage\",\"url\":\"https://www.groundedminds.ca/contact/\",\"name\":\"Contact | Grounded Minds Therapy\",\"description\":\"Get in touch to schedule a free consultation call, book a therapy session, or ask any questions you might have. We'd love to hear from you!\",\"publisher\":{\"@id\":\"https://www.groundedminds.ca/#organization\"},\"contactPoint\":{\"@type\":\"ContactPoint\",\"telephone\":\"+1-289-212-6486\",\"email\":\"hello@groundedminds.ca\",\"contactType\":\"customer service\",\"availableLanguage\":\"English\"}}"}} />
+            </Head>
             <section className="content mb32">         
                 <div className="touchlayout">            
                     <div className="verticle">                

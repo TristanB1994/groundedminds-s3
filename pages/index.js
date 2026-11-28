@@ -1,4 +1,5 @@
 import React from 'react';
+import Head from 'next/head';
 import SEO from '../src/components/SEO';
 import Link from 'next/link';
 
@@ -14,6 +15,10 @@ const Home = () => {
                 image="https://www.groundedminds.ca/homepg.jpeg"
                 imageAlt={descriptionString}
             />
+            <Head>
+                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"MedicalBusiness\",\"@id\":\"https://www.groundedminds.ca/#organization\",\"name\":\"Grounded Minds Therapy\",\"url\":\"https://www.groundedminds.ca/\",\"description\":\"Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.\",\"telephone\":\"+1-289-212-6486\",\"email\":\"hello@groundedminds.ca\",\"areaServed\":{\"@type\":\"AdministrativeArea\",\"name\":\"Ontario, Canada\"},\"knowsAbout\":[\"anxiety disorders\",\"obsessive-compulsive disorder (OCD)\",\"trauma and PTSD\",\"virtual therapy\"]}"}} />
+                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://www.groundedminds.ca/#website\",\"url\":\"https://www.groundedminds.ca/\",\"name\":\"Grounded Minds Therapy\",\"publisher\":{\"@id\":\"https://www.groundedminds.ca/#organization\"}}"}} />
+            </Head>
             
             {/* Main Content */}
             <section className="content hfit widemb">    

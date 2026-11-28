@@ -1,4 +1,5 @@
 import React, { useRef } from 'react';
+import Head from 'next/head';
 import SEO from '../../src/components/SEO';
 
 const ServicesClinicalConsult = () => {
@@ -20,11 +21,14 @@ const ServicesClinicalConsult = () => {
                 image="https://www.groundedminds.ca/homepage.jpeg"
                 imageAlt={descriptionString}
             />
+            <Head>
+                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"@id\":\"https://www.groundedminds.ca/services/consultation/#service\",\"name\":\"Clinical Consultation | Grounded Minds Therapy\",\"description\":\"Grounded Minds offers clinical consultation to fellow therapists. There is a growing need for clinicians with expertise in OCD and anxiety disorders. We are passionate about supporting you in doing this important work.\",\"serviceType\":\"Clinical Consultation | Grounded Minds Therapy\",\"provider\":{\"@id\":\"https://www.groundedminds.ca/#organization\"},\"url\":\"https://www.groundedminds.ca/services/consultation/\"}"}} />
+            </Head>
             <div>
                 {/* <!-- Jump Angie's Picture to Angie's title -->  */}
-                <p className="question">
+                <h1 className="question">
                     Meet Our Consultants        
-                </p>
+                </h1>
             </div>
             <section className="content consultation_thumbnail_grid">
                 {/* Angie Consultation Section */}

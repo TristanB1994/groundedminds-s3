@@ -1,4 +1,5 @@
 import React from 'react';
+import Head from 'next/head';
 import SEO from '../../src/components/SEO';
 
 const ServicesAnxiety = () => {
@@ -14,6 +15,9 @@ const ServicesAnxiety = () => {
                 image="https://www.groundedminds.ca/anxiety-photo.jpeg"
                 imageAlt={descriptionString}
             />
+            <Head>
+                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"@id\":\"https://www.groundedminds.ca/services/anxiety/#service\",\"name\":\"Therapy for Anxiety | Grounded Minds\",\"description\":\"Discover relief from anxiety with Grounded Minds. Our therapists can help you learn how to manage and overcome anxiety.\",\"serviceType\":\"Therapy for Anxiety | Grounded Minds\",\"provider\":{\"@id\":\"https://www.groundedminds.ca/#organization\"},\"url\":\"https://www.groundedminds.ca/services/anxiety/\"}"}} />
+            </Head>
             <section className="content">
                 <p className="pb10 aaa">
                     <br />

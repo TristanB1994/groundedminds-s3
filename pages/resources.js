@@ -20,7 +20,7 @@ function Resources() {
         <meta property="og:image" content="https://www.groundedminds.ca/eucs.jpeg" />
         <meta property="og:image:alt" content={ descriptionString } />
         <meta property="og:image:height" content="300" />
-        <meta property="og:image:width" content="300" />
+        <meta property="og:image:width" content="300" />                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://www.groundedminds.ca/resources/#webpage\",\"url\":\"https://www.groundedminds.ca/resources/\",\"name\":\"Resources | Grounded Minds Therapy\",\"publisher\":{\"@id\":\"https://www.groundedminds.ca/#organization\"}}"}} />                <link rel="canonical" href="https://www.groundedminds.ca/resources/" />
       </Head>
 
       <main>
