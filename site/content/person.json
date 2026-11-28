@@ -1,0 +1,101 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "person.angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/angieblandford.js",
+          "note": "Credentials copied from the Education section; not checked against any register",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "person",
+        "name": "Angie Blandford",
+        "role": "Founder and Clinical Director",
+        "bio": "My goal is to provide a space where you can feel seen, heard and understood. Together, we will explore your symptoms and help you make sense of them. I'll introduce you to a variety of coping strategies that you can use in moments of anxiety as well as your day to day life.",
+        "credentials": [
+          {
+            "label": "Registered Social Worker (RSW), Ontario College of Social Workers and Social Service Workers (OCSWSSW)",
+            "verified": false
+          },
+          {
+            "label": "Master of Social Work (MSW), University of Toronto",
+            "verified": false
+          },
+          {
+            "label": "Bachelor of Science (BSc) in Psychology: Brain and Cognition, University of Guelph",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "person.danielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/daniellekirshenbaum.js",
+          "note": "Credentials copied from the Education section; not checked against any register",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "person",
+        "name": "Danielle Kirshenbaum",
+        "role": "Therapist",
+        "bio": "I am an empathetic, compassionate, down-to-earth therapist. Whether it is OCD, anxiety, depression, psychosis, or general life stressors affecting your mood and day-to-day functioning, I am here to figure it out with you.",
+        "credentials": [
+          {
+            "label": "Registered Social Worker (RSW), Ontario College of Social Workers and Social Service Workers (OCSWSSW)",
+            "verified": false
+          },
+          {
+            "label": "Master of Social Work (MSW), York University",
+            "verified": false
+          },
+          {
+            "label": "Bachelor of Arts (BA), Western University",
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "person.natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/natashasudenis.js",
+          "note": "Credentials copied from the Education section; not checked against any register",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "person",
+        "name": "Natasha Sudenis",
+        "role": "Therapist",
+        "bio": "I help clients understand the mental loops that keep them caught—those persistent “what if” thoughts, urges to analyze, and rituals that bring short-term relief but strengthen anxiety over time.",
+        "credentials": [
+          {
+            "label": "Registered Psychotherapist (Qualifying), College of Registered Psychotherapists of Ontario (CRPO)",
+            "verified": false
+          },
+          {
+            "label": "Master of Arts in Counselling Psychology (MACP)",
+            "verified": false
+          },
+          {
+            "label": "Graduate degree in Expressive Arts Therapy",
+            "verified": false
+          }
+        ]
+      }
+    }
+  ]
+}

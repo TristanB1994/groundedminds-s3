@@ -1,0 +1,365 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "action.about",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet our team",
+        "target": {
+          "to": "page",
+          "page": "about"
+        }
+      }
+    },
+    {
+      "id": "action.book",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/contact.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book online",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/"
+        }
+      }
+    },
+    {
+      "id": "action.book-angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/angieblandford.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book with Angie",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/1"
+        }
+      }
+    },
+    {
+      "id": "action.book-consultation",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Schedule a free consultation call",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/"
+        }
+      }
+    },
+    {
+      "id": "action.book-danielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/daniellekirshenbaum.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book with Danielle",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/6"
+        }
+      }
+    },
+    {
+      "id": "action.book-natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/natashasudenis.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book with Natasha",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/11"
+        }
+      }
+    },
+    {
+      "id": "action.call-988",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Call or text 988",
+        "target": {
+          "to": "external",
+          "url": "tel:988"
+        }
+      }
+    },
+    {
+      "id": "action.contact",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Get in touch",
+        "target": {
+          "to": "page",
+          "page": "contact"
+        }
+      }
+    },
+    {
+      "id": "action.crisis-lines",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Find a crisis line",
+        "target": {
+          "to": "page",
+          "page": "resources"
+        }
+      }
+    },
+    {
+      "id": "action.email-angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/angieblandford.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Email Angie",
+        "target": {
+          "to": "external",
+          "url": "mailto:angie@groundedminds.ca"
+        }
+      }
+    },
+    {
+      "id": "action.email-danielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/daniellekirshenbaum.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Email Danielle",
+        "target": {
+          "to": "external",
+          "url": "mailto:danielle@groundedminds.ca"
+        }
+      }
+    },
+    {
+      "id": "action.email-natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/natashasudenis.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Email Natasha",
+        "target": {
+          "to": "external",
+          "url": "mailto:natasha@groundedminds.ca"
+        }
+      }
+    },
+    {
+      "id": "action.faq",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Read our FAQs",
+        "target": {
+          "to": "page",
+          "page": "faq"
+        }
+      }
+    },
+    {
+      "id": "action.home",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Go to the home page",
+        "target": {
+          "to": "page",
+          "page": "home"
+        }
+      }
+    },
+    {
+      "id": "action.meet-angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet Angie",
+        "target": {
+          "to": "page",
+          "page": "angie-blandford"
+        }
+      }
+    },
+    {
+      "id": "action.meet-danielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet Danielle",
+        "target": {
+          "to": "page",
+          "page": "danielle-kirshenbaum"
+        }
+      }
+    },
+    {
+      "id": "action.meet-natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet Natasha",
+        "target": {
+          "to": "page",
+          "page": "natasha-sudenis"
+        }
+      }
+    },
+    {
+      "id": "action.resources",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "See free and low-cost resources",
+        "target": {
+          "to": "page",
+          "page": "resources"
+        }
+      }
+    }
+  ]
+}

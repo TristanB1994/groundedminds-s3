@@ -1,18 +1,32 @@
 {
+  "schema": "sitekit.content/1",
   "records": [
     {
+      "id": "business",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:src/components/Footer.jsx",
+          "note": "Mailing address from the footer; phone and email from pages/contact.js and src/data/seoSchema.js",
+          "retrieved": "2026-11-28"
+        }
+      ],
       "data": {
-        "email": "hello@example.com",
-        "hours": [],
         "kind": "business",
         "name": "Grounded Minds Therapy",
-        "summary": "TODO"
-      },
-      "id": "business",
-      "revision": 1,
-      "sources": [],
-      "status": "draft"
+        "summary": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.",
+        "email": "hello@groundedminds.ca",
+        "phone": "289-212-6486",
+        "address": {
+          "street": "PO Box 99900 QF 685 798, STN Main",
+          "locality": "Orillia",
+          "region": "ON",
+          "postal_code": "L3V 0G1",
+          "country": "Canada"
+        },
+        "hours": []
+      }
     }
-  ],
-  "schema": "sitekit.content/1"
+  ]
 }

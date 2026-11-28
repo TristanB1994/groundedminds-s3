@@ -1,61 +1,529 @@
 {
-  "navigation": [
-    {
-      "label": "Home",
-      "page": "home"
-    },
-    {
-      "label": "Contact",
-      "page": "contact"
-    }
-  ],
+  "schema": "sitekit.composition/1",
   "pages": [
     {
       "id": "home",
+      "route": "/",
       "meta": "meta.home",
       "pattern": "landing",
-      "route": "/",
       "sections": [
         {
           "component": "hero",
+          "id": "intro",
+          "variant": "centered",
           "copy": "copy.home",
-          "id": "intro"
+          "action": "action.book-consultation",
+          "media": "media.home"
+        },
+        {
+          "component": "service_list",
+          "id": "services",
+          "variant": "cards",
+          "heading": "copy.home-services",
+          "services": [
+            "service.individual-therapy",
+            "service.anxiety",
+            "service.ocd",
+            "service.trauma"
+          ]
+        },
+        {
+          "component": "call_to_action",
+          "id": "team",
+          "copy": "copy.home-team",
+          "action": "action.about"
+        },
+        {
+          "component": "call_to_action",
+          "id": "faq",
+          "copy": "copy.home-faq",
+          "action": "action.faq"
+        },
+        {
+          "component": "call_to_action",
+          "id": "contact",
+          "copy": "copy.home-contact",
+          "action": "action.contact"
         }
       ]
     },
     {
       "id": "contact",
+      "route": "/contact/",
       "meta": "meta.contact",
       "pattern": "contact",
-      "route": "/contact/",
       "sections": [
         {
           "component": "hero",
+          "id": "intro",
+          "variant": "start",
           "copy": "copy.contact",
-          "id": "intro"
+          "action": "action.book",
+          "media": "media.contact"
         },
         {
-          "business": "business",
           "component": "contact",
+          "id": "details",
           "heading": "copy.details",
-          "id": "details"
+          "business": "business"
         }
       ]
     },
     {
       "id": "not-found",
+      "route": "/404/",
       "meta": "meta.not-found",
       "pattern": "not_found",
-      "route": "/404/",
       "sections": [
         {
           "component": "hero",
+          "id": "intro",
+          "variant": "start",
           "copy": "copy.not-found",
-          "id": "intro"
+          "action": "action.home"
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "route": "/about/",
+      "meta": "meta.about",
+      "pattern": "standard",
+      "sections": [
+        {
+          "component": "hero",
+          "id": "intro",
+          "variant": "start",
+          "copy": "copy.about",
+          "action": "action.book"
+        },
+        {
+          "component": "prose",
+          "id": "approach",
+          "copy": "copy.about-approach"
+        },
+        {
+          "component": "team",
+          "id": "team",
+          "heading": "copy.about-team",
+          "people": [
+            "person.natasha",
+            "person.danielle",
+            "person.angie"
+          ]
+        },
+        {
+          "component": "call_to_action",
+          "id": "natasha",
+          "copy": "copy.about-meet-natasha",
+          "action": "action.meet-natasha"
+        },
+        {
+          "component": "call_to_action",
+          "id": "danielle",
+          "copy": "copy.about-meet-danielle",
+          "action": "action.meet-danielle"
+        },
+        {
+          "component": "call_to_action",
+          "id": "angie",
+          "copy": "copy.about-meet-angie",
+          "action": "action.meet-angie"
+        }
+      ]
+    },
+    {
+      "id": "angie-blandford",
+      "route": "/about/angieblandford/",
+      "meta": "meta.angie-blandford",
+      "pattern": "standard",
+      "sections": [
+        {
+          "component": "hero",
+          "id": "intro",
+          "variant": "start",
+          "copy": "copy.angie",
+          "action": "action.book-angie",
+          "media": "media.angie"
+        },
+        {
+          "component": "team",
+          "id": "profile",
+          "heading": "copy.angie-about",
+          "people": [
+            "person.angie"
+          ]
+        },
+        {
+          "component": "prose",
+          "id": "approach",
+          "copy": "copy.angie-approach"
+        },
+        {
+          "component": "prose",
+          "id": "specialties",
+          "copy": "copy.angie-specialties"
+        },
+        {
+          "component": "prose",
+          "id": "availability",
+          "copy": "copy.angie-availability"
+        },
+        {
+          "component": "call_to_action",
+          "id": "contact",
+          "copy": "copy.angie-contact",
+          "action": "action.email-angie"
+        }
+      ]
+    },
+    {
+      "id": "danielle-kirshenbaum",
+      "route": "/about/daniellekirshenbaum/",
+      "meta": "meta.danielle-kirshenbaum",
+      "pattern": "standard",
+      "sections": [
+        {
+          "component": "hero",
+          "id": "intro",
+          "variant": "start",
+          "copy": "copy.danielle",
+          "action": "action.book-danielle",
+          "media": "media.danielle"
+        },
+        {
+          "component": "team",
+          "id": "profile",
+          "heading": "copy.danielle-about",
+          "people": [
+            "person.danielle"
+          ]
+        },
+        {
+          "component": "prose",
+          "id": "approach",
+          "copy": "copy.danielle-approach"
+        },
+        {
+          "component": "prose",
+          "id": "specialties",
+          "copy": "copy.danielle-specialties"
+        },
+        {
+          "component": "prose",
+          "id": "availability",
+          "copy": "copy.danielle-availability"
+        },
+        {
+          "component": "call_to_action",
+          "id": "contact",
+          "copy": "copy.danielle-contact",
+          "action": "action.email-danielle"
+        }
+      ]
+    },
+    {
+      "id": "natasha-sudenis",
+      "route": "/about/natashasudenis/",
+      "meta": "meta.natasha-sudenis",
+      "pattern": "standard",
+      "sections": [
+        {
+          "component": "hero",
+          "id": "intro",
+          "variant": "start",
+          "copy": "copy.natasha",
+          "action": "action.book-natasha",
+          "media": "media.natasha"
+        },
+        {
+          "component": "team",
+          "id": "profile",
+          "heading": "copy.natasha-about",
+          "people": [
+            "person.natasha"
+          ]
+        },
+        {
+          "component": "prose",
+          "id": "approach",
+          "copy": "copy.natasha-approach"
+        },
+        {
+          "component": "prose",
+          "id": "specialties",
+          "copy": "copy.natasha-specialties"
+        },
+        {
+          "component": "prose",
+          "id": "availability",
+          "copy": "copy.natasha-availability"
+        },
+        {
+          "component": "call_to_action",
+          "id": "contact",
+          "copy": "copy.natasha-contact",
+          "action": "action.email-natasha"
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "route": "/services/",
+      "meta": "meta.services",
+      "pattern": "listing",
+      "sections": [
+        {
+          "component": "hero",
+          "id": "intro",
+          "variant": "start",
+          "copy": "copy.services",
+          "action": "action.book",
+          "media": "media.virtual-therapy"
+        },
+        {
+          "component": "service_list",
+          "id": "list",
+          "variant": "rows",
+          "heading": "copy.services-list",
+          "services": [
+            "service.individual-therapy",
+            "service.consultation-call",
+            "service.anxiety",
+            "service.ocd",
+            "service.trauma",
+            "service.consultation"
+          ]
+        },
+        {
+          "component": "prose",
+          "id": "coverage",
+          "copy": "copy.coverage"
+        },
+        {
+          "component": "call_to_action",
+          "id": "free",
+          "copy": "copy.services-free",
+          "action": "action.resources"
+        }
+      ]
+    },
+    {
+      "id": "individual-therapy",
+      "route": "/services/individual-therapy/",
+      "meta": "meta.individual-therapy",
+      "pattern": "service",
+      "sections": [
+        {
+          "component": "service_detail",
+          "id": "detail",
+          "service": "service.individual-therapy"
+        },
+        {
+          "component": "team",
+          "id": "team",
+          "heading": "copy.therapist-match",
+          "people": [
+            "person.natasha",
+            "person.danielle",
+            "person.angie"
+          ]
+        },
+        {
+          "component": "call_to_action",
+          "id": "next",
+          "copy": "copy.get-started",
+          "action": "action.book-consultation"
+        }
+      ]
+    },
+    {
+      "id": "anxiety",
+      "route": "/services/anxiety/",
+      "meta": "meta.anxiety",
+      "pattern": "service",
+      "sections": [
+        {
+          "component": "service_detail",
+          "id": "detail",
+          "service": "service.anxiety"
+        },
+        {
+          "component": "call_to_action",
+          "id": "next",
+          "copy": "copy.get-started",
+          "action": "action.book-consultation"
+        }
+      ]
+    },
+    {
+      "id": "ocd",
+      "route": "/services/ocd/",
+      "meta": "meta.ocd",
+      "pattern": "service",
+      "sections": [
+        {
+          "component": "service_detail",
+          "id": "detail",
+          "service": "service.ocd"
+        },
+        {
+          "component": "call_to_action",
+          "id": "next",
+          "copy": "copy.get-started",
+          "action": "action.book-consultation"
+        }
+      ]
+    },
+    {
+      "id": "trauma",
+      "route": "/services/trauma/",
+      "meta": "meta.trauma",
+      "pattern": "service",
+      "sections": [
+        {
+          "component": "service_detail",
+          "id": "detail",
+          "service": "service.trauma"
+        },
+        {
+          "component": "call_to_action",
+          "id": "next",
+          "copy": "copy.get-started",
+          "action": "action.book-consultation"
+        }
+      ]
+    },
+    {
+      "id": "consultation",
+      "route": "/services/consultation/",
+      "meta": "meta.consultation",
+      "pattern": "service",
+      "sections": [
+        {
+          "component": "service_detail",
+          "id": "detail",
+          "service": "service.consultation"
+        },
+        {
+          "component": "team",
+          "id": "consultants",
+          "heading": "copy.consultants",
+          "people": [
+            "person.angie"
+          ]
+        },
+        {
+          "component": "call_to_action",
+          "id": "next",
+          "copy": "copy.book-angie",
+          "action": "action.book-angie"
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "route": "/faq/",
+      "meta": "meta.faq",
+      "pattern": "standard",
+      "sections": [
+        {
+          "component": "hero",
+          "id": "intro",
+          "variant": "start",
+          "copy": "copy.faq",
+          "media": "media.faq"
+        },
+        {
+          "component": "faq",
+          "id": "questions",
+          "heading": "copy.faq-list",
+          "items": [
+            "faq.first-session",
+            "faq.virtual-fit",
+            "faq.virtual-benefits",
+            "faq.who-suitable",
+            "faq.virtual-risks",
+            "faq.who-not-suitable",
+            "faq.insurance",
+            "faq.payment",
+            "faq.sliding-scale"
+          ]
+        },
+        {
+          "component": "call_to_action",
+          "id": "more",
+          "copy": "copy.faq-more",
+          "action": "action.contact"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "route": "/resources/",
+      "meta": "meta.resources",
+      "pattern": "standard",
+      "sections": [
+        {
+          "component": "hero",
+          "id": "intro",
+          "variant": "start",
+          "copy": "copy.resources"
+        },
+        {
+          "component": "notice",
+          "id": "crisis",
+          "notice": "notice.crisis-now"
+        },
+        {
+          "component": "prose",
+          "id": "crisis-lines",
+          "copy": "copy.crisis-lines"
+        },
+        {
+          "component": "prose",
+          "id": "free",
+          "copy": "copy.free-resources"
+        },
+        {
+          "component": "prose",
+          "id": "low-cost",
+          "copy": "copy.low-cost-resources"
+        },
+        {
+          "component": "call_to_action",
+          "id": "missing",
+          "copy": "copy.resources-missing",
+          "action": "action.contact"
         }
       ]
     }
   ],
-  "schema": "sitekit.composition/1",
+  "navigation": [
+    {
+      "page": "home",
+      "label": "Home"
+    },
+    {
+      "page": "about",
+      "label": "About"
+    },
+    {
+      "page": "services",
+      "label": "Services"
+    },
+    {
+      "page": "faq",
+      "label": "FAQ"
+    },
+    {
+      "page": "resources",
+      "label": "Resources"
+    },
+    {
+      "page": "contact",
+      "label": "Contact"
+    }
+  ],
   "footer_notice": "notice.crisis"
 }

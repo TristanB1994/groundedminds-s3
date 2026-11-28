@@ -1,0 +1,138 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "media.angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/portrait.jpeg",
+          "note": "Resized and re-encoded as JPEG to fit the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "angie-blandford.jpg",
+        "alt": "Angie Blandford, smiling, in front of a wooden fence",
+        "width": 600,
+        "height": 601
+      }
+    },
+    {
+      "id": "media.contact",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/contact_banner.jpg",
+          "note": "Resized and re-encoded as JPEG to fit the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "contact.jpg",
+        "alt": "A white mug printed with the word Begin on a wooden table",
+        "width": 1200,
+        "height": 800
+      }
+    },
+    {
+      "id": "media.danielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/headshotdanielle.png",
+          "note": "Resized and re-encoded as JPEG to fit the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "danielle-kirshenbaum.jpg",
+        "alt": "Danielle Kirshenbaum seated at a table, smiling",
+        "width": 600,
+        "height": 394
+      }
+    },
+    {
+      "id": "media.faq",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/faqspic.jpeg",
+          "note": "Resized and re-encoded as JPEG to fit the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "faq.jpg",
+        "alt": "A letter board on a stool that reads Hope Always",
+        "width": 1200,
+        "height": 900
+      }
+    },
+    {
+      "id": "media.home",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/homepg.jpeg",
+          "note": "Resized and re-encoded as JPEG to fit the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "home.jpg",
+        "alt": "Leaves of a rubber plant against a pale wall",
+        "width": 1200,
+        "height": 800
+      }
+    },
+    {
+      "id": "media.natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/natasha.jpeg",
+          "note": "Resized and re-encoded as JPEG to fit the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "natasha-sudenis.jpg",
+        "alt": "Natasha Sudenis, smiling, in front of a beige backdrop",
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "id": "media.virtual-therapy",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/virtualtherapy.jpeg",
+          "note": "Resized and re-encoded as JPEG to fit the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "virtual-therapy.jpg",
+        "alt": "A person on a sofa with a blanket and a mug, joining a session on a laptop",
+        "width": 1000,
+        "height": 667
+      }
+    }
+  ]
+}
