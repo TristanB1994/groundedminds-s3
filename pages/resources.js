@@ -1,5 +1,6 @@
 import React from 'react';
 import Head from 'next/head';
+import { webPageJsonLd } from '../src/data/seoSchema';
 import Link from 'next/link';
 import CenteredRow from '../src/components/CenteredRow';
 
@@ -22,6 +23,14 @@ function Resources() {
         <meta property="og:image:alt" content={ descriptionString } />
         <meta property="og:image:height" content="2574" />
         <meta property="og:image:width" content="3861" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd({
+            url: 'https://www.groundedminds.ca/resources/',
+            name: titleString,
+            description: descriptionString,
+          })) }}
+        />
       </Head>
 
       <main>

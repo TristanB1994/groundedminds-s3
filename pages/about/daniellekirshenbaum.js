@@ -15,6 +15,8 @@ const AboutDanielleKirshenbaum = () => {
                 image="https://www.groundedminds.ca/headshotdanielle.png"
                 imageAlt="Danielle Kirshenbaum, therapist specialized in anxiety, OCD, Perinatal mental health and psychosis."
                 jsonLd={personJsonLd({"name": "Danielle Kirshenbaum", "jobTitle": "Registered Social Worker (MSW, RSW), Psychotherapist", "url": "https://www.groundedminds.ca/about/daniellekirshenbaum/", "description": "Danielle Kirshenbaum is a Registered Social Worker who specializes in anxiety disorders, OCD, perinatal mental health and psychosis."})}
+
+                route="/about/daniellekirshenbaum"
             />
             <div>
                 <h2 className="question">Danielle Kirshenbaum</h2>

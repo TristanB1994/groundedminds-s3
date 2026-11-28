@@ -17,6 +17,8 @@ const Home = () => {
                 imageWidth={6000}
                 imageHeight={4000}
                 jsonLd={orgJsonLd()}
+
+                route="/"
             />
             
             {/* Main Content */}

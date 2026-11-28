@@ -8,10 +8,40 @@ const SITE = "https://www.groundedminds.ca";
 const PHONE = "+1-289-212-6486";
 const EMAIL = "hello@groundedminds.ca";
 
+/**
+ * WebPage node for a route. name/description mirror the page's head copy
+ * exactly (S5). `about` links the page to the practice entity.
+ */
+export const webPageJsonLd = ({ url, name, description }) => ({
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": url + "#webpage",
+  url,
+  name,
+  description,
+  about: { "@id": SITE + "/#organization" },
+});
+
+/**
+ * Service node for a condition/service subpage. name/description mirror that
+ * page's head copy exactly (S5). `provider` links to the practice entity.
+ */
+export const serviceJsonLd = ({ url, name, description }) => ({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": url + "#service",
+  url,
+  name,
+  description,
+  provider: { "@id": SITE + "/#organization" },
+  areaServed: { "@type": "State", name: "Ontario" },
+});
+
 /** Organization-level graph: practice entity + sameAs social profiles. */
 export const orgJsonLd = () => ({
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
+  "@id": SITE + "/#organization",
   name: "Grounded Minds Therapy",
   url: SITE + "/",
   description:
@@ -38,6 +68,7 @@ export const orgJsonLd = () => ({
 export const personJsonLd = ({ name, jobTitle, url, description }) => ({
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": url + "#person",
   name,
   jobTitle,
   url,
@@ -52,6 +83,7 @@ export const personJsonLd = ({ name, jobTitle, url, description }) => ({
 export const faqJsonLd = (questions) => ({
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": SITE + "/faq/#webpage",
   mainEntity: questions.map(({ q, a }) => ({
     "@type": "Question",
     name: q,

@@ -15,6 +15,8 @@ const Contact = () => {
                 image="https://www.groundedminds.ca/contact_banner.jpg"
                 imageAlt={descriptionString}
                 jsonLd={orgJsonLd()}
+
+                route="/contact"
                 imageWidth={2678}
                 imageHeight={1785}
             />
