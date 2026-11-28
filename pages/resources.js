@@ -21,7 +21,9 @@ function Resources() {
         <meta property="og:image:alt" content={ descriptionString } />
         <meta property="og:image:height" content="300" />
         <meta property="og:image:width" content="300" />
-      </Head>
+      
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"Explore free services and affordable therapy options. Get su\", \"description\": \"Explore free services and affordable therapy options. Get support from Canadian helplines and access mental health services. Your mental well-being matters.\", \"url\": \"https://www.groundedminds.ca/resources/\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}" }} />
+            <link rel="canonical" href="https://www.groundedminds.ca/resources/" /></Head>
 
       <main>
         <section className="question">

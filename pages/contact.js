@@ -14,6 +14,8 @@ const Contact = () => {
                 image="https://www.groundedminds.ca/contact_banner.jpg"
                 imageAlt={descriptionString}
             />
+            <link rel="canonical" href="https://www.groundedminds.ca/contact/" />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"ContactPage\", \"name\": \"Contact | Grounded Minds Therapy\", \"description\": \"Get in touch to schedule a free consultation call, book a therapy session, or ask any  questions you might have. We\", \"url\": \"https://www.groundedminds.ca/contact/\", \"mainEntity\": {\"@id\": \"https://www.groundedminds.ca/#organization\", \"email\": \"hello@groundedminds.ca\", \"telephone\": \"+1-289-212-6486\"}}" }} />
             <section className="content mb32">         
                 <div className="touchlayout">            
                     <div className="verticle">                

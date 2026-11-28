@@ -14,6 +14,8 @@ const ServicesTrauma = () => {
                 image="https://www.groundedminds.ca/trauma.jpeg"
                 imageAlt={descriptionString}
             />
+            <link rel="canonical" href="https://www.groundedminds.ca/services/trauma/" />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"Therapy for Trauma and PTSD\", \"description\": \"Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.\", \"areaServed\": \"Ontario, Canada\", \"provider\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"url\": \"https://www.groundedminds.ca/services/trauma/\"}" }} />
             <section className="content">
                 <p className="pb10 aaa">
                     <br />Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.

@@ -23,6 +23,8 @@ const About = () => {
                 image="https://www.groundedminds.ca/homepage.jpeg"
                 imageAlt={descriptionString}
             />
+            <link rel="canonical" href="https://www.groundedminds.ca/about/" />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"AboutPage\", \"name\": \"Our Team | Grounded Minds Therapy\", \"description\": \"Our team specializes in supporting individuals with obsessive-compulsive disorder and anxiety disorders. With extensive training and experience, we welcome the opportunity to work with you.\", \"url\": \"https://www.groundedminds.ca/about/\", \"mainEntity\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}" }} />
             
             <section className="content">        
                 <p className="question">            

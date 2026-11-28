@@ -20,6 +20,8 @@ const ServicesClinicalConsult = () => {
                 image="https://www.groundedminds.ca/homepage.jpeg"
                 imageAlt={descriptionString}
             />
+            <link rel="canonical" href="https://www.groundedminds.ca/services/consultation/" />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"Clinical Consultation\", \"description\": \"Grounded Minds offers clinical consultation to fellow therapists. There is a growing need for clinicians with expertise in OCD and anxiety disorders. We are passionate about supporting you in doing this important work.\", \"areaServed\": \"Ontario, Canada\", \"provider\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"url\": \"https://www.groundedminds.ca/services/consultation/\"}" }} />
             <div>
                 {/* <!-- Jump Angie's Picture to Angie's title -->  */}
                 <p className="question">

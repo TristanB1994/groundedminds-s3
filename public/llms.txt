@@ -1,0 +1,35 @@
+# Grounded Minds Therapy
+
+> Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.
+
+Grounded Minds is a virtual psychotherapy practice serving teens and adults across
+Ontario, Canada. Clinical focus: anxiety, OCD and trauma/PTSD (CBT/ERP orientation).
+Fee-for-service with insurance receipts; sliding scale often available. Booking:
+https://groundedmindstherapy.janeapp.com
+
+## Pages
+
+- [Home](https://www.groundedminds.ca/): Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.
+- [Our Team](https://www.groundedminds.ca/about/): Our team specializes in supporting individuals with obsessive-compulsive disorder and anxiety disorders. With extensive training and experience, we welcome the opportunity to work with you.
+- [Danielle Kirshenbaum](https://www.groundedminds.ca/about/daniellekirshenbaum/): Danielle Kirshenbaum is a Registered Social Worker who specializes in anxiety disorders, OCD, perinatal mental health and psychosis.
+- [Angie Blandford](https://www.groundedminds.ca/about/angieblandford/): Angie Blandford is a Registered Social Worker who specializes in anxiety disorders, OCD and PTSD.
+- [Natasha Sudenis](https://www.groundedminds.ca/about/natashasudenis/): Team profile — see page.
+- [Services](https://www.groundedminds.ca/services/): Grounded Minds offers virtual counselling and psychotherapy services to individuals across Ontario.
+- [Therapy for Anxiety](https://www.groundedminds.ca/services/anxiety/): Service page — see page.
+- [Therapy for OCD](https://www.groundedminds.ca/services/ocd/): Service page — see page.
+- [Therapy for Trauma and PTSD](https://www.groundedminds.ca/services/trauma/): Service page — see page.
+- [Individual Therapy](https://www.groundedminds.ca/services/individual-therapy/): Service page — see page.
+- [Clinical Consultation](https://www.groundedminds.ca/services/consultation/): Service page — see page.
+- [FAQ](https://www.groundedminds.ca/faq/): Discover answers to commonly asked questions. Have a question that's not answered here? Reach out today.
+- [Contact](https://www.groundedminds.ca/contact/): Get in touch to schedule a free consultation call, book a therapy session, or ask any questions you might have. We'd love to hear from you!
+- [Resources](https://www.groundedminds.ca/resources/): Explore free services and affordable therapy options. Get support from Canadian helplines and access mental health services. Your mental well-being matters.
+
+## Contact
+
+- Phone: +1 289-212-6486
+- Email: hello@groundedminds.ca
+- Online booking: https://groundedmindstherapy.janeapp.com
+
+Grounded Minds is not available on a 24 hour basis and does not offer crisis services.
+If you are experiencing a crisis and/or require immediate help, please contact 911, your
+local crisis line, or go directly to the nearest emergency department.
