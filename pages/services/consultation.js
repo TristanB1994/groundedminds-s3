@@ -1,4 +1,5 @@
 import React, { useRef } from 'react';
+import JsonLd from '../../src/components/JsonLd';
 import SEO from '../../src/components/SEO';
 
 const ServicesClinicalConsult = () => {
@@ -20,11 +21,12 @@ const ServicesClinicalConsult = () => {
                 image="https://www.groundedminds.ca/homepage.jpeg"
                 imageAlt={descriptionString}
             />
+            <JsonLd data={[{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://www.groundedminds.ca/#organization", "name": "Grounded Minds Therapy", "url": "https://www.groundedminds.ca/", "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "areaServed": {"@type": "Country", "name": "Canada"}, "availableLanguage": "English", "sameAs": ["https://www.instagram.com/groundedmindstherapy/"]}, {"@context": "https://schema.org", "@type": "Service", "@id": "https://www.groundedminds.ca/services/consultation/#service", "name": "Clinical Consultation", "url": "https://www.groundedminds.ca/services/consultation/", "serviceType": "Clinical Consultation", "description": "Grounded Minds offers clinical consultation to fellow therapists. There is a growing need for clinicians with expertise in OCD and anxiety disorders. We are passionate about supporting you in doing this important work.", "provider": {"@id": "https://www.groundedminds.ca/#organization"}}]} />
             <div>
                 {/* <!-- Jump Angie's Picture to Angie's title -->  */}
-                <p className="question">
+                <h1 className="question">
                     Meet Our Consultants        
-                </p>
+                </h1>
             </div>
             <section className="content consultation_thumbnail_grid">
                 {/* Angie Consultation Section */}

@@ -1,4 +1,5 @@
 import React from 'react';
+import JsonLd from '../../src/components/JsonLd';
 import SEO from '../../src/components/SEO';
 
 const AboutNatashaSudenis = () => {
@@ -14,8 +15,9 @@ const AboutNatashaSudenis = () => {
                 image="https://www.groundedminds.ca/natasha.jpeg"
                 imageAlt="Natasha Sudenis therapist specialized in anxiety, OCD, PTSD, eating disorders and borderline personality disorder"
             />
+            <JsonLd data={[{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://www.groundedminds.ca/#organization", "name": "Grounded Minds Therapy", "url": "https://www.groundedminds.ca/", "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "areaServed": {"@type": "Country", "name": "Canada"}, "availableLanguage": "English", "sameAs": ["https://www.instagram.com/groundedmindstherapy/"]}, {"@context": "https://schema.org", "@type": "Person", "@id": "https://www.groundedminds.ca/about/natashasudenis/#person", "name": "Natasha Sudenis", "url": "https://www.groundedminds.ca/about/natashasudenis/", "jobTitle": "Registered Psychotherapist (Qualifying)", "description": "Natasha Sudenis is a Registered Psychotherapist (Qualifying) with the College of Registered Psychotherapists of Ontario (CRPO).", "memberOf": {"@id": "https://www.groundedminds.ca/#organization"}}]} />
             <div>
-                <p className="question">Natasha Sudenis</p>
+                <h1 className="question">Natasha Sudenis</h1>
             </div>
             <section className="content pb10">
                 <div className="portrait-reverse">

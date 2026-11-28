@@ -1,4 +1,5 @@
 import React from 'react';
+import JsonLd from '../src/components/JsonLd';
 import SEO from '../src/components/SEO';
 
 const Contact = () => {
@@ -14,6 +15,7 @@ const Contact = () => {
                 image="https://www.groundedminds.ca/contact_banner.jpg"
                 imageAlt={descriptionString}
             />
+            <JsonLd data={[{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://www.groundedminds.ca/#organization", "name": "Grounded Minds Therapy", "url": "https://www.groundedminds.ca/", "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "areaServed": {"@type": "Country", "name": "Canada"}, "availableLanguage": "English", "sameAs": ["https://www.instagram.com/groundedmindstherapy/"]}, {"@context": "https://schema.org", "@type": "ContactPage", "@id": "https://www.groundedminds.ca/contact/#webpage", "url": "https://www.groundedminds.ca/contact/", "name": "Contact | Grounded Minds Therapy", "description": "Get in touch to schedule a free consultation call, book a therapy session, or ask any  questions you might have. We'd love to hear from you!", "mainEntity": {"@type": "ContactPoint", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "contactType": "customer service", "availableLanguage": "English"}}]} />
             <section className="content mb32">         
                 <div className="touchlayout">            
                     <div className="verticle">                

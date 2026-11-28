@@ -1,4 +1,5 @@
 import React from 'react';
+import JsonLd from '../../src/components/JsonLd';
 import SEO from '../../src/components/SEO';
 
 const ServicesOcd = () => {
@@ -14,6 +15,7 @@ const ServicesOcd = () => {
                 image="https://www.groundedminds.ca/aboutmidbanner.jpg"
                 imageAlt={descriptionString}
             />
+            <JsonLd data={[{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://www.groundedminds.ca/#organization", "name": "Grounded Minds Therapy", "url": "https://www.groundedminds.ca/", "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "areaServed": {"@type": "Country", "name": "Canada"}, "availableLanguage": "English", "sameAs": ["https://www.instagram.com/groundedmindstherapy/"]}, {"@context": "https://schema.org", "@type": "Service", "@id": "https://www.groundedminds.ca/services/ocd/#service", "name": "Therapy for OCD", "url": "https://www.groundedminds.ca/services/ocd/", "serviceType": "Therapy for OCD", "description": "Our therapists are OCD experts. We offer Exposure and Response Prevention (ERP), Acceptance and Commitment Therapy (ACT) and Inference-Based Cognitive Behavioural Therapy (I-CBT).", "provider": {"@id": "https://www.groundedminds.ca/#organization"}}]} />
             <section className="content">
                 <div id="consult">
                     <h3 className="caps sessions">What is Obsessive-Compulsive Disorder (OCD)?</h3>

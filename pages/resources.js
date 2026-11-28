@@ -1,4 +1,5 @@
 import React from 'react';
+import JsonLd from '../src/components/JsonLd';
 import Head from 'next/head';
 import Link from 'next/link';
 import CenteredRow from '../src/components/CenteredRow';
@@ -14,6 +15,7 @@ function Resources() {
         <title>{titleString}</title>
         <meta name="description" content={descriptionString} />
         <meta property="og:url" content="https://www.groundedminds.ca/resources" />
+        <link rel="canonical" href="https://www.groundedminds.ca/resources/" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content={ titleString } />
         <meta property="og:description" content={ descriptionString } />
@@ -22,6 +24,7 @@ function Resources() {
         <meta property="og:image:height" content="300" />
         <meta property="og:image:width" content="300" />
       </Head>
+      <JsonLd data={[{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://www.groundedminds.ca/#organization", "name": "Grounded Minds Therapy", "url": "https://www.groundedminds.ca/", "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "areaServed": {"@type": "Country", "name": "Canada"}, "availableLanguage": "English", "sameAs": ["https://www.instagram.com/groundedmindstherapy/"]}, {"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.groundedminds.ca/resources/#webpage", "url": "https://www.groundedminds.ca/resources/", "name": "Resources | Grounded Minds Therapy", "description": "Explore free services and affordable therapy options. Get support from Canadian helplines and access mental health services. Your mental well-being matters."}]} />
 
       <main>
         <section className="question">
