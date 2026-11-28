@@ -12,8 +12,7 @@ const ServicesAnxiety = () => {
                 title={titleString}
                 description={descriptionString}
                 image="https://www.groundedminds.ca/anxiety-photo.jpeg"
-                imageAlt={descriptionString}
-            />
+                imageAlt={descriptionString} jsonLd={"[{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://www.groundedminds.ca/services/anxiety/\", \"url\": \"https://www.groundedminds.ca/services/anxiety/\", \"inLanguage\": \"en-CA\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}]"}/>
             <section className="content">
                 <p className="pb10 aaa">
                     <br />
@@ -29,9 +28,9 @@ const ServicesAnxiety = () => {
                 </div>
                 <div className="sidesplt">
                     <div className="pb30" id="consult">
-                        <h3 className="sessions caps up">
+                        <h1 className="sessions caps up">
                             Signs That Anxiety May Be A Problem:
-                        </h3>
+                        </h1>
                         <section className="content">
                             <div className="pb10 specialtiesli">
                                 <ul className="aaa aaaL">

@@ -12,8 +12,7 @@ const ServicesOcd = () => {
                 title={titleString}
                 description={descriptionString}
                 image="https://www.groundedminds.ca/aboutmidbanner.jpg"
-                imageAlt={descriptionString}
-            />
+                imageAlt={descriptionString} jsonLd={"[{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://www.groundedminds.ca/services/ocd/\", \"url\": \"https://www.groundedminds.ca/services/ocd/\", \"inLanguage\": \"en-CA\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}]"}/>
             <section className="content">
                 <div id="consult">
                     <h3 className="caps sessions">What is Obsessive-Compulsive Disorder (OCD)?</h3>
@@ -51,9 +50,9 @@ const ServicesOcd = () => {
                     <img alt="Online therapy setting" src="/anxiety-photo.jpeg"/>        
                 </div>        
                 <div id="consult">            
-                    <h3 className="sessions caps up">
+                    <h1 className="sessions caps up">
                         Signs That You Might Benefit from OCD treatment:            
-                    </h3>
+                    </h1>
                 </div>
             </section>    
             <section className="content">        

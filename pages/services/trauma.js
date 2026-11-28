@@ -12,8 +12,7 @@ const ServicesTrauma = () => {
                 title={titleString}
                 description={descriptionString}
                 image="https://www.groundedminds.ca/trauma.jpeg"
-                imageAlt={descriptionString}
-            />
+                imageAlt={descriptionString} jsonLd={"[{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://www.groundedminds.ca/services/trauma/\", \"url\": \"https://www.groundedminds.ca/services/trauma/\", \"inLanguage\": \"en-CA\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}]"}/>
             <section className="content">
                 <p className="pb10 aaa">
                     <br />Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.
@@ -24,11 +23,11 @@ const ServicesTrauma = () => {
                 </div>
                 <div className="sidesplt">
                     <div className="pb30" id="consult">
-                        <h3 className="sessions caps up">
+                        <h1 className="sessions caps up">
                             Common Symptoms of
                             <br />
                             Post-Traumatic Stress Disorder (PTSD) Include:
-                        </h3>
+                        </h1>
                         <section className="content">
                             <div className="pb10 specialtiesli">
                                 <ul className="aaa aaaL">

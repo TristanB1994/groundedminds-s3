@@ -21,13 +21,12 @@ const About = () => {
                 title={titleString}
                 description={descriptionString}
                 image="https://www.groundedminds.ca/homepage.jpeg"
-                imageAlt={descriptionString}
-            />
+                imageAlt={descriptionString} jsonLd={"[{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://www.groundedminds.ca/about/\", \"url\": \"https://www.groundedminds.ca/about/\", \"inLanguage\": \"en-CA\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}]"}/>
             
             <section className="content">        
-                <p className="question">            
+                <h1 className="question">            
                     Do you...
-                </p>
+                </h1>
                 <div className="pb10 specialtiesli">           
                     <ul className="aaa aaaL">             
                         <li>find it hard to stop worrying?</li>      

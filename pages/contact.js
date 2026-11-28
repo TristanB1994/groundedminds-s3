@@ -12,8 +12,7 @@ const Contact = () => {
                 title={titleString}
                 description={descriptionString}
                 image="https://www.groundedminds.ca/contact_banner.jpg"
-                imageAlt={descriptionString}
-            />
+                imageAlt={descriptionString} jsonLd={"[{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://www.groundedminds.ca/contact/\", \"url\": \"https://www.groundedminds.ca/contact/\", \"inLanguage\": \"en-CA\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}]"}/>
             <section className="content mb32">         
                 <div className="touchlayout">            
                     <div className="verticle">                

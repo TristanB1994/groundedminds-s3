@@ -13,6 +13,7 @@ function Resources() {
       <Head>
         <title>{titleString}</title>
         <meta name="description" content={descriptionString} />
+        <link rel="canonical" href="https://www.groundedminds.ca/resources" />
         <meta property="og:url" content="https://www.groundedminds.ca/resources" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content={ titleString } />
@@ -21,6 +22,7 @@ function Resources() {
         <meta property="og:image:alt" content={ descriptionString } />
         <meta property="og:image:height" content="300" />
         <meta property="og:image:width" content="300" />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://www.groundedminds.ca/resources/\", \"url\": \"https://www.groundedminds.ca/resources/\", \"inLanguage\": \"en-CA\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}]" }} />
       </Head>
 
       <main>
@@ -232,7 +234,7 @@ function Resources() {
           <br />
           <br />
           <section className="content" style={{ minHeight: 0 }}>
-            <p className="question">Links</p>
+            <h1 className="question">Links</h1>
             <div className="links">
               <ul>
                 <a

@@ -12,10 +12,9 @@ const AboutDanielleKirshenbaum = () => {
                 title={titleString}
                 description={descriptionString}
                 image="https://www.groundedminds.ca/headshotdanielle.png"
-                imageAlt="Danielle Kirshenbaum, therapist specialized in anxiety, OCD, Perinatal mental health and psychosis."
-            />
+                imageAlt="Danielle Kirshenbaum, therapist specialized in anxiety, OCD, Perinatal mental health and psychosis." jsonLd={"[{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://www.groundedminds.ca/about/daniellekirshenbaum/\", \"url\": \"https://www.groundedminds.ca/about/daniellekirshenbaum/\", \"inLanguage\": \"en-CA\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}, {\"@type\": \"Person\", \"name\": \"Danielle Kirshenbaum\", \"jobTitle\": \"Psychotherapist\", \"memberOfWork\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"knowsAbout\": [\"CBT\"]}]"}/>
             <div>
-                <p className="question">Danielle Kirshenbaum</p>
+                <h1 className="question">Danielle Kirshenbaum</h1>
             </div>
             <section className="content">
                 <div className="portrait portrait-reverse">

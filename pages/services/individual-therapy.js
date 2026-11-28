@@ -14,8 +14,7 @@ const ServicesIndividualTherapy = () => {
                 title={titleString}
                 description={descriptionString}
                 image="https://www.groundedminds.ca/virtualtherapy.jpeg"
-                imageAlt={descriptionString}
-            />
+                imageAlt={descriptionString} jsonLd={"[{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://www.groundedminds.ca/services/individual-therapy/\", \"url\": \"https://www.groundedminds.ca/services/individual-therapy/\", \"inLanguage\": \"en-CA\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}]"}/>
             <section className="content">        
                 <div className="sidesplt">            
                     <div className="">                
@@ -43,9 +42,9 @@ const ServicesIndividualTherapy = () => {
                         <br/><br/>        
                     </div>
                     <div>      
-                        <p className="question">   
+                        <h1 className="question">   
                             Our Team           
-                        </p>
+                        </h1>
                     </div>
                 </div>
             </section>
