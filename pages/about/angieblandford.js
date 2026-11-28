@@ -1,4 +1,5 @@
 import React from 'react';
+import JsonLd from '../../src/components/JsonLd';
 import SEO from '../../src/components/SEO';
 
 const AboutAngieBlandford = () => {
@@ -14,8 +15,9 @@ const AboutAngieBlandford = () => {
                 image="https://www.groundedminds.ca/portrait.jpeg"
                 imageAlt="Angie Blandford OCD, PTSD and anxiety Specialist"
             />
+            <JsonLd data={[{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://www.groundedminds.ca/#organization", "name": "Grounded Minds Therapy", "url": "https://www.groundedminds.ca/", "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "areaServed": {"@type": "Country", "name": "Canada"}, "availableLanguage": "English", "sameAs": ["https://www.instagram.com/groundedmindstherapy/"]}, {"@context": "https://schema.org", "@type": "Person", "@id": "https://www.groundedminds.ca/about/angieblandford/#person", "name": "Angie Blandford", "url": "https://www.groundedminds.ca/about/angieblandford/", "jobTitle": "Clinical Director (MSW, RSW)", "description": "Angie Blandford is a Registered Social Worker who specializes in anxiety disorders, OCD and PTSD.", "memberOf": {"@id": "https://www.groundedminds.ca/#organization"}}]} />
             <div>
-                <p className="question">Angie Blandford</p>
+                <h1 className="question">Angie Blandford</h1>
             </div>
             <section className="content">
                 <div className="portrait">

@@ -1,4 +1,5 @@
 import React, { useRef } from 'react';
+import JsonLd from '../src/components/JsonLd';
 import SEO from '../src/components/SEO';
 
 const About = () => {
@@ -23,11 +24,12 @@ const About = () => {
                 image="https://www.groundedminds.ca/homepage.jpeg"
                 imageAlt={descriptionString}
             />
+            <JsonLd data={[{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://www.groundedminds.ca/#organization", "name": "Grounded Minds Therapy", "url": "https://www.groundedminds.ca/", "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "areaServed": {"@type": "Country", "name": "Canada"}, "availableLanguage": "English", "sameAs": ["https://www.instagram.com/groundedmindstherapy/"]}, {"@context": "https://schema.org", "@type": "AboutPage", "@id": "https://www.groundedminds.ca/about/#webpage", "url": "https://www.groundedminds.ca/about/", "name": "Our Team | Grounded Minds Therapy", "description": "Our team specializes in supporting individuals with obsessive-compulsive disorder and anxiety disorders. With extensive training and experience, we welcome the opportunity to work with you."}, {"@context": "https://schema.org", "@type": "Person", "@id": "https://www.groundedminds.ca/about/daniellekirshenbaum/#person", "name": "Danielle Kirshenbaum", "url": "https://www.groundedminds.ca/about/daniellekirshenbaum/", "jobTitle": "Psychotherapist (MSW, RSW)", "description": "Danielle Kirshenbaum is a Registered Social Worker who specializes in anxiety disorders, OCD, perinatal mental health and psychosis.", "memberOf": {"@id": "https://www.groundedminds.ca/#organization"}}, {"@context": "https://schema.org", "@type": "Person", "@id": "https://www.groundedminds.ca/about/angieblandford/#person", "name": "Angie Blandford", "url": "https://www.groundedminds.ca/about/angieblandford/", "jobTitle": "Clinical Director (MSW, RSW)", "description": "Angie Blandford is a Registered Social Worker who specializes in anxiety disorders, OCD and PTSD.", "memberOf": {"@id": "https://www.groundedminds.ca/#organization"}}, {"@context": "https://schema.org", "@type": "Person", "@id": "https://www.groundedminds.ca/about/natashasudenis/#person", "name": "Natasha Sudenis", "url": "https://www.groundedminds.ca/about/natashasudenis/", "jobTitle": "Registered Psychotherapist (Qualifying)", "description": "Natasha Sudenis is a Registered Psychotherapist (Qualifying) with the College of Registered Psychotherapists of Ontario (CRPO).", "memberOf": {"@id": "https://www.groundedminds.ca/#organization"}}]} />
             
             <section className="content">        
-                <p className="question">            
+                <h1 className="question">            
                     Do you...
-                </p>
+                </h1>
                 <div className="pb10 specialtiesli">           
                     <ul className="aaa aaaL">             
                         <li>find it hard to stop worrying?</li>      

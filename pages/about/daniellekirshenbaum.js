@@ -1,4 +1,5 @@
 import React from 'react';
+import JsonLd from '../../src/components/JsonLd';
 import SEO from '../../src/components/SEO';
 
 const AboutDanielleKirshenbaum = () => {
@@ -14,8 +15,9 @@ const AboutDanielleKirshenbaum = () => {
                 image="https://www.groundedminds.ca/headshotdanielle.png"
                 imageAlt="Danielle Kirshenbaum, therapist specialized in anxiety, OCD, Perinatal mental health and psychosis."
             />
+            <JsonLd data={[{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://www.groundedminds.ca/#organization", "name": "Grounded Minds Therapy", "url": "https://www.groundedminds.ca/", "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "areaServed": {"@type": "Country", "name": "Canada"}, "availableLanguage": "English", "sameAs": ["https://www.instagram.com/groundedmindstherapy/"]}, {"@context": "https://schema.org", "@type": "Person", "@id": "https://www.groundedminds.ca/about/daniellekirshenbaum/#person", "name": "Danielle Kirshenbaum", "url": "https://www.groundedminds.ca/about/daniellekirshenbaum/", "jobTitle": "Psychotherapist (MSW, RSW)", "description": "Danielle Kirshenbaum is a Registered Social Worker who specializes in anxiety disorders, OCD, perinatal mental health and psychosis.", "memberOf": {"@id": "https://www.groundedminds.ca/#organization"}}]} />
             <div>
-                <p className="question">Danielle Kirshenbaum</p>
+                <h1 className="question">Danielle Kirshenbaum</h1>
             </div>
             <section className="content">
                 <div className="portrait portrait-reverse">

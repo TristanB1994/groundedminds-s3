@@ -1,4 +1,5 @@
 import React from 'react';
+import JsonLd from '../../src/components/JsonLd';
 import SEO from '../../src/components/SEO';
 import TeamMember from '../../src/components/TeamMember';
 import teamMembers from '../../src/data/teamMembers';
@@ -16,6 +17,7 @@ const ServicesIndividualTherapy = () => {
                 image="https://www.groundedminds.ca/virtualtherapy.jpeg"
                 imageAlt={descriptionString}
             />
+            <JsonLd data={[{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://www.groundedminds.ca/#organization", "name": "Grounded Minds Therapy", "url": "https://www.groundedminds.ca/", "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "areaServed": {"@type": "Country", "name": "Canada"}, "availableLanguage": "English", "sameAs": ["https://www.instagram.com/groundedmindstherapy/"]}, {"@context": "https://schema.org", "@type": "Service", "@id": "https://www.groundedminds.ca/services/individual-therapy/#service", "name": "Individual Therapy", "url": "https://www.groundedminds.ca/services/individual-therapy/", "serviceType": "Individual Therapy", "description": "Our therapists are passionate about supporting adults with anxiety disorders, OCD, and other mental health concerns. Together, we will explore your concerns, address your symptoms, and help you find a way forward.", "provider": {"@id": "https://www.groundedminds.ca/#organization"}}]} />
             <section className="content">        
                 <div className="sidesplt">            
                     <div className="">                
@@ -43,9 +45,9 @@ const ServicesIndividualTherapy = () => {
                         <br/><br/>        
                     </div>
                     <div>      
-                        <p className="question">   
+                        <h1 className="question">   
                             Our Team           
-                        </p>
+                        </h1>
                     </div>
                 </div>
             </section>

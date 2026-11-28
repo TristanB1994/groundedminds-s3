@@ -1,4 +1,5 @@
 import React from 'react';
+import JsonLd from '../../src/components/JsonLd';
 import SEO from '../../src/components/SEO';
 
 const ServicesTrauma = () => {
@@ -14,6 +15,7 @@ const ServicesTrauma = () => {
                 image="https://www.groundedminds.ca/trauma.jpeg"
                 imageAlt={descriptionString}
             />
+            <JsonLd data={[{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://www.groundedminds.ca/#organization", "name": "Grounded Minds Therapy", "url": "https://www.groundedminds.ca/", "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "areaServed": {"@type": "Country", "name": "Canada"}, "availableLanguage": "English", "sameAs": ["https://www.instagram.com/groundedmindstherapy/"]}, {"@context": "https://schema.org", "@type": "Service", "@id": "https://www.groundedminds.ca/services/trauma/#service", "name": "Therapy for Trauma and PTSD", "url": "https://www.groundedminds.ca/services/trauma/", "serviceType": "Therapy for Trauma and PTSD", "description": "Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.", "provider": {"@id": "https://www.groundedminds.ca/#organization"}}]} />
             <section className="content">
                 <p className="pb10 aaa">
                     <br />Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.

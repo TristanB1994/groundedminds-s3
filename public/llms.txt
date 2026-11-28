@@ -1,0 +1,30 @@
+# Grounded Minds Therapy
+
+Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.
+
+Grounded Minds is a team of skilled therapists that specialize in anxiety disorders, OCD and trauma/PTSD. We combine compassionate talk therapy with skills-based techniques to support people with anxiety, OCD and PTSD.
+
+## Pages
+
+- [Home](https://www.groundedminds.ca/) — Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.
+- [Our Team](https://www.groundedminds.ca/about/) — Our team specializes in supporting individuals with obsessive-compulsive disorder and anxiety disorders. With extensive training and experience, we welcome the opportunity to work with you.
+- [Danielle Kirshenbaum](https://www.groundedminds.ca/about/daniellekirshenbaum/) — Danielle Kirshenbaum is a Registered Social Worker who specializes in anxiety disorders, OCD, perinatal mental health and psychosis.
+- [Angie Blandford](https://www.groundedminds.ca/about/angieblandford/) — Angie Blandford is a Registered Social Worker who specializes in anxiety disorders, OCD and PTSD.
+- [Natasha Sudenis](https://www.groundedminds.ca/about/natashasudenis/) — Natasha Sudenis is a Registered Psychotherapist (Qualifying) with the College of Registered Psychotherapists of Ontario (CRPO).
+- [Services](https://www.groundedminds.ca/services/) — Grounded Minds offers virtual counselling and consultation services to individuals across Ontario. We combine compassionate talk therapy with skills-based techniques to support people with anxiety, OCD and PTSD.
+- [Therapy for Anxiety](https://www.groundedminds.ca/services/anxiety/) — Discover relief from anxiety with Grounded Minds. Our therapists can help you learn how to manage and overcome anxiety.
+- [Therapy for OCD](https://www.groundedminds.ca/services/ocd/) — Our therapists are OCD experts. We offer Exposure and Response Prevention (ERP), Acceptance and Commitment Therapy (ACT) and Inference-Based Cognitive Behavioural Therapy (I-CBT).
+- [Therapy for Trauma and PTSD](https://www.groundedminds.ca/services/trauma/) — Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.
+- [Individual Therapy](https://www.groundedminds.ca/services/individual-therapy/) — Our therapists are passionate about supporting adults with anxiety disorders, OCD, and other mental health concerns. Together, we will explore your concerns, address your symptoms, and help you find a way forward.
+- [Clinical Consultation](https://www.groundedminds.ca/services/consultation/) — Grounded Minds offers clinical consultation to fellow therapists. There is a growing need for clinicians with expertise in OCD and anxiety disorders. We are passionate about supporting you in doing this important work.
+- [FAQ](https://www.groundedminds.ca/faq/) — Discover answers to commonly asked questions. Have a question that's not answered here? Reach out today.
+- [Contact](https://www.groundedminds.ca/contact/) — Get in touch to schedule a free consultation call, book a therapy session, or ask any questions you might have. We'd love to hear from you!
+- [Resources](https://www.groundedminds.ca/resources/) — Explore free services and affordable therapy options. Get support from Canadian helplines and access mental health services. Your mental well-being matters.
+
+## Contact
+
+- Phone: +1 289-212-6486
+- Email: hello@groundedminds.ca
+- Booking: https://groundedmindstherapy.janeapp.com
+
+Grounded Minds is not available on a 24 hour basis and does not offer crisis services.

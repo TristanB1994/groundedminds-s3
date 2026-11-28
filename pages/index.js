@@ -1,4 +1,5 @@
 import React from 'react';
+import JsonLd from '../src/components/JsonLd';
 import SEO from '../src/components/SEO';
 import Link from 'next/link';
 
@@ -14,6 +15,7 @@ const Home = () => {
                 image="https://www.groundedminds.ca/homepg.jpeg"
                 imageAlt={descriptionString}
             />
+            <JsonLd data={[{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://www.groundedminds.ca/#organization", "name": "Grounded Minds Therapy", "url": "https://www.groundedminds.ca/", "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "areaServed": {"@type": "Country", "name": "Canada"}, "availableLanguage": "English", "sameAs": ["https://www.instagram.com/groundedmindstherapy/"]}, {"@context": "https://schema.org", "@type": "WebSite", "@id": "https://www.groundedminds.ca/#website", "url": "https://www.groundedminds.ca/", "name": "Grounded Minds Therapy", "publisher": {"@id": "https://www.groundedminds.ca/#organization"}}]} />
             
             {/* Main Content */}
             <section className="content hfit widemb">    

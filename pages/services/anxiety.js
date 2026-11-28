@@ -1,4 +1,5 @@
 import React from 'react';
+import JsonLd from '../../src/components/JsonLd';
 import SEO from '../../src/components/SEO';
 
 const ServicesAnxiety = () => {
@@ -14,6 +15,7 @@ const ServicesAnxiety = () => {
                 image="https://www.groundedminds.ca/anxiety-photo.jpeg"
                 imageAlt={descriptionString}
             />
+            <JsonLd data={[{"@context": "https://schema.org", "@type": "MedicalBusiness", "@id": "https://www.groundedminds.ca/#organization", "name": "Grounded Minds Therapy", "url": "https://www.groundedminds.ca/", "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.", "telephone": "+1-289-212-6486", "email": "hello@groundedminds.ca", "areaServed": {"@type": "Country", "name": "Canada"}, "availableLanguage": "English", "sameAs": ["https://www.instagram.com/groundedmindstherapy/"]}, {"@context": "https://schema.org", "@type": "Service", "@id": "https://www.groundedminds.ca/services/anxiety/#service", "name": "Therapy for Anxiety", "url": "https://www.groundedminds.ca/services/anxiety/", "serviceType": "Therapy for Anxiety", "description": "Discover relief from anxiety with Grounded Minds. Our therapists can help you learn how to manage and overcome anxiety.", "provider": {"@id": "https://www.groundedminds.ca/#organization"}}]} />
             <section className="content">
                 <p className="pb10 aaa">
                     <br />
