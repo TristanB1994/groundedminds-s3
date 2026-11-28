@@ -13,7 +13,8 @@ const ServicesAll = () => {
                 <title>{titleString}</title>
                 <meta name="description" content={descriptionString} />
 
-                <meta property="og:url" content="https://www.groundedminds.ca/services" />
+                <link rel="canonical" href="https://www.groundedminds.ca/services" />
+        <meta property="og:url" content="https://www.groundedminds.ca/services" />
                 <meta property="og:type" content="website" />
                 <meta property="og:title" content={titleString} />
                 <meta property="og:description" content={descriptionString} />
@@ -21,7 +22,8 @@ const ServicesAll = () => {
                 <meta property="og:image:alt" content={descriptionString} />
                 <meta property="og:image:height" content="300" />
                 <meta property="og:image:width" content="300" />
-            </Head>
+              <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://www.groundedminds.ca/services/\", \"url\": \"https://www.groundedminds.ca/services/\", \"inLanguage\": \"en-CA\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}]" }} />
+      </Head>
             <section className="content">        
                 <p className="pb40 pt20" id="servicetag">       
                     Grounded Minds offers virtual counselling and psychotherapy services to individuals across Ontario.      
@@ -60,9 +62,9 @@ const ServicesAll = () => {
                             </p>
                         </div>           
                         <div className="pb30" id="consult">          
-                            <h3 className="sessions caps up"> 
+                            <h1 className="sessions caps up"> 
                                 Initial Consultation Calls    
-                            </h3>
+                            </h1>
                             <p className="pb30">                   
                                 15 minute telephone meetings are available if you'd like to learn more about a particular therapist's approach, chat about how they can help you, and ask any questions you have before starting therapy. Research consistently shows that a good relationship with your therapist is one of the best predictors of successful therapy. These meetings are free of charge.     
                             </p>

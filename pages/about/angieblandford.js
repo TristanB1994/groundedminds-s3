@@ -12,10 +12,9 @@ const AboutAngieBlandford = () => {
                 title={titleString}
                 description={descriptionString}
                 image="https://www.groundedminds.ca/portrait.jpeg"
-                imageAlt="Angie Blandford OCD, PTSD and anxiety Specialist"
-            />
+                imageAlt="Angie Blandford OCD, PTSD and anxiety Specialist" jsonLd={"[{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://www.groundedminds.ca/about/angieblandford/\", \"url\": \"https://www.groundedminds.ca/about/angieblandford/\", \"inLanguage\": \"en-CA\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}, {\"@type\": \"Person\", \"name\": \"Angie Blandford\", \"jobTitle\": \"Psychotherapist\", \"memberOfWork\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"knowsAbout\": [\"CBT\"]}]"}/>
             <div>
-                <p className="question">Angie Blandford</p>
+                <h1 className="question">Angie Blandford</h1>
             </div>
             <section className="content">
                 <div className="portrait">

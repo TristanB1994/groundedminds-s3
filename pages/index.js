@@ -12,8 +12,7 @@ const Home = () => {
                 title={titleString}
                 description={descriptionString}
                 image="https://www.groundedminds.ca/homepg.jpeg"
-                imageAlt={descriptionString}
-            />
+                imageAlt={descriptionString} jsonLd={"[{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://www.groundedminds.ca/\", \"url\": \"https://www.groundedminds.ca/\", \"inLanguage\": \"en-CA\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}, {\"@context\": \"https://schema.org\", \"@type\": \"ProfessionalService\", \"@id\": \"https://www.groundedminds.ca/#organization\", \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/\", \"areaServed\": {\"@type\": \"Province\", \"name\": \"Ontario\", \"sameAs\": \"https://en.wikipedia.org/wiki/Ontario\"}, \"medicalSpecialty\": [\"Psychiatric\", \"Psychology\"], \"availableService\": [{\"@type\": \"MedicalTherapy\", \"name\": \"Cognitive Behavioural Therapy (CBT)\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"Exposure and Response Prevention (ERP)\"}, {\"@type\": \"MedicalTherapy\", \"name\": \"Eye Movement Desensitization and Reprocessing (EMDR)\"}]}]"}/>
             
             {/* Main Content */}
             <section className="content hfit widemb">    

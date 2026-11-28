@@ -1,0 +1,20 @@
+# Grounded Minds Therapy
+
+> Virtual (online) psychotherapy for adults across Ontario, Canada.
+> Regulated psychotherapists providing evidence-based therapy (CBT, ERP, EMDR)
+> for anxiety disorders, obsessive-compulsive disorder (OCD), and trauma.
+> All services are delivered online to clients anywhere in Ontario.
+
+## Pages
+
+- [Home](https://www.groundedminds.ca/): overview of the practice and team.
+- [About](https://www.groundedminds.ca/about/): our approach and therapists.
+- [Services](https://www.groundedminds.ca/services/): what we treat and how.
+- [Anxiety therapy](https://www.groundedminds.ca/services/anxiety/)
+- [OCD therapy](https://www.groundedminds.ca/services/ocd/)
+- [Trauma therapy](https://www.groundedminds.ca/services/trauma/)
+- [Individual therapy](https://www.groundedminds.ca/services/individual-therapy/)
+- [Free consultation](https://www.groundedminds.ca/services/consultation/)
+- [FAQ](https://www.groundedminds.ca/faq/): fees, process, and fit.
+- [Resources](https://www.groundedminds.ca/resources/)
+- [Contact](https://www.groundedminds.ca/contact/)

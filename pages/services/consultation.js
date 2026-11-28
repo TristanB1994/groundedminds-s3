@@ -18,13 +18,12 @@ const ServicesClinicalConsult = () => {
                 title={titleString}
                 description={descriptionString}
                 image="https://www.groundedminds.ca/homepage.jpeg"
-                imageAlt={descriptionString}
-            />
+                imageAlt={descriptionString} jsonLd={"[{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"@id\": \"https://www.groundedminds.ca/services/consultation/\", \"url\": \"https://www.groundedminds.ca/services/consultation/\", \"inLanguage\": \"en-CA\", \"publisher\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}}]"}/>
             <div>
                 {/* <!-- Jump Angie's Picture to Angie's title -->  */}
-                <p className="question">
+                <h1 className="question">
                     Meet Our Consultants        
-                </p>
+                </h1>
             </div>
             <section className="content consultation_thumbnail_grid">
                 {/* Angie Consultation Section */}

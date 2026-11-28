@@ -12,12 +12,13 @@ import { useRouter } from 'next/router';
  * @param {string} props.imageAlt - OG image alt text
  * @param {string} props.type - OG type, defaults to 'website'
  */
-const SEO = ({ 
-  title, 
-  description, 
-  image, 
+const SEO = ({
+  title,
+  description,
+  image,
   imageAlt,
-  type = 'website'
+  type = 'website',
+  jsonLd = null
 }) => {
   const router = useRouter();
   const fullPath = router.asPath;
@@ -48,6 +49,12 @@ const SEO = ({
       
       {/* Canonical URL */}
       <link rel="canonical" href={canonicalUrl} />
+      {jsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      )}
     </Head>
   );
 };
