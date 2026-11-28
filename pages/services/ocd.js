@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { orgJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, serviceJsonLd } from '../../src/data/seoSchema';
 
 const ServicesOcd = () => {
     const bannerLabel = "OCD";
@@ -16,7 +16,15 @@ const ServicesOcd = () => {
                 imageAlt={descriptionString}
                 imageWidth={5345}
                 imageHeight={3563}
-                jsonLd={orgJsonLd()}
+                jsonLd={[
+                    orgJsonLd(),
+                    serviceJsonLd({
+                        id: "service",
+                        name: titleString.split(" | ")[0],
+                        description: descriptionString,
+                        url: "https://www.groundedminds.ca/services/ocd/",
+                    }),
+                ]}
             />
             <section className="content">
                 <div id="consult">
@@ -25,9 +33,9 @@ const ServicesOcd = () => {
                 <p className="pb10 aaa">OCD is a chronic mental health disorder. It consists of two distinct parts: obsessions and compulsions. Obsessions are repeated, persistent and unwanted thoughts, urges or images that are intrusive and cause fear, anxiety or disgust. Compulsions are repetitive actions, rituals or routines (either overt or mental) that the individual feels an urge to perform in order to get rid of obsessions or reduce distress.
                     <br/><br/>
                 </p>
-                <p className="pb10 aaa rate" style={{ width: "fit-content", marginLeft: "auto", marginRight: "auto" }}>
+                <h2 className="pb10 aaa rate" style={{ width: "fit-content", marginLeft: "auto", marginRight: "auto" }}>
                     Common OCD Subtypes or Themes Include:
-                </p>
+                </h2>
                 <ul className="aaa aaaL" id="ocdsubtypes" style={{ width: "fit-content", marginLeft: "auto", marginRight: "auto" }}>            
                     <li>-Contamination OCD</li>            
                     <li>-Harm OCD</li>            

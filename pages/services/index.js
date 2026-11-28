@@ -1,6 +1,7 @@
 import React from 'react';
-import Head from 'next/head';
 import Link from 'next/link';
+import SEO from '../../src/components/SEO';
+import { orgJsonLd, serviceJsonLd } from '../../src/data/seoSchema';
 
 const ServicesAll = () => {
     const bannerLabel = "Services";
@@ -9,43 +10,23 @@ const ServicesAll = () => {
     
     return (
         <>
-            <Head>
-                <title>{titleString}</title>
-                <meta name="description" content={descriptionString} />
-                <link rel="canonical" href="https://www.groundedminds.ca/services/" />
-
-                <meta property="og:url" content="https://www.groundedminds.ca/services/" />
-                <meta property="og:type" content="website" />
-                <meta property="og:title" content={titleString} />
-                <meta property="og:description" content={descriptionString} />
-                <meta property="og:image" content="https://www.groundedminds.ca/virtualtherapy.jpeg" />
-                <meta property="og:image:alt" content={descriptionString} />
-                <meta property="og:image:height" content="5464" />
-                <meta property="og:image:width" content="8192" />
-                <script
-                    type="application/ld+json"
-                    dangerouslySetInnerHTML={{ __html: JSON.stringify({
-                        "@context": "https://schema.org",
-                        "@type": "MedicalBusiness",
-                        name: "Grounded Minds Therapy",
-                        url: "https://www.groundedminds.ca/",
+            <SEO
+                title={titleString}
+                description={descriptionString}
+                image="https://www.groundedminds.ca/virtualtherapy.jpeg"
+                imageAlt={descriptionString}
+                imageWidth={8192}
+                imageHeight={5464}
+                jsonLd={[
+                    orgJsonLd(),
+                    serviceJsonLd({
+                        id: "service",
+                        name: "Services",
                         description: descriptionString,
-                        telephone: "+1-289-212-6486",
-                        email: "hello@groundedminds.ca",
-                        address: {
-                            "@type": "PostalAddress",
-                            addressCountry: "CA",
-                            addressRegion: "ON",
-                            addressLocality: "Orillia",
-                        },
-                        areaServed: { "@type": "State", name: "Ontario" },
-                        sameAs: [
-                            "https://www.instagram.com/groundedmindstherapy/",
-                            "https://www.facebook.com/groundedmindstherapy",
-                        ],
-                    }) }}
-                />
-            </Head>
+                        url: "https://www.groundedminds.ca/services/",
+                    }),
+                ]}
+            />
             <section className="content">        
                 <p className="pb40 pt20" id="servicetag">       
                     Grounded Minds offers virtual counselling and psychotherapy services to individuals across Ontario.      
