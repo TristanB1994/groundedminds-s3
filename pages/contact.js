@@ -1,5 +1,6 @@
 import React from 'react';
 import SEO from '../src/components/SEO';
+import { orgJsonLd } from '../src/data/seoSchema';
 
 const Contact = () => {
     const bannerText = "Get In Touch"
@@ -13,6 +14,9 @@ const Contact = () => {
                 description={descriptionString}
                 image="https://www.groundedminds.ca/contact_banner.jpg"
                 imageAlt={descriptionString}
+                jsonLd={orgJsonLd()}
+                imageWidth={2678}
+                imageHeight={1785}
             />
             <section className="content mb32">         
                 <div className="touchlayout">            

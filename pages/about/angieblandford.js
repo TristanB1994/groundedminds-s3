@@ -1,5 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
+import { personJsonLd } from '../../src/data/seoSchema';
 
 const AboutAngieBlandford = () => {
     const bannerLabel = "Meet Angie";
@@ -13,9 +14,12 @@ const AboutAngieBlandford = () => {
                 description={descriptionString}
                 image="https://www.groundedminds.ca/portrait.jpeg"
                 imageAlt="Angie Blandford OCD, PTSD and anxiety Specialist"
+                imageWidth={886}
+                imageHeight={887}
+                jsonLd={personJsonLd({"name": "Angie Blandford", "jobTitle": "Registered Social Worker (MSW, RSW), Founder of Grounded Minds", "url": "https://www.groundedminds.ca/about/angieblandford/", "description": "Angie Blandford is a Registered Social Worker who specializes in anxiety disorders, OCD and PTSD."})}
             />
             <div>
-                <p className="question">Angie Blandford</p>
+                <h2 className="question">Angie Blandford</h2>
             </div>
             <section className="content">
                 <div className="portrait">
@@ -27,9 +31,9 @@ const AboutAngieBlandford = () => {
                         </p>
                     </div>
                 </div>
-                <p className="question" style={{ width: 'fit-content', marginLeft: 'auto', marginRight: 'auto' }}>
+                <h2 className="question" style={{ width: 'fit-content', marginLeft: 'auto', marginRight: 'auto' }}>
                     SPECIALTIES:
-                </p>
+                </h2>
                 <ul className="aaa aaaL" id="ocdsubtypes" style={{ width: 'fit-content', marginLeft: 'auto', marginRight: 'auto' }}>
                     <li>generalized anxiety disorder</li>
                     <li>social anxiety disorder</li>
@@ -50,7 +54,7 @@ const AboutAngieBlandford = () => {
                 </p>
             </section>
             <section className="content">
-                <p className="question">Angie's Approach</p>
+                <h2 className="question">Angie's Approach</h2>
                 <p className="pb10 aaa">
                     I am a supportive and compassionate therapist. I enjoy helping people identify their needs, better understand their emotions, and learn meaningful coping strategies in a warm, easy-going environment.
                 </p>
@@ -63,7 +67,7 @@ const AboutAngieBlandford = () => {
                 </p>
             </section>
             <section className="content">
-                <p className="question">Education</p>
+                <h2 className="question">Education</h2>
                 <p className="pb10 aaa">
                     I am a Registered Social Worker (RSW) with the <br />
                     Ontario College of Social Workers and Social Service Workers (OCSWSSW).
@@ -71,9 +75,9 @@ const AboutAngieBlandford = () => {
                 <p className="pb10 aaa">
                     I have a Master of Social Work (MSW) degree from the University of Toronto and a Bachelor of Science (BSc) degree in Psychology: Brain and Cognition from the University of Guelph.
                 </p>
-                <p className="question">Availability</p>
+                <h2 className="question">Availability</h2>
                 <p className="pb10 aaa">Caseload is full.<br /></p>
-                <p className="question">Contact</p>
+                <h2 className="question">Contact</h2>
                 <p className="deets">
                     <a href="mailto:angie@groundedminds.ca">angie@groundedminds.ca</a> <br />
                     <a href="tel:2892126486">289-212-6486</a>

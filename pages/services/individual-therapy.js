@@ -1,5 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
+import { orgJsonLd } from '../../src/data/seoSchema';
 import TeamMember from '../../src/components/TeamMember';
 import teamMembers from '../../src/data/teamMembers';
 
@@ -15,6 +16,9 @@ const ServicesIndividualTherapy = () => {
                 description={descriptionString}
                 image="https://www.groundedminds.ca/virtualtherapy.jpeg"
                 imageAlt={descriptionString}
+                imageWidth={8192}
+                imageHeight={5464}
+                jsonLd={orgJsonLd()}
             />
             <section className="content">        
                 <div className="sidesplt">            

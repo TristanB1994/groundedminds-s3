@@ -1,0 +1,25 @@
+# Grounded Minds Therapy
+
+> Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.
+
+Grounded Minds is a team of therapists providing virtual counselling and clinical consultation to individuals across Ontario. Clinical focus: anxiety disorders, OCD, and trauma/PTSD, using evidence-based approaches including Cognitive Behavioural Therapy (CBT) and Exposure and Response Prevention (ERP). Fee-for-service; receipts provided for insurance. Grounded Minds does not offer crisis services.
+
+## Pages
+
+- [Home](https://www.groundedminds.ca/): virtual therapy for adults across Ontario.
+- [Our Team](https://www.groundedminds.ca/about/): meet the Grounded Minds therapists.
+- [Services](https://www.groundedminds.ca/services/): virtual counselling and consultation services.
+- [Therapy for Anxiety](https://www.groundedminds.ca/services/anxiety/): therapy for anxiety disorders.
+- [Therapy for OCD](https://www.groundedminds.ca/services/ocd/): therapy for OCD, including ERP.
+- [Therapy for Trauma and PTSD](https://www.groundedminds.ca/services/trauma/): therapy for trauma and PTSD.
+- [Individual Therapy](https://www.groundedminds.ca/services/individual-therapy/): virtual individual therapy sessions.
+- [Clinical Consultation](https://www.groundedminds.ca/services/consultation/): clinical consultation services.
+- [FAQ](https://www.groundedminds.ca/faq/): answers to commonly asked questions.
+- [Contact](https://www.groundedminds.ca/contact/): book a free consultation call or get in touch.
+- [Resources](https://www.groundedminds.ca/resources/): crisis lines and mental health resources.
+
+## Contact
+
+- Phone: +1 289-212-6486
+- Email: hello@groundedminds.ca
+- Booking: https://groundedmindstherapy.janeapp.com

@@ -1,5 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
+import { personJsonLd } from '../../src/data/seoSchema';
 
 const AboutNatashaSudenis = () => {
     const bannerLabel = "Meet Natasha";
@@ -13,9 +14,12 @@ const AboutNatashaSudenis = () => {
                 description={descriptionString}
                 image="https://www.groundedminds.ca/natasha.jpeg"
                 imageAlt="Natasha Sudenis therapist specialized in anxiety, OCD, PTSD, eating disorders and borderline personality disorder"
+                imageWidth={1024}
+                imageHeight={1024}
+                jsonLd={personJsonLd({"name": "Natasha Sudenis", "jobTitle": "Registered Psychotherapist (Qualifying), MA", "url": "https://www.groundedminds.ca/about/natashasudenis/", "description": "Natasha Sudenis is a Registered Social Worker who specializes in OCD, anxiety disorders, eating disorders, perfectionism, chronic illness."})}
             />
             <div>
-                <p className="question">Natasha Sudenis</p>
+                <h2 className="question">Natasha Sudenis</h2>
             </div>
             <section className="content pb10">
                 <div className="portrait-reverse">
@@ -24,9 +28,9 @@ const AboutNatashaSudenis = () => {
                         <p id="ownertext">pronouns: she/her<br /><br />MA | Registered Psychotherapist (Qualifying)</p>
                     </div>
                 </div>
-                <p className="question" style={{ width: 'fit-content', marginLeft: 'auto', marginRight: 'auto'}}>
+                <h2 className="question" style={{ width: 'fit-content', marginLeft: 'auto', marginRight: 'auto'}}>
                     SPECIALTIES
-                </p>
+                </h2>
                 <ul className="aaa aaaL" id="ocdsubtypes" style={{ width: 'fit-content', margin: 'auto' }}>
                     <li>obsessive-compulsive disorder</li>
                     <li>worry and generalized anxiety</li>
@@ -42,7 +46,7 @@ const AboutNatashaSudenis = () => {
             </section>
             {/* TODO */}
             <section className="content">
-                <p className="question">Natasha's Approach</p>
+                <h2 className="question">Natasha's Approach</h2>
                 <p className="pb10 aaa">         
                     I help clients understand the mental loops that keep them caught—those persistent “what if” thoughts, urges to analyze, and rituals that bring short-term relief but strengthen anxiety over time. My approach emphasizes building psychological flexibility and self-trust, helping clients face uncertainty without being pulled back into old mental habits.
                 </p>
@@ -69,7 +73,7 @@ const AboutNatashaSudenis = () => {
                 </p>
             </section>
             <section className="content">
-                <p className="question">Education</p>
+                <h2 className="question">Education</h2>
                 <p className='pb10 aaa'>
                     I am a Registered Psychotherapist (Qualifying) with the College of Registered Psychotherapists of Ontario (CRPO).
                 </p> 
@@ -77,11 +81,11 @@ const AboutNatashaSudenis = () => {
                     I hold a Master of Arts in Counselling Psychology (MACP) and have advanced training in a variety of anxiety and OCD specific therapies including Exposure and Response Prevention (ERP).
                     I also have a graduate degree in Expressive Arts Therapy 
                 </p>
-                <p className="question">Availability</p>
+                <h2 className="question">Availability</h2>
                 <p className="pb10 aaa">
                     Availability for new clients! Please send me an e-mail or click "Book with Natasha" to schedule an appointment. I also have some limited availability for sliding scale sessions.
                 </p>
-                <p className="question">Contact</p>
+                <h2 className="question">Contact</h2>
                 <p className="deets">
                     <a href="mailto:natasha@groundedminds.ca">natasha@groundedminds.ca</a>
                 </p>

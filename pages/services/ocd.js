@@ -1,5 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
+import { orgJsonLd } from '../../src/data/seoSchema';
 
 const ServicesOcd = () => {
     const bannerLabel = "OCD";
@@ -13,6 +14,9 @@ const ServicesOcd = () => {
                 description={descriptionString}
                 image="https://www.groundedminds.ca/aboutmidbanner.jpg"
                 imageAlt={descriptionString}
+                imageWidth={5345}
+                imageHeight={3563}
+                jsonLd={orgJsonLd()}
             />
             <section className="content">
                 <div id="consult">

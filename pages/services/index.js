@@ -12,15 +12,39 @@ const ServicesAll = () => {
             <Head>
                 <title>{titleString}</title>
                 <meta name="description" content={descriptionString} />
+                <link rel="canonical" href="https://www.groundedminds.ca/services/" />
 
-                <meta property="og:url" content="https://www.groundedminds.ca/services" />
+                <meta property="og:url" content="https://www.groundedminds.ca/services/" />
                 <meta property="og:type" content="website" />
                 <meta property="og:title" content={titleString} />
                 <meta property="og:description" content={descriptionString} />
                 <meta property="og:image" content="https://www.groundedminds.ca/virtualtherapy.jpeg" />
                 <meta property="og:image:alt" content={descriptionString} />
-                <meta property="og:image:height" content="300" />
-                <meta property="og:image:width" content="300" />
+                <meta property="og:image:height" content="5464" />
+                <meta property="og:image:width" content="8192" />
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "MedicalBusiness",
+                        name: "Grounded Minds Therapy",
+                        url: "https://www.groundedminds.ca/",
+                        description: descriptionString,
+                        telephone: "+1-289-212-6486",
+                        email: "hello@groundedminds.ca",
+                        address: {
+                            "@type": "PostalAddress",
+                            addressCountry: "CA",
+                            addressRegion: "ON",
+                            addressLocality: "Orillia",
+                        },
+                        areaServed: { "@type": "State", name: "Ontario" },
+                        sameAs: [
+                            "https://www.instagram.com/groundedmindstherapy/",
+                            "https://www.facebook.com/groundedmindstherapy",
+                        ],
+                    }) }}
+                />
             </Head>
             <section className="content">        
                 <p className="pb40 pt20" id="servicetag">       

@@ -1,5 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
+import { orgJsonLd } from '../../src/data/seoSchema';
 
 const ServicesTrauma = () => {
     const bannerLabel = "Trauma Therapy";
@@ -13,6 +14,9 @@ const ServicesTrauma = () => {
                 description={descriptionString}
                 image="https://www.groundedminds.ca/trauma.jpeg"
                 imageAlt={descriptionString}
+                imageWidth={2048}
+                imageHeight={1536}
+                jsonLd={orgJsonLd()}
             />
             <section className="content">
                 <p className="pb10 aaa">
