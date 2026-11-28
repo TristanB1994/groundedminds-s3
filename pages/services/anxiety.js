@@ -1,10 +1,10 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { orgJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, serviceJsonLd } from '../../src/data/seoSchema';
 
 const ServicesAnxiety = () => {
     const bannerLabel = "Anxiety";
-    const titleString = "Therapy for Anxiety | Grounded Minds";
+    const titleString = "Therapy for Anxiety | Grounded Minds Therapy";
     const descriptionString = "Discover relief from anxiety with Grounded Minds. Our therapists can help you learn how to manage and overcome anxiety.";
 
     return (
@@ -16,10 +16,10 @@ const ServicesAnxiety = () => {
                 imageAlt={descriptionString}
                 imageWidth={3000}
                 imageHeight={2000}
-                jsonLd={orgJsonLd()}
+                jsonLd={[orgJsonLd(), serviceJsonLd({ name: "Therapy for Anxiety", description: descriptionString, url: "https://www.groundedminds.ca/services/anxiety/" })]}
             />
             <section className="content">
-                <p className="pb10 aaa">
+                <h2 className="pb10 aaa">
                     <br />
                     We have all experienced anxiety- the butterflies, sweating, heart pounding, difficulty thinking. Maybe you feel anxious when you meet new people, travel somewhere new, or have to give a presentation at work. Some anxiety and worry is a natural part of life.
                     <br /><br />
@@ -27,7 +27,7 @@ const ServicesAnxiety = () => {
                     <br /><br />
                     We work with folks struggling with anxiety every day. You don't have to live with unmanageable levels of fear and discomfort- we can help you learn how to manage anxiety so that you feel calmer and more grounded. Anxiety disorders are treatable and there are several effective, evidence-based therapies we can use to support you.
                     <br /><br />
-                </p>
+                </h2>
                 <div className="serviceimg" id="serviceupperanxiety">
                     <img alt="Online therapy setting" src="/anxiety-photo.jpeg" />
                 </div>
