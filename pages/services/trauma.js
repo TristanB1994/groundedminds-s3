@@ -1,4 +1,5 @@
 import React from 'react';
+import Head from 'next/head';
 import SEO from '../../src/components/SEO';
 
 const ServicesTrauma = () => {
@@ -14,6 +15,9 @@ const ServicesTrauma = () => {
                 image="https://www.groundedminds.ca/trauma.jpeg"
                 imageAlt={descriptionString}
             />
+            <Head>
+                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"@id\":\"https://www.groundedminds.ca/services/trauma/#service\",\"name\":\"Therapy for Trauma and PTSD | Grounded Minds Therapy\",\"description\":\"Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.\",\"serviceType\":\"Therapy for Trauma and PTSD | Grounded Minds Therapy\",\"provider\":{\"@id\":\"https://www.groundedminds.ca/#organization\"},\"url\":\"https://www.groundedminds.ca/services/trauma/\"}"}} />
+            </Head>
             <section className="content">
                 <p className="pb10 aaa">
                     <br />Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.

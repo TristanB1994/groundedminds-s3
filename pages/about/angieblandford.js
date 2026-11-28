@@ -1,4 +1,5 @@
 import React from 'react';
+import Head from 'next/head';
 import SEO from '../../src/components/SEO';
 
 const AboutAngieBlandford = () => {
@@ -14,8 +15,11 @@ const AboutAngieBlandford = () => {
                 image="https://www.groundedminds.ca/portrait.jpeg"
                 imageAlt="Angie Blandford OCD, PTSD and anxiety Specialist"
             />
+            <Head>
+                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://www.groundedminds.ca/about/angieblandford/#person\",\"name\":\"Angie Blandford\",\"jobTitle\":\"Registered Social Worker\",\"description\":\"Angie Blandford is a Registered Social Worker who specializes in anxiety disorders, OCD and PTSD.\",\"worksFor\":{\"@id\":\"https://www.groundedminds.ca/#organization\"},\"url\":\"https://www.groundedminds.ca/about/angieblandford/\"}"}} />
+            </Head>
             <div>
-                <p className="question">Angie Blandford</p>
+                <h1 className="question">Angie Blandford</h1>
             </div>
             <section className="content">
                 <div className="portrait">

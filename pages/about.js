@@ -1,4 +1,5 @@
 import React, { useRef } from 'react';
+import Head from 'next/head';
 import SEO from '../src/components/SEO';
 
 const About = () => {
@@ -23,11 +24,14 @@ const About = () => {
                 image="https://www.groundedminds.ca/homepage.jpeg"
                 imageAlt={descriptionString}
             />
+            <Head>
+                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"@id\":\"https://www.groundedminds.ca/about/#webpage\",\"url\":\"https://www.groundedminds.ca/about/\",\"name\":\"Our Team | Grounded Minds Therapy\",\"description\":\"Our team specializes in supporting individuals with obsessive-compulsive disorder and anxiety disorders. With extensive training and experience, we welcome the opportunity to work with you.\",\"publisher\":{\"@id\":\"https://www.groundedminds.ca/#organization\"},\"person\":[{\"@id\":\"https://www.groundedminds.ca/about/daniellekirshenbaum/#person\"},{\"@id\":\"https://www.groundedminds.ca/about/angieblandford/#person\"},{\"@id\":\"https://www.groundedminds.ca/about/natashasudenis/#person\"}]}"}} />
+            </Head>
             
             <section className="content">        
-                <p className="question">            
+                <h1 className="question">            
                     Do you...
-                </p>
+                </h1>
                 <div className="pb10 specialtiesli">           
                     <ul className="aaa aaaL">             
                         <li>find it hard to stop worrying?</li>      

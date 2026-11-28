@@ -1,4 +1,5 @@
 import React from 'react';
+import Head from 'next/head';
 import SEO from '../../src/components/SEO';
 import TeamMember from '../../src/components/TeamMember';
 import teamMembers from '../../src/data/teamMembers';
@@ -16,6 +17,9 @@ const ServicesIndividualTherapy = () => {
                 image="https://www.groundedminds.ca/virtualtherapy.jpeg"
                 imageAlt={descriptionString}
             />
+            <Head>
+                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"@id\":\"https://www.groundedminds.ca/services/individual-therapy/#service\",\"name\":\"Individual Therapy | Grounded Minds Therapy\",\"description\":\"Our therapists are passionate about supporting adults with anxiety disorders, OCD, and other mental health concerns. Together, we will explore your concerns, address your symptoms, and help you find a way forward.\",\"serviceType\":\"Individual Therapy | Grounded Minds Therapy\",\"provider\":{\"@id\":\"https://www.groundedminds.ca/#organization\"},\"url\":\"https://www.groundedminds.ca/services/individual-therapy/\"}"}} />
+            </Head>
             <section className="content">        
                 <div className="sidesplt">            
                     <div className="">                
@@ -43,9 +47,9 @@ const ServicesIndividualTherapy = () => {
                         <br/><br/>        
                     </div>
                     <div>      
-                        <p className="question">   
+                        <h1 className="question">   
                             Our Team           
-                        </p>
+                        </h1>
                     </div>
                 </div>
             </section>

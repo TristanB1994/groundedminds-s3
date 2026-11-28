@@ -1,4 +1,5 @@
 import React from 'react';
+import Head from 'next/head';
 import SEO from '../../src/components/SEO';
 
 const AboutNatashaSudenis = () => {
@@ -14,8 +15,11 @@ const AboutNatashaSudenis = () => {
                 image="https://www.groundedminds.ca/natasha.jpeg"
                 imageAlt="Natasha Sudenis therapist specialized in anxiety, OCD, PTSD, eating disorders and borderline personality disorder"
             />
+            <Head>
+                <script type="application/ld+json" dangerouslySetInnerHTML={{__html: "{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://www.groundedminds.ca/about/natashasudenis/#person\",\"name\":\"Natasha Sudenis\",\"jobTitle\":\"Registered Social Worker (Qualifying)\",\"description\":\"Natasha Sudenis is a Registered Social Worker who specializes in OCD, anxiety disorders, eating disorders, perfectionism, chronic illness.\",\"worksFor\":{\"@id\":\"https://www.groundedminds.ca/#organization\"},\"url\":\"https://www.groundedminds.ca/about/natashasudenis/\"}"}} />
+            </Head>
             <div>
-                <p className="question">Natasha Sudenis</p>
+                <h1 className="question">Natasha Sudenis</h1>
             </div>
             <section className="content pb10">
                 <div className="portrait-reverse">
