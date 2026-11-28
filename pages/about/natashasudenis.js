@@ -14,8 +14,10 @@ const AboutNatashaSudenis = () => {
                 image="https://www.groundedminds.ca/natasha.jpeg"
                 imageAlt="Natasha Sudenis therapist specialized in anxiety, OCD, PTSD, eating disorders and borderline personality disorder"
             />
+            <link rel="canonical" href="https://www.groundedminds.ca/about/natashasudenis/" />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Person\", \"name\": \"Natasha Sudenis\", \"description\": \"Natasha Sudenis is a Registered Social Worker who specializes in OCD, anxiety disorders, eating disorders, perfectionism, chronic illness.\", \"jobTitle\": \"Registered Social Worker\", \"worksFor\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"mainEntityOfPage\": \"https://www.groundedminds.ca/about/natashasudenis/\"}" }} />
             <div>
-                <p className="question">Natasha Sudenis</p>
+                <h1 className="question">Natasha Sudenis</h1>
             </div>
             <section className="content pb10">
                 <div className="portrait-reverse">

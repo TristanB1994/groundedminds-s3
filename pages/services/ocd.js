@@ -14,6 +14,8 @@ const ServicesOcd = () => {
                 image="https://www.groundedminds.ca/aboutmidbanner.jpg"
                 imageAlt={descriptionString}
             />
+            <link rel="canonical" href="https://www.groundedminds.ca/services/ocd/" />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"Therapy for OCD\", \"description\": \"Our therapists are OCD experts. We offer Exposure and Response Prevention (ERP), Acceptance and Commitment Therapy (ACT) and Inference-Based Cognitive Behavioural Therapy (I-CBT).\", \"areaServed\": \"Ontario, Canada\", \"provider\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"url\": \"https://www.groundedminds.ca/services/ocd/\"}" }} />
             <section className="content">
                 <div id="consult">
                     <h3 className="caps sessions">What is Obsessive-Compulsive Disorder (OCD)?</h3>

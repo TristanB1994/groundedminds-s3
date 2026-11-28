@@ -14,8 +14,10 @@ const AboutDanielleKirshenbaum = () => {
                 image="https://www.groundedminds.ca/headshotdanielle.png"
                 imageAlt="Danielle Kirshenbaum, therapist specialized in anxiety, OCD, Perinatal mental health and psychosis."
             />
+            <link rel="canonical" href="https://www.groundedminds.ca/about/daniellekirshenbaum/" />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Person\", \"name\": \"Danielle Kirshenbaum\", \"description\": \"Danielle Kirshenbaum is a Registered Social Worker who specializes in anxiety disorders, OCD, perinatal mental health and psychosis.\", \"jobTitle\": \"Registered Social Worker\", \"worksFor\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"mainEntityOfPage\": \"https://www.groundedminds.ca/about/daniellekirshenbaum/\"}" }} />
             <div>
-                <p className="question">Danielle Kirshenbaum</p>
+                <h1 className="question">Danielle Kirshenbaum</h1>
             </div>
             <section className="content">
                 <div className="portrait portrait-reverse">

@@ -16,6 +16,8 @@ const ServicesIndividualTherapy = () => {
                 image="https://www.groundedminds.ca/virtualtherapy.jpeg"
                 imageAlt={descriptionString}
             />
+            <link rel="canonical" href="https://www.groundedminds.ca/services/individual-therapy/" />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"Individual Therapy\", \"description\": \"Our therapists are passionate about supporting adults with anxiety disorders, OCD, and other mental health concerns. Together, we will explore your concerns, address your symptoms, and help you find a way forward.\", \"areaServed\": \"Ontario, Canada\", \"provider\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"url\": \"https://www.groundedminds.ca/services/individual-therapy/\"}" }} />
             <section className="content">        
                 <div className="sidesplt">            
                     <div className="">                

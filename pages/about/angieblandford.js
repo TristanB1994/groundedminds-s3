@@ -14,8 +14,10 @@ const AboutAngieBlandford = () => {
                 image="https://www.groundedminds.ca/portrait.jpeg"
                 imageAlt="Angie Blandford OCD, PTSD and anxiety Specialist"
             />
+            <link rel="canonical" href="https://www.groundedminds.ca/about/angieblandford/" />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Person\", \"name\": \"Angie Blandford\", \"description\": \"Angie Blandford is a Registered Social Worker who specializes in anxiety disorders, OCD and PTSD.\", \"jobTitle\": \"Registered Social Worker\", \"worksFor\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"mainEntityOfPage\": \"https://www.groundedminds.ca/about/angieblandford/\"}" }} />
             <div>
-                <p className="question">Angie Blandford</p>
+                <h1 className="question">Angie Blandford</h1>
             </div>
             <section className="content">
                 <div className="portrait">

@@ -14,6 +14,8 @@ const ServicesAnxiety = () => {
                 image="https://www.groundedminds.ca/anxiety-photo.jpeg"
                 imageAlt={descriptionString}
             />
+            <link rel="canonical" href="https://www.groundedminds.ca/services/anxiety/" />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"Therapy for Anxiety\", \"description\": \"Discover relief from anxiety with Grounded Minds. Our therapists can help you learn how to manage and overcome anxiety.\", \"areaServed\": \"Ontario, Canada\", \"provider\": {\"@id\": \"https://www.groundedminds.ca/#organization\"}, \"url\": \"https://www.groundedminds.ca/services/anxiety/\"}" }} />
             <section className="content">
                 <p className="pb10 aaa">
                     <br />
