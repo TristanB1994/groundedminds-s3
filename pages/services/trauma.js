@@ -19,10 +19,10 @@ const ServicesTrauma = () => {
                 jsonLd={orgJsonLd()}
             />
             <section className="content">
-                <p className="pb10 aaa">
+                <h2 className="pb10 aaa">
                     <br />Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.
                     <br /><br />
-                </p>
+                </h2>
                 <div className="serviceimg" id="serviceupperanxiety">
                     <img alt="Online therapy setting" src="/traumapic.jpeg" />
                 </div>

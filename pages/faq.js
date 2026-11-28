@@ -14,7 +14,7 @@ const FAQ_QUESTIONS = [
     },
     {
         q: "What are some of the advantages or benefits of virtual therapy?",
-        a: "Virtual therapy is often much more accessible! It can remove some of the traditional barriers to therapy including transportation, parking fees, long commutes, childcare, scheduling issues, anxiety about leaving your home or meeting with a therapist, and a lack of services in your community. It is also a good option for those who may want or need to stay home, or simply feel more comfortable meeting with a therapist virtually. If you're doing exposure therapy, meeting with your therapist virtually also allows them to be in your environment with you. This is especially helpful when you're working on exposure exercises that could not be done in a traditional office setting (for example, obsessions and/or compulsions involving specific aspects of your home).",
+        a: "Virtual therapy is often much more accessible! It can remove some of the traditional barriers to therapy including transportation, parking fees, long commutes, childcare, scheduling issues, anxiety about leaving your home or meeting with a therapist, and a lack of services in your community. It is also a good option for those who may want or need to stay home, or simply feel more comfortable meeting with a therapist virtually.",
     },
     {
         q: "Generally, who is suitable for virtual therapy with Grounded Minds?",
@@ -34,7 +34,7 @@ const FAQ_QUESTIONS = [
     },
     {
         q: "Is payment complicated?",
-        a: "Not at all. Accepted forms of payment include credit card and e-transfer. If you choose to pay by credit card, your therapist will securely store your preferred card on file and charge the session fee at each appointment. If you choose to pay by e-transfer, you may send the e-transfer to hello@groundedminds.ca prior to your session. You will receive a receipt following the appointment. This will ease the payment process and allow us to focus on what's important—you!",
+        a: "Not at all. Accepted forms of payment include credit card and e-transfer. If you choose to pay by credit card, your therapist will securely store your preferred card on file and charge the session fee at each appointment. If you choose to pay by e-transfer, you may send the e-transfer to hello@groundedminds.ca",
     },
     {
         q: "Do you offer lower cost or \"sliding scale\" services?",
