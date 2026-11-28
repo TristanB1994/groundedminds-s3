@@ -13,14 +13,15 @@ function Resources() {
       <Head>
         <title>{titleString}</title>
         <meta name="description" content={descriptionString} />
-        <meta property="og:url" content="https://www.groundedminds.ca/resources" />
+        <link rel="canonical" href="https://www.groundedminds.ca/resources/" />
+        <meta property="og:url" content="https://www.groundedminds.ca/resources/" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content={ titleString } />
         <meta property="og:description" content={ descriptionString } />
         <meta property="og:image" content="https://www.groundedminds.ca/eucs.jpeg" />
         <meta property="og:image:alt" content={ descriptionString } />
-        <meta property="og:image:height" content="300" />
-        <meta property="og:image:width" content="300" />
+        <meta property="og:image:height" content="2574" />
+        <meta property="og:image:width" content="3861" />
       </Head>
 
       <main>

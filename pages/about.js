@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import SEO from '../src/components/SEO';
+import { orgJsonLd } from '../src/data/seoSchema';
 
 const About = () => {
     const bannerLabel = "Experts in Anxiety & OCD Treatment";
@@ -22,6 +23,9 @@ const About = () => {
                 description={descriptionString}
                 image="https://www.groundedminds.ca/homepage.jpeg"
                 imageAlt={descriptionString}
+                jsonLd={orgJsonLd()}
+                imageWidth={3500}
+                imageHeight={2333}
             />
             
             <section className="content">        

@@ -1,5 +1,6 @@
 import React from 'react';
 import SEO from '../src/components/SEO';
+import { orgJsonLd } from '../src/data/seoSchema';
 import Link from 'next/link';
 
 const Home = () => {
@@ -13,6 +14,9 @@ const Home = () => {
                 description={descriptionString}
                 image="https://www.groundedminds.ca/homepg.jpeg"
                 imageAlt={descriptionString}
+                imageWidth={6000}
+                imageHeight={4000}
+                jsonLd={orgJsonLd()}
             />
             
             {/* Main Content */}
