@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { orgJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, websiteJsonLd } from '../../src/data/seoSchema';
 
 const ServicesTrauma = () => {
     const bannerLabel = "Trauma Therapy";
@@ -16,7 +16,7 @@ const ServicesTrauma = () => {
                 imageAlt={descriptionString}
                 imageWidth={2048}
                 imageHeight={1536}
-                jsonLd={orgJsonLd()}
+                jsonLd={[orgJsonLd(), websiteJsonLd()]}
             />
             <section className="content">
                 <p className="pb10 aaa">

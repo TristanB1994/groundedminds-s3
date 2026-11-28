@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { personJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, personJsonLd } from '../../src/data/seoSchema';
 
 const AboutAngieBlandford = () => {
     const bannerLabel = "Meet Angie";
@@ -16,7 +16,7 @@ const AboutAngieBlandford = () => {
                 imageAlt="Angie Blandford OCD, PTSD and anxiety Specialist"
                 imageWidth={886}
                 imageHeight={887}
-                jsonLd={personJsonLd({"name": "Angie Blandford", "jobTitle": "Registered Social Worker (MSW, RSW), Founder of Grounded Minds", "url": "https://www.groundedminds.ca/about/angieblandford/", "description": "Angie Blandford is a Registered Social Worker who specializes in anxiety disorders, OCD and PTSD."})}
+                jsonLd={[orgJsonLd(), personJsonLd({"name": "Angie Blandford", "jobTitle": "Registered Social Worker (MSW, RSW), Founder of Grounded Minds", "url": "https://www.groundedminds.ca/about/angieblandford/", "description": "Angie Blandford is a Registered Social Worker who specializes in anxiety disorders, OCD and PTSD."})]}
             />
             <div>
                 <h2 className="question">Angie Blandford</h2>

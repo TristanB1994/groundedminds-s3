@@ -2,6 +2,7 @@ import React from 'react';
 import Head from 'next/head';
 import Link from 'next/link';
 import CenteredRow from '../src/components/CenteredRow';
+import { orgJsonLd, websiteJsonLd } from '../src/data/seoSchema';
 
 function Resources() {
   const bannerLabel = 'Resources';
@@ -14,6 +15,14 @@ function Resources() {
         <title>{titleString}</title>
         <meta name="description" content={descriptionString} />
         <link rel="canonical" href="https://www.groundedminds.ca/resources/" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd()) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd()) }}
+        />
         <meta property="og:url" content="https://www.groundedminds.ca/resources/" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content={ titleString } />

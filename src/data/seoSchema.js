@@ -8,10 +8,15 @@ const SITE = "https://www.groundedminds.ca";
 const PHONE = "+1-289-212-6486";
 const EMAIL = "hello@groundedminds.ca";
 
+/** Stable entity IDs so every page references one practice node. */
+export const ORG_ID = SITE + "/#practice";
+export const WEBSITE_ID = SITE + "/#website";
+
 /** Organization-level graph: practice entity + sameAs social profiles. */
 export const orgJsonLd = () => ({
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
+  "@id": ORG_ID,
   name: "Grounded Minds Therapy",
   url: SITE + "/",
   description:
@@ -34,6 +39,17 @@ export const orgJsonLd = () => ({
   ],
 });
 
+/** WebSite node (identity/potentialAction strings mirror page copy). */
+export const websiteJsonLd = () => ({
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": WEBSITE_ID,
+  url: SITE + "/",
+  name: "Grounded Minds Therapy",
+  publisher: { "@id": ORG_ID },
+  inLanguage: "en-CA",
+});
+
 /** Person node for a clinician profile page. Fields mirror that profile page's copy. */
 export const personJsonLd = ({ name, jobTitle, url, description }) => ({
   "@context": "https://schema.org",
@@ -42,6 +58,7 @@ export const personJsonLd = ({ name, jobTitle, url, description }) => ({
   jobTitle,
   url,
   description,
+  worksFor: { "@id": ORG_ID },
 });
 
 /**
