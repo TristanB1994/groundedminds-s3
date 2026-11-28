@@ -31,12 +31,12 @@ const Contact = () => {
                     <div id="contact900">               
                         {/* <!-- Removed MAR 3 2021 -->    */}
                         {/* <!-- ADDED JUL 8 2021 --> */}
-                        <p className="clrrevers" id="bigclr">              
+                        <h1 className="clrrevers" id="bigclr">              
                             Welcoming 
                             <br/>
                             new clients
-                        </p>
-                        {/* <!-- <p className="fancy font22 pb20 mt20">  added mt 20 Nov 4 2020                    Please get in touch to <br>start your journey.                </p> -->   */}
+                        </h1>
+                        {/* <!-- <h1 class="fancy font22 pb20 mt20">  added mt 20 Nov 4 2020                    Please get in touch to <br>start your journey.                </h1> -->   */}
                         <div className="deetswitch">                   
                             <div id="hook">
                                 {/* <!-- <p className="pb10">                            I offer free 15 minute telephone consultations to discuss any questions surrounding goodness of fit or logistics.                                    </p> -->       */}

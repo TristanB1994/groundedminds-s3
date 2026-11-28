@@ -21,6 +21,7 @@ function Resources() {
         <meta property="og:image:alt" content={ descriptionString } />
         <meta property="og:image:height" content="300" />
         <meta property="og:image:width" content="300" />
+        <link rel="canonical" href="https://www.groundedminds.ca/resources/" />
       </Head>
 
       <main>
