@@ -1,0 +1,49 @@
+{
+  "records": [
+    {
+      "data": {
+        "blocks": [],
+        "heading": "TODO",
+        "kind": "copy"
+      },
+      "id": "copy.home",
+      "revision": 1,
+      "sources": [],
+      "status": "draft"
+    },
+    {
+      "data": {
+        "blocks": [],
+        "heading": "Contact",
+        "kind": "copy"
+      },
+      "id": "copy.contact",
+      "revision": 1,
+      "sources": [],
+      "status": "draft"
+    },
+    {
+      "data": {
+        "blocks": [],
+        "heading": "How to reach us",
+        "kind": "copy"
+      },
+      "id": "copy.details",
+      "revision": 1,
+      "sources": [],
+      "status": "draft"
+    },
+    {
+      "data": {
+        "blocks": [],
+        "heading": "Page not found",
+        "kind": "copy"
+      },
+      "id": "copy.not-found",
+      "revision": 1,
+      "sources": [],
+      "status": "draft"
+    }
+  ],
+  "schema": "sitekit.content/1"
+}

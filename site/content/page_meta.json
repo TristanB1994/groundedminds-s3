@@ -1,0 +1,38 @@
+{
+  "records": [
+    {
+      "data": {
+        "description": "TODO",
+        "kind": "page_meta",
+        "title": "Grounded Minds Therapy"
+      },
+      "id": "meta.home",
+      "revision": 1,
+      "sources": [],
+      "status": "draft"
+    },
+    {
+      "data": {
+        "description": "TODO",
+        "kind": "page_meta",
+        "title": "Contact · Grounded Minds Therapy"
+      },
+      "id": "meta.contact",
+      "revision": 1,
+      "sources": [],
+      "status": "draft"
+    },
+    {
+      "data": {
+        "description": "TODO",
+        "kind": "page_meta",
+        "title": "Page not found · Grounded Minds Therapy"
+      },
+      "id": "meta.not-found",
+      "revision": 1,
+      "sources": [],
+      "status": "draft"
+    }
+  ],
+  "schema": "sitekit.content/1"
+}

@@ -1,0 +1,61 @@
+{
+  "navigation": [
+    {
+      "label": "Home",
+      "page": "home"
+    },
+    {
+      "label": "Contact",
+      "page": "contact"
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "meta": "meta.home",
+      "pattern": "landing",
+      "route": "/",
+      "sections": [
+        {
+          "component": "hero",
+          "copy": "copy.home",
+          "id": "intro"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "meta": "meta.contact",
+      "pattern": "contact",
+      "route": "/contact/",
+      "sections": [
+        {
+          "component": "hero",
+          "copy": "copy.contact",
+          "id": "intro"
+        },
+        {
+          "business": "business",
+          "component": "contact",
+          "heading": "copy.details",
+          "id": "details"
+        }
+      ]
+    },
+    {
+      "id": "not-found",
+      "meta": "meta.not-found",
+      "pattern": "not_found",
+      "route": "/404/",
+      "sections": [
+        {
+          "component": "hero",
+          "copy": "copy.not-found",
+          "id": "intro"
+        }
+      ]
+    }
+  ],
+  "schema": "sitekit.composition/1",
+  "footer_notice": "notice.crisis"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "notice.crisis",
+      "status": "draft",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "Crisis disclaimer at the foot of the home page",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "notice",
+        "heading": "Grounded Minds does not offer crisis services",
+        "body": "Grounded Minds is not available on a 24 hour basis and does not offer crisis services. If you are experiencing a crisis and/or require immediate help, please contact 911, your local crisis line, or go directly to the nearest emergency department.",
+        "actions": []
+      }
+    }
+  ]
+}

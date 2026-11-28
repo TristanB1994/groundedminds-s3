@@ -1,0 +1,18 @@
+{
+  "records": [
+    {
+      "data": {
+        "email": "hello@example.com",
+        "hours": [],
+        "kind": "business",
+        "name": "Grounded Minds Therapy",
+        "summary": "TODO"
+      },
+      "id": "business",
+      "revision": 1,
+      "sources": [],
+      "status": "draft"
+    }
+  ],
+  "schema": "sitekit.content/1"
+}
