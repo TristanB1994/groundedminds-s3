@@ -14,6 +14,7 @@ const ServicesTrauma = () => {
                 image="https://www.groundedminds.ca/trauma.jpeg"
                 imageAlt={descriptionString}
             />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@type\": \"Service\", \"@id\": \"https://www.groundedminds.ca/#organization\", \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/services/trauma/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Orillia\", \"addressRegion\": \"ON\", \"addressCountry\": \"CA\"}, \"areaServed\": \"Ontario, Canada\", \"sameAs\": [\"https://www.instagram.com/groundedmindstherapy\", \"https://www.facebook.com/groundedmindstherapy\"], \"serviceType\": \"Therapy for trauma and PTSD\"}]" }} />
             <section className="content">
                 <p className="pb10 aaa">
                     <br />Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.

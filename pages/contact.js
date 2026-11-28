@@ -14,6 +14,7 @@ const Contact = () => {
                 image="https://www.groundedminds.ca/contact_banner.jpg"
                 imageAlt={descriptionString}
             />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "[{\"@type\": \"MedicalBusiness\", \"@id\": \"https://www.groundedminds.ca/#organization\", \"name\": \"Grounded Minds Therapy\", \"url\": \"https://www.groundedminds.ca/\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Orillia\", \"addressRegion\": \"ON\", \"addressCountry\": \"CA\"}, \"areaServed\": \"Ontario, Canada\", \"sameAs\": [\"https://www.instagram.com/groundedmindstherapy\", \"https://www.facebook.com/groundedmindstherapy\"], \"@contactPoint\": {\"@type\": \"ContactPoint\", \"telephone\": \"+1-289-212-6486\", \"email\": \"hello@groundedminds.ca\", \"contactType\": \"customer service\", \"areaServed\": \"Ontario, Canada\", \"availableLanguage\": \"English\"}}]" }} />
             <section className="content mb32">         
                 <div className="touchlayout">            
                     <div className="verticle">                
