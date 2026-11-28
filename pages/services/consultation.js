@@ -26,9 +26,9 @@ const ServicesClinicalConsult = () => {
             />
             <div>
                 {/* <!-- Jump Angie's Picture to Angie's title -->  */}
-                <p className="question">
+                <h2 className="question">
                     Meet Our Consultants        
-                </p>
+                </h2>
             </div>
             <section className="content consultation_thumbnail_grid">
                 {/* Angie Consultation Section */}
@@ -43,9 +43,9 @@ const ServicesClinicalConsult = () => {
             </section>
             <br/><br/>
             <section className="content">        
-                <p className="question">             
+                <h2 className="question">             
                     Consultation topics may include:        
-                </p>
+                </h2>
                 <div className="pb10 specialtiesli">          
                     <ul className="aaa aaaL">               
                         <li>CBT protocols for various anxiety disorders</li>   
@@ -76,11 +76,11 @@ const ServicesClinicalConsult = () => {
             </section>
             {/* Angie START */}
             <section ref={AngieSectionRef} className="content">    
-                <p className="question" id="ALB-CONSULTATION-TARGET">      
+                <h2 className="question" id="ALB-CONSULTATION-TARGET">      
                     Angie Blandford, MSW, RSW
                     <br/>
                     (she/her)
-                </p>
+                </h2>
                 <p className="pb10 aaa">    
                     Angie Blandford is the founder of Grounded Minds. Angie started Grounded Minds after identifying a growing need for specialized anxiety and OCD treatment. In addition to her clinical practice, Angie is available to support therapists who are doing this important work with their clients.
                     <br/><br/> Angie offers virtual clinical consultation to fellow therapists who are looking for support implementing ERP for OCD or CBT for anxiety disorders. Angie has been formally trained in CBT for depression, generalized anxiety disorder, panic disorder, agoraphobia, specific fears and phobias, OCD, and PTSD. She has specialized training in ERP for OCD and CPT for PTSD. She spent several years offering structured psychotherapy to adults in Simcoe Muskoka prior to founding Grounded Minds.   

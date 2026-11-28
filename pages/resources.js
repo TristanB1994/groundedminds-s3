@@ -1,7 +1,8 @@
 import React from 'react';
-import Head from 'next/head';
 import Link from 'next/link';
 import CenteredRow from '../src/components/CenteredRow';
+import SEO from '../src/components/SEO';
+import { orgJsonLd, serviceJsonLd } from '../src/data/seoSchema';
 
 function Resources() {
   const bannerLabel = 'Resources';
@@ -10,24 +11,28 @@ function Resources() {
 
   return (
     <>
-      <Head>
-        <title>{titleString}</title>
-        <meta name="description" content={descriptionString} />
-        <link rel="canonical" href="https://www.groundedminds.ca/resources/" />
-        <meta property="og:url" content="https://www.groundedminds.ca/resources/" />
-        <meta property="og:type" content="website" />
-        <meta property="og:title" content={ titleString } />
-        <meta property="og:description" content={ descriptionString } />
-        <meta property="og:image" content="https://www.groundedminds.ca/eucs.jpeg" />
-        <meta property="og:image:alt" content={ descriptionString } />
-        <meta property="og:image:height" content="2574" />
-        <meta property="og:image:width" content="3861" />
-      </Head>
+      <SEO
+        title={titleString}
+        description={descriptionString}
+        image="https://www.groundedminds.ca/eucs.jpeg"
+        imageAlt={descriptionString}
+        imageWidth={3861}
+        imageHeight={2574}
+        jsonLd={[
+          orgJsonLd(),
+          serviceJsonLd({
+            id: "service",
+            name: titleString.replace(" | Grounded Minds Therapy", ""),
+            description: descriptionString,
+            url: "https://www.groundedminds.ca/resources/",
+          }),
+        ]}
+      />
 
       <main>
-        <section className="question">
+        <h2 className="question">
           Crisis + Distress Resources
-        </section>
+        </h2>
 
         <section className="availability">
             Canada's Suicide Crisis Hotline: 
@@ -83,7 +88,7 @@ function Resources() {
           </a>
         </section>
 
-        <section className="question">Free Resources</section>
+        <h2 className="question">Free Resources</h2>
         <section className="availability">
           <p>
             ConnexOntario <i>(discover services in Ontario)</i>:<br />1-866-531-2600
@@ -174,7 +179,7 @@ function Resources() {
           </p>
         </section>
 
-        <section className="question">Low Cost + Sliding Scale Resources</section>
+        <h2 className="question">Low Cost + Sliding Scale Resources</h2>
         <section className="content mb32">
           <p>Affordable Therapy Network:</p>
           <a

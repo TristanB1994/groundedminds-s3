@@ -47,9 +47,9 @@ const ServicesIndividualTherapy = () => {
                         <br/><br/>        
                     </div>
                     <div>      
-                        <p className="question">   
+                        <h2 className="question">   
                             Our Team           
-                        </p>
+                        </h2>
                     </div>
                 </div>
             </section>
