@@ -27,6 +27,7 @@ const ServicesAll = () => {
                     dangerouslySetInnerHTML={{ __html: JSON.stringify({
                         "@context": "https://schema.org",
                         "@type": "MedicalBusiness",
+                        "@id": "https://www.groundedminds.ca/#organization",
                         name: "Grounded Minds Therapy",
                         url: "https://www.groundedminds.ca/",
                         description: descriptionString,
@@ -43,6 +44,18 @@ const ServicesAll = () => {
                             "https://www.instagram.com/groundedmindstherapy/",
                             "https://www.facebook.com/groundedmindstherapy",
                         ],
+                    }) }}
+                />
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify({
+                        "@context": "https://schema.org",
+                        "@type": "WebPage",
+                        "@id": "https://www.groundedminds.ca/services/#webpage",
+                        name: titleString,
+                        url: "https://www.groundedminds.ca/services/",
+                        description: descriptionString,
+                        about: { "@id": "https://www.groundedminds.ca/#organization" },
                     }) }}
                 />
             </Head>

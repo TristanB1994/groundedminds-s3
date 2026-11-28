@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { orgJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, serviceJsonLd } from '../../src/data/seoSchema';
 
 const ServicesAnxiety = () => {
     const bannerLabel = "Anxiety";
@@ -16,7 +16,7 @@ const ServicesAnxiety = () => {
                 imageAlt={descriptionString}
                 imageWidth={3000}
                 imageHeight={2000}
-                jsonLd={orgJsonLd()}
+                jsonLd={[orgJsonLd(), serviceJsonLd({ name: titleString, url: 'https://www.groundedminds.ca/services/anxiety/', description: descriptionString })]}
             />
             <section className="content">
                 <p className="pb10 aaa">

@@ -9,9 +9,12 @@ const PHONE = "+1-289-212-6486";
 const EMAIL = "hello@groundedminds.ca";
 
 /** Organization-level graph: practice entity + sameAs social profiles. */
+export const ORG_ID = "https://www.groundedminds.ca/#organization";
+
 export const orgJsonLd = () => ({
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
+  "@id": ORG_ID,
   name: "Grounded Minds Therapy",
   url: SITE + "/",
   description:
@@ -38,10 +41,39 @@ export const orgJsonLd = () => ({
 export const personJsonLd = ({ name, jobTitle, url, description }) => ({
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": `${url}#person`,
   name,
   jobTitle,
   url,
   description,
+});
+
+/**
+ * Service node for a condition/service subpage. name and description must be
+ * copied verbatim from that page's existing title/description copy (S5).
+ */
+export const serviceJsonLd = ({ name, url, description }) => ({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": `${url}#service`,
+  name,
+  url,
+  description,
+  provider: { "@id": ORG_ID },
+});
+
+/**
+ * WebPage node for a route. name/description mirror the page's existing
+ * title/description copy exactly (S5); url is that route's canonical URL.
+ */
+export const webPageJsonLd = ({ name, url, description }) => ({
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": `${url}#webpage`,
+  name,
+  url,
+  description,
+  about: { "@id": ORG_ID },
 });
 
 /**
@@ -52,6 +84,7 @@ export const personJsonLd = ({ name, jobTitle, url, description }) => ({
 export const faqJsonLd = (questions) => ({
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": "https://www.groundedminds.ca/faq/#faqpage",
   mainEntity: questions.map(({ q, a }) => ({
     "@type": "Question",
     name: q,
