@@ -123,7 +123,7 @@
     {
       "id": "meta.home",
       "status": "in_review",
-      "revision": 2,
+      "revision": 3,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
@@ -134,7 +134,8 @@
       "data": {
         "kind": "page_meta",
         "title": "Home | Grounded Minds Therapy",
-        "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD."
+        "description": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.",
+        "image": "media.home"
       }
     },
     {

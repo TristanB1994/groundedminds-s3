@@ -10,40 +10,48 @@
         {
           "component": "hero",
           "id": "intro",
-          "variant": "centered",
+          "variant": "cover",
           "copy": "copy.home",
-          "action": "action.book-consultation",
-          "media": "media.home"
+          "media": "media.home-cover"
         },
         {
-          "component": "service_list",
-          "id": "services",
-          "variant": "cards",
-          "heading": "copy.home-services",
-          "services": [
-            "service.individual-therapy",
-            "service.anxiety",
-            "service.ocd",
-            "service.trauma"
+          "component": "prose",
+          "id": "tagline",
+          "copy": "copy.home-tagline"
+        },
+        {
+          "component": "banner",
+          "id": "consultation",
+          "media": "media.desk",
+          "action": "action.book-consultation"
+        },
+        {
+          "component": "action_grid",
+          "id": "start",
+          "items": [
+            {
+              "copy": "copy.card-team",
+              "action": "action.about"
+            },
+            {
+              "copy": "copy.card-virtual",
+              "action": "action.services"
+            },
+            {
+              "copy": "copy.card-contact",
+              "action": "action.contact"
+            },
+            {
+              "copy": "copy.card-faq",
+              "action": "action.faq"
+            }
           ]
         },
         {
-          "component": "call_to_action",
-          "id": "team",
-          "copy": "copy.home-team",
-          "action": "action.about"
-        },
-        {
-          "component": "call_to_action",
-          "id": "faq",
-          "copy": "copy.home-faq",
-          "action": "action.faq"
-        },
-        {
-          "component": "call_to_action",
-          "id": "contact",
-          "copy": "copy.home-contact",
-          "action": "action.contact"
+          "component": "banner",
+          "id": "quote",
+          "media": "media.vase",
+          "quote": "quote.gibran"
         }
       ]
     },
@@ -56,16 +64,18 @@
         {
           "component": "hero",
           "id": "intro",
-          "variant": "start",
-          "copy": "copy.contact",
-          "action": "action.book",
-          "media": "media.contact"
+          "variant": "band",
+          "copy": "copy.contact"
         },
         {
           "component": "contact",
           "id": "details",
           "heading": "copy.details",
-          "business": "business"
+          "business": "business",
+          "media": "media.contact",
+          "actions": [
+            "action.book"
+          ]
         }
       ]
     },
@@ -78,7 +88,7 @@
         {
           "component": "hero",
           "id": "intro",
-          "variant": "start",
+          "variant": "band",
           "copy": "copy.not-found",
           "action": "action.home"
         }
@@ -93,9 +103,8 @@
         {
           "component": "hero",
           "id": "intro",
-          "variant": "start",
-          "copy": "copy.about",
-          "action": "action.book"
+          "variant": "band",
+          "copy": "copy.about"
         },
         {
           "component": "prose",
@@ -103,32 +112,21 @@
           "copy": "copy.about-approach"
         },
         {
+          "component": "banner",
+          "id": "book",
+          "media": "media.cups",
+          "action": "action.book-session"
+        },
+        {
           "component": "team",
           "id": "team",
+          "variant": "portraits",
           "heading": "copy.about-team",
           "people": [
             "person.natasha",
             "person.danielle",
             "person.angie"
           ]
-        },
-        {
-          "component": "call_to_action",
-          "id": "natasha",
-          "copy": "copy.about-meet-natasha",
-          "action": "action.meet-natasha"
-        },
-        {
-          "component": "call_to_action",
-          "id": "danielle",
-          "copy": "copy.about-meet-danielle",
-          "action": "action.meet-danielle"
-        },
-        {
-          "component": "call_to_action",
-          "id": "angie",
-          "copy": "copy.about-meet-angie",
-          "action": "action.meet-angie"
         }
       ]
     },
@@ -136,33 +134,23 @@
       "id": "angie-blandford",
       "route": "/about/angieblandford/",
       "meta": "meta.angie-blandford",
-      "pattern": "standard",
+      "pattern": "profile",
       "sections": [
         {
-          "component": "hero",
-          "id": "intro",
-          "variant": "start",
-          "copy": "copy.angie",
-          "action": "action.book-angie",
-          "media": "media.angie"
-        },
-        {
-          "component": "team",
-          "id": "profile",
-          "heading": "copy.angie-about",
-          "people": [
-            "person.angie"
-          ]
-        },
-        {
-          "component": "prose",
-          "id": "approach",
-          "copy": "copy.angie-approach"
+          "component": "person_detail",
+          "id": "person",
+          "variant": "band",
+          "person": "person.angie"
         },
         {
           "component": "prose",
           "id": "specialties",
           "copy": "copy.angie-specialties"
+        },
+        {
+          "component": "prose",
+          "id": "approach",
+          "copy": "copy.angie-approach"
         },
         {
           "component": "prose",
@@ -174,6 +162,12 @@
           "id": "contact",
           "copy": "copy.angie-contact",
           "action": "action.email-angie"
+        },
+        {
+          "component": "banner",
+          "id": "book",
+          "media": "media.leaves",
+          "action": "action.book-angie"
         }
       ]
     },
@@ -181,33 +175,23 @@
       "id": "danielle-kirshenbaum",
       "route": "/about/daniellekirshenbaum/",
       "meta": "meta.danielle-kirshenbaum",
-      "pattern": "standard",
+      "pattern": "profile",
       "sections": [
         {
-          "component": "hero",
-          "id": "intro",
-          "variant": "start",
-          "copy": "copy.danielle",
-          "action": "action.book-danielle",
-          "media": "media.danielle"
-        },
-        {
-          "component": "team",
-          "id": "profile",
-          "heading": "copy.danielle-about",
-          "people": [
-            "person.danielle"
-          ]
-        },
-        {
-          "component": "prose",
-          "id": "approach",
-          "copy": "copy.danielle-approach"
+          "component": "person_detail",
+          "id": "person",
+          "variant": "band",
+          "person": "person.danielle"
         },
         {
           "component": "prose",
           "id": "specialties",
           "copy": "copy.danielle-specialties"
+        },
+        {
+          "component": "prose",
+          "id": "approach",
+          "copy": "copy.danielle-approach"
         },
         {
           "component": "prose",
@@ -219,6 +203,12 @@
           "id": "contact",
           "copy": "copy.danielle-contact",
           "action": "action.email-danielle"
+        },
+        {
+          "component": "banner",
+          "id": "book",
+          "media": "media.leaves",
+          "action": "action.book-danielle"
         }
       ]
     },
@@ -226,33 +216,23 @@
       "id": "natasha-sudenis",
       "route": "/about/natashasudenis/",
       "meta": "meta.natasha-sudenis",
-      "pattern": "standard",
+      "pattern": "profile",
       "sections": [
         {
-          "component": "hero",
-          "id": "intro",
-          "variant": "start",
-          "copy": "copy.natasha",
-          "action": "action.book-natasha",
-          "media": "media.natasha"
-        },
-        {
-          "component": "team",
-          "id": "profile",
-          "heading": "copy.natasha-about",
-          "people": [
-            "person.natasha"
-          ]
-        },
-        {
-          "component": "prose",
-          "id": "approach",
-          "copy": "copy.natasha-approach"
+          "component": "person_detail",
+          "id": "person",
+          "variant": "band",
+          "person": "person.natasha"
         },
         {
           "component": "prose",
           "id": "specialties",
           "copy": "copy.natasha-specialties"
+        },
+        {
+          "component": "prose",
+          "id": "approach",
+          "copy": "copy.natasha-approach"
         },
         {
           "component": "prose",
@@ -264,6 +244,12 @@
           "id": "contact",
           "copy": "copy.natasha-contact",
           "action": "action.email-natasha"
+        },
+        {
+          "component": "banner",
+          "id": "book",
+          "media": "media.leaves",
+          "action": "action.book-natasha"
         }
       ]
     },
@@ -276,7 +262,7 @@
         {
           "component": "hero",
           "id": "intro",
-          "variant": "start",
+          "variant": "band",
           "copy": "copy.services",
           "action": "action.book",
           "media": "media.virtual-therapy"
@@ -317,11 +303,13 @@
         {
           "component": "service_detail",
           "id": "detail",
+          "variant": "band",
           "service": "service.individual-therapy"
         },
         {
           "component": "team",
           "id": "team",
+          "variant": "portraits",
           "heading": "copy.therapist-match",
           "people": [
             "person.natasha",
@@ -330,9 +318,9 @@
           ]
         },
         {
-          "component": "call_to_action",
+          "component": "banner",
           "id": "next",
-          "copy": "copy.get-started",
+          "media": "media.desk",
           "action": "action.book-consultation"
         }
       ]
@@ -346,6 +334,7 @@
         {
           "component": "service_detail",
           "id": "detail",
+          "variant": "band",
           "service": "service.anxiety"
         },
         {
@@ -365,6 +354,7 @@
         {
           "component": "service_detail",
           "id": "detail",
+          "variant": "band",
           "service": "service.ocd"
         },
         {
@@ -384,6 +374,7 @@
         {
           "component": "service_detail",
           "id": "detail",
+          "variant": "band",
           "service": "service.trauma"
         },
         {
@@ -403,11 +394,13 @@
         {
           "component": "service_detail",
           "id": "detail",
+          "variant": "band",
           "service": "service.consultation"
         },
         {
           "component": "team",
           "id": "consultants",
+          "variant": "portraits",
           "heading": "copy.consultants",
           "people": [
             "person.angie"
@@ -430,9 +423,8 @@
         {
           "component": "hero",
           "id": "intro",
-          "variant": "start",
-          "copy": "copy.faq",
-          "media": "media.faq"
+          "variant": "band",
+          "copy": "copy.faq"
         },
         {
           "component": "faq",
@@ -455,6 +447,12 @@
           "id": "more",
           "copy": "copy.faq-more",
           "action": "action.contact"
+        },
+        {
+          "component": "banner",
+          "id": "touch",
+          "media": "media.desk",
+          "action": "action.contact"
         }
       ]
     },
@@ -467,7 +465,7 @@
         {
           "component": "hero",
           "id": "intro",
-          "variant": "start",
+          "variant": "band",
           "copy": "copy.resources"
         },
         {
@@ -491,9 +489,20 @@
           "copy": "copy.low-cost-resources"
         },
         {
+          "component": "prose",
+          "id": "links",
+          "copy": "copy.profile-links"
+        },
+        {
           "component": "call_to_action",
           "id": "missing",
           "copy": "copy.resources-missing",
+          "action": "action.contact"
+        },
+        {
+          "component": "banner",
+          "id": "touch",
+          "media": "media.desk",
           "action": "action.contact"
         }
       ]
@@ -501,16 +510,56 @@
   ],
   "navigation": [
     {
-      "page": "home",
-      "label": "Home"
-    },
-    {
       "page": "about",
-      "label": "About"
+      "label": "About",
+      "children": [
+        {
+          "page": "about",
+          "label": "Our Team"
+        },
+        {
+          "page": "natasha-sudenis",
+          "label": "Natasha Sudenis"
+        },
+        {
+          "page": "danielle-kirshenbaum",
+          "label": "Danielle Kirshenbaum"
+        },
+        {
+          "page": "angie-blandford",
+          "label": "Angie Blandford"
+        }
+      ]
     },
     {
       "page": "services",
-      "label": "Services"
+      "label": "Services",
+      "children": [
+        {
+          "page": "services",
+          "label": "All Services"
+        },
+        {
+          "page": "individual-therapy",
+          "label": "Individual Therapy"
+        },
+        {
+          "page": "anxiety",
+          "label": "Therapy for Anxiety"
+        },
+        {
+          "page": "ocd",
+          "label": "Therapy for OCD"
+        },
+        {
+          "page": "trauma",
+          "label": "Therapy for Trauma"
+        },
+        {
+          "page": "consultation",
+          "label": "Clinical Consultation"
+        }
+      ]
     },
     {
       "page": "faq",
@@ -525,5 +574,6 @@
       "label": "Contact"
     }
   ],
-  "footer_notice": "notice.crisis"
+  "footer_notice": "notice.crisis",
+  "header_action": "action.book-now"
 }

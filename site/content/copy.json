@@ -4,7 +4,7 @@
     {
       "id": "copy.about",
       "status": "in_review",
-      "revision": 1,
+      "revision": 2,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
@@ -15,11 +15,24 @@
       "data": {
         "kind": "copy",
         "heading": "Experts in Anxiety & OCD Treatment",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.about-approach",
+      "status": "in_review",
+      "revision": 2,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Do you...",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Do you..."
-          },
           {
             "type": "list",
             "items": [
@@ -39,25 +52,7 @@
           {
             "type": "paragraph",
             "text": "If any of these fit for you, we can help."
-          }
-        ]
-      }
-    },
-    {
-      "id": "copy.about-approach",
-      "status": "in_review",
-      "revision": 1,
-      "sources": [
-        {
-          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about.js",
-          "note": "",
-          "retrieved": "2026-11-28"
-        }
-      ],
-      "data": {
-        "kind": "copy",
-        "heading": "How we work",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Our team specializes in supporting individuals with obsessive compulsive disorder (OCD) and anxiety disorders. With extensive training and experience, we welcome the opportunity to work with you."
@@ -75,7 +70,7 @@
     },
     {
       "id": "copy.about-meet-angie",
-      "status": "in_review",
+      "status": "retired",
       "revision": 1,
       "sources": [
         {
@@ -92,7 +87,7 @@
     },
     {
       "id": "copy.about-meet-danielle",
-      "status": "in_review",
+      "status": "retired",
       "revision": 1,
       "sources": [
         {
@@ -109,7 +104,7 @@
     },
     {
       "id": "copy.about-meet-natasha",
-      "status": "in_review",
+      "status": "retired",
       "revision": 1,
       "sources": [
         {
@@ -170,7 +165,7 @@
     },
     {
       "id": "copy.angie-about",
-      "status": "in_review",
+      "status": "retired",
       "revision": 1,
       "sources": [
         {
@@ -314,6 +309,74 @@
       }
     },
     {
+      "id": "copy.card-contact",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "If you're ready to feel more grounded, please reach out. Online booking is available for quick and easy scheduling.",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.card-faq",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Wondering what to expect at your first session? Curious about virtual therapy? Click below for answers to our FAQs.",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.card-team",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Are you looking for OCD therapy or anxiety disorder treatment? You're in the right place.",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.card-virtual",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Our therapists help people overcome anxiety, OCD and trauma. Meet with a therapist from anywhere in Ontario.",
+        "blocks": []
+      }
+    },
+    {
       "id": "copy.consultants",
       "status": "in_review",
       "revision": 1,
@@ -333,7 +396,7 @@
     {
       "id": "copy.contact",
       "status": "in_review",
-      "revision": 2,
+      "revision": 3,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/contact.js",
@@ -343,7 +406,7 @@
       ],
       "data": {
         "kind": "copy",
-        "heading": "Welcoming new clients",
+        "heading": "Get In Touch",
         "blocks": [
           {
             "type": "paragraph",
@@ -381,7 +444,7 @@
     {
       "id": "copy.crisis-lines",
       "status": "in_review",
-      "revision": 1,
+      "revision": 2,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
@@ -403,6 +466,52 @@
               "Hope for Wellness Help Line (for all Indigenous peoples): 1-855-242-3310 (hopeforwellness.ca)",
               "Good2Talk Helpline (for post-secondary students): 1-866-925-5454 or text GOOD2TALKON to 686868",
               "Kids Help Phone: 1-800-668-6868 or text CONNECT to 686868 (kidshelpphone.ca)"
+            ],
+            "links": [
+              {
+                "text": "call or text 988",
+                "action": "action.res-01"
+              },
+              {
+                "text": "988.ca",
+                "action": "action.res-02"
+              },
+              {
+                "text": "dcontario.org",
+                "action": "action.res-03"
+              },
+              {
+                "text": "1-866-863-0511",
+                "action": "action.res-04"
+              },
+              {
+                "text": "awhl.org",
+                "action": "action.res-05"
+              },
+              {
+                "text": "1-866-299-1011",
+                "action": "action.res-06"
+              },
+              {
+                "text": "1-855-242-3310",
+                "action": "action.res-07"
+              },
+              {
+                "text": "hopeforwellness.ca",
+                "action": "action.res-08"
+              },
+              {
+                "text": "1-866-925-5454",
+                "action": "action.res-09"
+              },
+              {
+                "text": "1-800-668-6868",
+                "action": "action.res-10"
+              },
+              {
+                "text": "kidshelpphone.ca",
+                "action": "action.res-11"
+              }
             ]
           }
         ]
@@ -432,7 +541,7 @@
     },
     {
       "id": "copy.danielle-about",
-      "status": "in_review",
+      "status": "retired",
       "revision": 1,
       "sources": [
         {
@@ -556,7 +665,7 @@
     {
       "id": "copy.details",
       "status": "in_review",
-      "revision": 2,
+      "revision": 3,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/contact.js",
@@ -566,14 +675,14 @@
       ],
       "data": {
         "kind": "copy",
-        "heading": "How to reach us",
+        "heading": "Welcoming new clients",
         "blocks": []
       }
     },
     {
       "id": "copy.faq",
       "status": "in_review",
-      "revision": 1,
+      "revision": 2,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/faq.js",
@@ -583,7 +692,7 @@
       ],
       "data": {
         "kind": "copy",
-        "heading": "Frequently Asked Questions",
+        "heading": "FAQ",
         "blocks": [
           {
             "type": "paragraph",
@@ -634,7 +743,7 @@
     {
       "id": "copy.free-resources",
       "status": "in_review",
-      "revision": 1,
+      "revision": 2,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
@@ -654,6 +763,52 @@
               "Ontario Structured Psychotherapy Program (OSP): Waypoint Centre (Simcoe Muskoka), The Royal (Ottawa area), CAMH (GTA) or Ontario Shores (Whitby area)",
               "Canadian Mental Health Association (CMHA): cmha.ca/find-your-cmha",
               "LGBT Youthline Ontario (peer support for LGBTQ2S+ young people): 647-694-4275 (youthline.ca)"
+            ],
+            "links": [
+              {
+                "text": "1-866-531-2600",
+                "action": "action.res-12"
+              },
+              {
+                "text": "connexontario.ca",
+                "action": "action.res-13"
+              },
+              {
+                "text": "1-866-345-0224",
+                "action": "action.res-14"
+              },
+              {
+                "text": "bouncebackontario.ca",
+                "action": "action.res-15"
+              },
+              {
+                "text": "Waypoint Centre (Simcoe Muskoka)",
+                "action": "action.res-16"
+              },
+              {
+                "text": "The Royal (Ottawa area)",
+                "action": "action.res-17"
+              },
+              {
+                "text": "CAMH (GTA)",
+                "action": "action.res-18"
+              },
+              {
+                "text": "Ontario Shores (Whitby area)",
+                "action": "action.res-19"
+              },
+              {
+                "text": "cmha.ca/find-your-cmha",
+                "action": "action.res-20"
+              },
+              {
+                "text": "647-694-4275",
+                "action": "action.res-21"
+              },
+              {
+                "text": "youthline.ca",
+                "action": "action.res-22"
+              }
             ]
           }
         ]
@@ -684,7 +839,7 @@
     {
       "id": "copy.home",
       "status": "in_review",
-      "revision": 2,
+      "revision": 3,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
@@ -694,18 +849,13 @@
       ],
       "data": {
         "kind": "copy",
-        "heading": "Let's break up with anxiety",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Are you looking for OCD therapy or anxiety disorder treatment? You're in the right place."
-          }
-        ]
+        "heading": "Virtual Therapy for Anxiety + OCD",
+        "blocks": []
       }
     },
     {
       "id": "copy.home-contact",
-      "status": "in_review",
+      "status": "retired",
       "revision": 1,
       "sources": [
         {
@@ -727,7 +877,7 @@
     },
     {
       "id": "copy.home-faq",
-      "status": "in_review",
+      "status": "retired",
       "revision": 1,
       "sources": [
         {
@@ -749,7 +899,7 @@
     },
     {
       "id": "copy.home-services",
-      "status": "in_review",
+      "status": "retired",
       "revision": 1,
       "sources": [
         {
@@ -770,8 +920,25 @@
       }
     },
     {
-      "id": "copy.home-team",
+      "id": "copy.home-tagline",
       "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/index.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Let's break up with anxiety",
+        "blocks": []
+      }
+    },
+    {
+      "id": "copy.home-team",
+      "status": "retired",
       "revision": 1,
       "sources": [
         {
@@ -794,7 +961,7 @@
     {
       "id": "copy.low-cost-resources",
       "status": "in_review",
-      "revision": 1,
+      "revision": 2,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
@@ -814,6 +981,28 @@
               "Hard Feelings: hardfeelings.org",
               "Toronto Institute for Relational Psychotherapy: tirp-lowcost-therapy.ca",
               "COSTI Immigrant Services: costi.org"
+            ],
+            "links": [
+              {
+                "text": "affordabletherapynetwork.com",
+                "action": "action.res-23"
+              },
+              {
+                "text": "openpathcollective.org",
+                "action": "action.res-24"
+              },
+              {
+                "text": "hardfeelings.org",
+                "action": "action.res-25"
+              },
+              {
+                "text": "tirp-lowcost-therapy.ca",
+                "action": "action.res-26"
+              },
+              {
+                "text": "costi.org",
+                "action": "action.res-27"
+              }
             ]
           }
         ]
@@ -843,7 +1032,7 @@
     },
     {
       "id": "copy.natasha-about",
-      "status": "in_review",
+      "status": "retired",
       "revision": 1,
       "sources": [
         {
@@ -990,6 +1179,46 @@
           {
             "type": "paragraph",
             "text": "The page you were looking for doesn't exist or has moved."
+          }
+        ]
+      }
+    },
+    {
+      "id": "copy.profile-links",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/resources.js",
+          "note": "",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "copy",
+        "heading": "Links",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "OCSWSSW online register",
+              "Angie Blandford on LinkedIn",
+              "Grounded Minds on Psychology Today"
+            ],
+            "links": [
+              {
+                "text": "OCSWSSW online register",
+                "action": "action.res-28"
+              },
+              {
+                "text": "Angie Blandford on LinkedIn",
+                "action": "action.res-29"
+              },
+              {
+                "text": "Grounded Minds on Psychology Today",
+                "action": "action.res-30"
+              }
+            ]
           }
         ]
       }

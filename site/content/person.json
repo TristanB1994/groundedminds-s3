@@ -4,7 +4,7 @@
     {
       "id": "person.angie",
       "status": "in_review",
-      "revision": 1,
+      "revision": 2,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/angieblandford.js",
@@ -30,13 +30,15 @@
             "label": "Bachelor of Science (BSc) in Psychology: Brain and Cognition, University of Guelph",
             "verified": false
           }
-        ]
+        ],
+        "pronouns": "she/her",
+        "photo": "media.angie"
       }
     },
     {
       "id": "person.danielle",
       "status": "in_review",
-      "revision": 1,
+      "revision": 2,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/daniellekirshenbaum.js",
@@ -62,13 +64,15 @@
             "label": "Bachelor of Arts (BA), Western University",
             "verified": false
           }
-        ]
+        ],
+        "pronouns": "she/her",
+        "photo": "media.danielle"
       }
     },
     {
       "id": "person.natasha",
       "status": "in_review",
-      "revision": 1,
+      "revision": 2,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/about/natashasudenis.js",
@@ -94,7 +98,9 @@
             "label": "Graduate degree in Expressive Arts Therapy",
             "verified": false
           }
-        ]
+        ],
+        "pronouns": "she/her",
+        "photo": "media.natasha"
       }
     }
   ]

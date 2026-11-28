@@ -4,7 +4,7 @@
     {
       "id": "service.anxiety",
       "status": "in_review",
-      "revision": 1,
+      "revision": 2,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/anxiety.js",
@@ -28,6 +28,10 @@
           {
             "type": "paragraph",
             "text": "We work with folks struggling with anxiety every day. You don't have to live with unmanageable levels of fear and discomfort. We can help you learn how to manage anxiety so that you feel calmer and more grounded. Anxiety disorders are treatable and there are several effective, evidence-based therapies we can use to support you."
+          },
+          {
+            "type": "figure",
+            "media": "media.sitting"
           },
           {
             "type": "heading",
@@ -59,6 +63,11 @@
           {
             "type": "paragraph",
             "text": "Anxiety disorders occur when the fight or flight system is overly reactive or sensitive."
+          },
+          {
+            "type": "figure",
+            "media": "media.anxiety-vs-disorder",
+            "caption": "What's the difference between anxiety and an anxiety disorder?"
           },
           {
             "type": "paragraph",
@@ -112,7 +121,7 @@
     {
       "id": "service.consultation",
       "status": "in_review",
-      "revision": 1,
+      "revision": 2,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/consultation.js",
@@ -136,6 +145,10 @@
           {
             "type": "paragraph",
             "text": "Angie offers virtual clinical consultation to fellow therapists who are looking for support implementing ERP for OCD or CBT for anxiety disorders. Angie has been formally trained in CBT for depression, generalized anxiety disorder, panic disorder, agoraphobia, specific fears and phobias, OCD, and PTSD. She has specialized training in ERP for OCD and CPT for PTSD. She spent several years offering structured psychotherapy to adults in Simcoe Muskoka prior to founding Grounded Minds."
+          },
+          {
+            "type": "figure",
+            "media": "media.laptop"
           },
           {
             "type": "heading",
@@ -235,7 +248,7 @@
     {
       "id": "service.ocd",
       "status": "in_review",
-      "revision": 1,
+      "revision": 2,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/ocd.js",
@@ -286,6 +299,10 @@
             "text": "People with OCD often suffer for many years before receiving help. You don't need to keep suffering. There is an effective, evidence-based treatment for OCD called Exposure and Response Prevention (ERP). ERP is a type of Cognitive Behavioural Therapy (CBT) specifically designed to treat OCD. No matter what OCD theme you're struggling with, our experienced ERP therapists can help."
           },
           {
+            "type": "figure",
+            "media": "media.sitting"
+          },
+          {
             "type": "heading",
             "text": "Signs That You Might Benefit from OCD Treatment"
           },
@@ -307,6 +324,11 @@
           {
             "type": "paragraph",
             "text": "Exposure and Response Prevention (ERP) therapy works by disrupting the cycle of OCD. In OCD, obsessions trigger feelings of distress. The sufferer attempts to eliminate their distress with compulsions, a behaviour they feel an intense urge to perform. This usually provides temporary relief, but it never lasts for long. Engaging in compulsions reinforces the OCD cycle by sending the signal to your brain that the obsession was important, that something needed to be done to get rid of the obsessions or distress. Responding to obsessions with compulsions teaches your brain over and over again to respond to obsessions with compulsions, even if that is not helpful for you long-term. In fact, this constant cycle makes OCD worse."
+          },
+          {
+            "type": "figure",
+            "media": "media.ocd-cycle",
+            "caption": "The OCD cycle"
           },
           {
             "type": "heading",
@@ -353,7 +375,7 @@
     {
       "id": "service.trauma",
       "status": "in_review",
-      "revision": 1,
+      "revision": 2,
       "sources": [
         {
           "reference": "TristanB1994/groundedminds-s3@1d2e256:pages/services/trauma.js",
@@ -366,6 +388,10 @@
         "name": "Therapy for Trauma and PTSD",
         "summary": "Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.",
         "blocks": [
+          {
+            "type": "figure",
+            "media": "media.armchair"
+          },
           {
             "type": "heading",
             "text": "Common Symptoms of Post-Traumatic Stress Disorder (PTSD)"
@@ -396,6 +422,10 @@
             "text": "After a distressing event occurs, it is normal to experience strong emotions. If these challenges persist, you may be struggling with post-traumatic stress disorder symptoms. Trauma can impact your sense of safety, trust, power, control, self-esteem, and intimacy. It can harm your overall mental health, relationships and your ability to function day to day."
           },
           {
+            "type": "figure",
+            "media": "media.path"
+          },
+          {
             "type": "heading",
             "text": "Trauma Treatment"
           },
@@ -409,7 +439,13 @@
           },
           {
             "type": "paragraph",
-            "text": "One of the most effective treatments for PTSD is Cognitive Processing Therapy (CPT). CPT is a trauma-focused talk therapy. It teaches you to identify, examine, and change negative thoughts. We can't directly change how we feel. Think about this: if someone told you to \"just feel better\" you'd probably laugh. It's not an effective strategy! By changing our thoughts, we can actually improve how we feel (and research backs this up). CPT is an evidence-based treatment for PTSD. You can read more about CPT at cptforptsd.com."
+            "text": "One of the most effective treatments for PTSD is Cognitive Processing Therapy (CPT). CPT is a trauma-focused talk therapy. It teaches you to identify, examine, and change negative thoughts. We can't directly change how we feel. Think about this: if someone told you to \"just feel better\" you'd probably laugh. It's not an effective strategy! By changing our thoughts, we can actually improve how we feel (and research backs this up). CPT is an evidence-based treatment for PTSD. You can read more about CPT at cptforptsd.com.",
+            "links": [
+              {
+                "text": "cptforptsd.com",
+                "action": "action.cpt"
+              }
+            ]
           },
           {
             "type": "paragraph",

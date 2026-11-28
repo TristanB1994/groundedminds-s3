@@ -21,6 +21,44 @@
       }
     },
     {
+      "id": "media.anxiety-vs-disorder",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/anx_vs_anxd.png",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "anxiety-vs-disorder.webp",
+        "alt": "Chart comparing anxiety with anxiety disorders. Anxiety is related to a specific situation, lasts only for the duration of the problem, is proportional to the issue and is a realistic response; everyone experiences it from time to time. Anxiety disorders may occur suddenly without a trigger, are stronger than expected, relate to situations that have not happened, last longer, are very difficult to manage and may lead to avoiding situations that might trigger anxiety.",
+        "width": 700,
+        "height": 698
+      }
+    },
+    {
+      "id": "media.armchair",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/traumapic.jpeg",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "armchair.webp",
+        "alt": "A man sitting in a leather armchair with his head in his hand",
+        "width": 900,
+        "height": 587
+      }
+    },
+    {
       "id": "media.contact",
       "status": "in_review",
       "revision": 1,
@@ -40,6 +78,25 @@
       }
     },
     {
+      "id": "media.cups",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/aboutmidbanner.jpg",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "cups.webp",
+        "alt": "Two people sitting across a table, each holding a cup",
+        "width": 1600,
+        "height": 1067
+      }
+    },
+    {
       "id": "media.danielle",
       "status": "in_review",
       "revision": 1,
@@ -56,6 +113,44 @@
         "alt": "Danielle Kirshenbaum seated at a table, smiling",
         "width": 600,
         "height": 394
+      }
+    },
+    {
+      "id": "media.desk",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/homepage.jpeg",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "desk.webp",
+        "alt": "A white desk and chair in a bright, empty room",
+        "width": 1600,
+        "height": 1067
+      }
+    },
+    {
+      "id": "media.facebook",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/FB-icon.png",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "facebook.png",
+        "alt": "Facebook",
+        "width": 64,
+        "height": 64
       }
     },
     {
@@ -97,6 +192,82 @@
       }
     },
     {
+      "id": "media.home-cover",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/homepagepic.jpeg",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "home-cover.webp",
+        "alt": "Pink cosmos flowers in a meadow under a pale sky",
+        "width": 1600,
+        "height": 1067
+      }
+    },
+    {
+      "id": "media.instagram",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/Insta-icon.png",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "instagram.png",
+        "alt": "Instagram",
+        "width": 64,
+        "height": 65
+      }
+    },
+    {
+      "id": "media.laptop",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/consultation.jpeg",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "laptop.webp",
+        "alt": "A laptop, an open notebook and a mug on a wooden desk",
+        "width": 900,
+        "height": 675
+      }
+    },
+    {
+      "id": "media.leaves",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/florals.jpeg",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "leaves.webp",
+        "alt": "Eucalyptus leaves in the corner of a pale backdrop",
+        "width": 1600,
+        "height": 1200
+      }
+    },
+    {
       "id": "media.natasha",
       "status": "in_review",
       "revision": 1,
@@ -113,6 +284,101 @@
         "alt": "Natasha Sudenis, smiling, in front of a beige backdrop",
         "width": 600,
         "height": 600
+      }
+    },
+    {
+      "id": "media.ocd-cycle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/OCDCycle.png",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "ocd-cycle.webp",
+        "alt": "The OCD cycle: an intrusive thought, urge or image leads to feelings of distress, anxiety, panic or disgust, then to a compulsion or ritual, then to relief, which is only temporary, and back to the intrusive thought.",
+        "width": 700,
+        "height": 613
+      }
+    },
+    {
+      "id": "media.path",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/trauma.jpeg",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "path.webp",
+        "alt": "A person walking up a hillside path toward the light",
+        "width": 900,
+        "height": 675
+      }
+    },
+    {
+      "id": "media.psychology-today",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/Verified_By_PT.png",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "psychology-today.png",
+        "alt": "Verified by Psychology Today",
+        "width": 240,
+        "height": 75
+      }
+    },
+    {
+      "id": "media.sitting",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/anxiety-photo.jpeg",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "sitting.webp",
+        "alt": "A woman sitting on the floor against a sofa, looking at her phone",
+        "width": 900,
+        "height": 600
+      }
+    },
+    {
+      "id": "media.vase",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e256:public/servicestree.jpeg",
+          "note": "Resized and re-encoded for the page budget",
+          "retrieved": "2026-11-28"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "vase.webp",
+        "alt": "A eucalyptus sprig in a glass vase against a pale wall",
+        "width": 1600,
+        "height": 1067
       }
     },
     {
