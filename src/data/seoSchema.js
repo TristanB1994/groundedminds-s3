@@ -5,6 +5,7 @@
  */
 
 const SITE = "https://www.groundedminds.ca";
+const ORG_ID = SITE + "/#practice";
 const PHONE = "+1-289-212-6486";
 const EMAIL = "hello@groundedminds.ca";
 
@@ -12,6 +13,7 @@ const EMAIL = "hello@groundedminds.ca";
 export const orgJsonLd = () => ({
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
+  "@id": ORG_ID,
   name: "Grounded Minds Therapy",
   url: SITE + "/",
   description:
@@ -38,10 +40,28 @@ export const orgJsonLd = () => ({
 export const personJsonLd = ({ name, jobTitle, url, description }) => ({
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": url + "#person",
   name,
   jobTitle,
   url,
   description,
+  memberOf: { "@id": ORG_ID },
+});
+
+/**
+ * Service node for a service page. `name` and `description` must mirror the
+ * page's own visible copy exactly (S5). The practice is its provider;
+ * areaServed matches the org node.
+ */
+export const serviceJsonLd = ({ name, description, url }) => ({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": url + "#service",
+  name,
+  description,
+  url,
+  provider: { "@id": ORG_ID },
+  areaServed: { "@type": "State", name: "Ontario" },
 });
 
 /**
@@ -52,6 +72,7 @@ export const personJsonLd = ({ name, jobTitle, url, description }) => ({
 export const faqJsonLd = (questions) => ({
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": SITE + "/faq/#faq",
   mainEntity: questions.map(({ q, a }) => ({
     "@type": "Question",
     name: q,

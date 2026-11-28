@@ -22,9 +22,9 @@ const Home = () => {
             {/* Main Content */}
             <section className="content hfit widemb">    
                 <div id="homer">           
-                    <p className="caps" id="stretchhome">
+                    <h1 className="caps" id="stretchhome">
                         let's break up with anxiety
-                    </p>
+                    </h1>
                     <p className="caps">               
                         let's break up with anxiety    
                     </p>

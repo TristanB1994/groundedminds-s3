@@ -38,7 +38,7 @@ const FAQ_QUESTIONS = [
     },
     {
         q: "Do you offer lower cost or \"sliding scale\" services?",
-        a: "The therapists at Grounded Minds are committed to offering therapy services that are accessible and affordable. We often offer \"sliding scale\" fees to help our clients access therapy. If this is something you're interested in, please contact us to see if any of our therapists have availability to offer a reduced fee.",
+        a: "The therapists at Grounded Minds are committed to offering therapy services that are accessible and affordable. We often offer \"sliding scale\" fees to help our clients access therapy. If this is something you're interested in, please contact us to see if any of our therapists have availability to offer a reduced fee. Have a question that's not answered here? Let's chat.",
     },
 ];
 

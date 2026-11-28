@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { orgJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, serviceJsonLd } from '../../src/data/seoSchema';
 
 const ServicesTrauma = () => {
     const bannerLabel = "Trauma Therapy";
@@ -16,13 +16,13 @@ const ServicesTrauma = () => {
                 imageAlt={descriptionString}
                 imageWidth={2048}
                 imageHeight={1536}
-                jsonLd={orgJsonLd()}
+                jsonLd={[orgJsonLd(), serviceJsonLd({ name: "Therapy for Trauma and PTSD", description: descriptionString, url: "https://www.groundedminds.ca/services/trauma/" })]}
             />
             <section className="content">
-                <p className="pb10 aaa">
+                <h2 className="pb10 aaa">
                     <br />Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.
                     <br /><br />
-                </p>
+                </h2>
                 <div className="serviceimg" id="serviceupperanxiety">
                     <img alt="Online therapy setting" src="/traumapic.jpeg" />
                 </div>
