@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { orgJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, serviceJsonLd } from '../../src/data/seoSchema';
 import TeamMember from '../../src/components/TeamMember';
 import teamMembers from '../../src/data/teamMembers';
 
@@ -18,7 +18,15 @@ const ServicesIndividualTherapy = () => {
                 imageAlt={descriptionString}
                 imageWidth={8192}
                 imageHeight={5464}
-                jsonLd={orgJsonLd()}
+                jsonLd={[
+                    orgJsonLd(),
+                    serviceJsonLd({
+                        id: "service",
+                        name: titleString.split(" | ")[0],
+                        description: descriptionString,
+                        url: "https://www.groundedminds.ca/services/individual-therapy/",
+                    }),
+                ]}
             />
             <section className="content">        
                 <div className="sidesplt">            
@@ -47,9 +55,9 @@ const ServicesIndividualTherapy = () => {
                         <br/><br/>        
                     </div>
                     <div>      
-                        <p className="question">   
+                        <h2 className="question">   
                             Our Team           
-                        </p>
+                        </h2>
                     </div>
                 </div>
             </section>
