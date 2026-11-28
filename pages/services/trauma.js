@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { orgJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, serviceJsonLd } from '../../src/data/seoSchema';
 
 const ServicesTrauma = () => {
     const bannerLabel = "Trauma Therapy";
@@ -17,6 +17,9 @@ const ServicesTrauma = () => {
                 imageWidth={2048}
                 imageHeight={1536}
                 jsonLd={orgJsonLd()}
+                jsonLd={[orgJsonLd(), serviceJsonLd({ url: "https://www.groundedminds.ca/services/trauma/", name: titleString, description: descriptionString })]}
+
+                route="/services/trauma"
             />
             <section className="content">
                 <p className="pb10 aaa">

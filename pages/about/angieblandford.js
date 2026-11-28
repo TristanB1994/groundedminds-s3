@@ -17,6 +17,8 @@ const AboutAngieBlandford = () => {
                 imageWidth={886}
                 imageHeight={887}
                 jsonLd={personJsonLd({"name": "Angie Blandford", "jobTitle": "Registered Social Worker (MSW, RSW), Founder of Grounded Minds", "url": "https://www.groundedminds.ca/about/angieblandford/", "description": "Angie Blandford is a Registered Social Worker who specializes in anxiety disorders, OCD and PTSD."})}
+
+                route="/about/angieblandford"
             />
             <div>
                 <h2 className="question">Angie Blandford</h2>

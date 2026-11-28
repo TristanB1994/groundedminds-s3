@@ -24,6 +24,8 @@ const About = () => {
                 image="https://www.groundedminds.ca/homepage.jpeg"
                 imageAlt={descriptionString}
                 jsonLd={orgJsonLd()}
+
+                route="/about"
                 imageWidth={3500}
                 imageHeight={2333}
             />

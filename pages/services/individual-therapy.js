@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { orgJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, serviceJsonLd } from '../../src/data/seoSchema';
 import TeamMember from '../../src/components/TeamMember';
 import teamMembers from '../../src/data/teamMembers';
 
@@ -19,6 +19,9 @@ const ServicesIndividualTherapy = () => {
                 imageWidth={8192}
                 imageHeight={5464}
                 jsonLd={orgJsonLd()}
+                jsonLd={[orgJsonLd(), serviceJsonLd({ url: "https://www.groundedminds.ca/services/individual-therapy/", name: titleString, description: descriptionString })]}
+
+                route="/services/individual-therapy"
             />
             <section className="content">        
                 <div className="sidesplt">            

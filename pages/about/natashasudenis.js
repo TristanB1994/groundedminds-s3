@@ -17,6 +17,8 @@ const AboutNatashaSudenis = () => {
                 imageWidth={1024}
                 imageHeight={1024}
                 jsonLd={personJsonLd({"name": "Natasha Sudenis", "jobTitle": "Registered Psychotherapist (Qualifying), MA", "url": "https://www.groundedminds.ca/about/natashasudenis/", "description": "Natasha Sudenis is a Registered Social Worker who specializes in OCD, anxiety disorders, eating disorders, perfectionism, chronic illness."})}
+
+                route="/about/natashasudenis"
             />
             <div>
                 <h2 className="question">Natasha Sudenis</h2>

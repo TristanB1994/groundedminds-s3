@@ -57,6 +57,8 @@ const FAQ = () => {
           imageWidth={4608}
           imageHeight={3456}
           jsonLd={[orgJsonLd(), faqJsonLd(FAQ_QUESTIONS)]}
+
+          route="/faq"
         />
         <section className="content">
             <h2 className="question">

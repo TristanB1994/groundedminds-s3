@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../../src/components/SEO';
-import { orgJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, serviceJsonLd } from '../../src/data/seoSchema';
 
 const ServicesOcd = () => {
     const bannerLabel = "OCD";
@@ -17,6 +17,9 @@ const ServicesOcd = () => {
                 imageWidth={5345}
                 imageHeight={3563}
                 jsonLd={orgJsonLd()}
+                jsonLd={[orgJsonLd(), serviceJsonLd({ url: "https://www.groundedminds.ca/services/ocd/", name: titleString, description: descriptionString })]}
+
+                route="/services/ocd"
             />
             <section className="content">
                 <div id="consult">
