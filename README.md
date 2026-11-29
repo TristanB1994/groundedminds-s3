@@ -1,3 +1,5 @@
+> The development site is now built with sitekit from `site/`. See [docs/sitekit.md](docs/sitekit.md).
+
 Grounded Minds
 
 Grounded Minds is a therapy-focused web application designed to provide users with resources, tools, and interactive features to support mental well-being. The project is built with modern web technologies and is containerized for ease of deployment and scalability.

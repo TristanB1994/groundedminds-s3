@@ -1,0 +1,55 @@
+{
+  "schema": "sitekit.brief/1",
+  "site_id": "groundedminds",
+  "business_record": "business",
+  "audience": [
+    "People in Ontario looking for therapy for anxiety, OCD or PTSD",
+    "Therapists seeking clinical consultation"
+  ],
+  "objectives": [
+    {
+      "id": "enquiries",
+      "statement": "Visitors get in touch or book a consultation",
+      "measure": "Consultation bookings in Jane"
+    }
+  ],
+  "scope": [
+    "Informational website",
+    "Booking happens in Jane, outside this site"
+  ],
+  "restrictions": [
+    "Keep the crisis-service disclaimer on the home page and the crisis lines on the resources page"
+  ],
+  "required_routes": [
+    "/",
+    "/about/",
+    "/about/angieblandford/",
+    "/about/daniellekirshenbaum/",
+    "/about/natashasudenis/",
+    "/services/",
+    "/services/individual-therapy/",
+    "/services/ocd/",
+    "/services/anxiety/",
+    "/services/trauma/",
+    "/services/consultation/",
+    "/faq/",
+    "/resources/",
+    "/contact/"
+  ],
+  "acceptance": {
+    "additional_required_checks": [],
+    "max_page_bytes": 5000000,
+    "require_source_for": [
+      "business",
+      "person",
+      "faq",
+      "copy"
+    ],
+    "forbidden_phrases": []
+  },
+  "rule_packs": [],
+  "owners": {
+    "content": "Grounded Minds",
+    "release": "TristanB1994"
+  }
+}

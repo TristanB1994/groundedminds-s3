@@ -1,0 +1,6 @@
+{
+  "schema": "sitekit.runtime/1",
+  "base_url": "https://www.groundedminds.ca",
+  "language": "en",
+  "rendering": "static"
+}

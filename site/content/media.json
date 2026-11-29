@@ -1,0 +1,753 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "media.aboutmidbanner",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "aboutmidbanner.jpg",
+        "alt": "Two people holding mugs across a table",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.aboutmidbanner.19",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/index.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "aboutmidbanner.jpg",
+        "alt": "Online therapy setting",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.aboutmidbanner.26",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/ocd.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "aboutmidbanner.jpg",
+        "alt": "Our therapists are OCD experts. We offer Exposure and Response Prevention (ERP), Acceptance and Commitment Therapy (ACT) and Inference-Based Cognitive Behavioural Therapy (I-CBT).",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.ang-thumbnail",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "ang_thumbnail.jpeg",
+        "alt": "angie blandford therapist",
+        "width": 732,
+        "height": 732
+      }
+    },
+    {
+      "id": "media.anx-vs-anxd",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/anxiety.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "anx_vs_anxd.png",
+        "alt": "Online therapy setting",
+        "width": 1134,
+        "height": 1130
+      }
+    },
+    {
+      "id": "media.anxiety-photo",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/ocd.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "anxiety-photo.jpeg",
+        "alt": "Online therapy setting",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.anxiety-photo.30",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/anxiety.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "anxiety-photo.jpeg",
+        "alt": "Discover relief from anxiety with Grounded Minds. Our therapists can help you learn how to manage and overcome anxiety.",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.bannertop",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "bannertop.jpeg",
+        "alt": "Close view of eucalyptus leaves",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.consult",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/ocd.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "consult.jpeg",
+        "alt": "A sitting room with a dark sofa and dried grasses",
+        "width": 1920,
+        "height": 1108
+      }
+    },
+    {
+      "id": "media.consultation",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/consultation.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "consultation.jpeg",
+        "alt": "Online therapy setting",
+        "width": 2000,
+        "height": 1500
+      }
+    },
+    {
+      "id": "media.consultation.36",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/faq.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "consultation.jpeg",
+        "alt": "Discover answers to commonly asked questions. Have a question that's not answered here? Reach out today.",
+        "width": 2000,
+        "height": 1500
+      }
+    },
+    {
+      "id": "media.contact-banner",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/anxiety.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "contact_banner.jpg",
+        "alt": "Online therapy setting",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.contact-banner.38",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/contact.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "contact_banner.jpg",
+        "alt": "A white mug reading Begin on a wooden table",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.contact-banner.39",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/contact.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "contact_banner.jpg",
+        "alt": "Get in touch to schedule a free consultation call, book a therapy session, or ask any  questions you might have. We'd love to hear from you!",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.eucs",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/resources.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "eucs.jpeg",
+        "alt": "Explore free services and affordable therapy options. Get support from Canadian helplines and access mental health services. Your mental well-being matters.",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.faqspic",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/anxiety.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "faqspic.jpeg",
+        "alt": "Online therapy setting",
+        "width": 2000,
+        "height": 1499
+      }
+    },
+    {
+      "id": "media.fb-icon",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 src/components/NavBar.jsx, src/components/Footer.jsx"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "FB-icon.png",
+        "alt": "facebook logo",
+        "width": 1101,
+        "height": 1101
+      }
+    },
+    {
+      "id": "media.floral",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "floral.jpeg",
+        "alt": "Eucalyptus branches in a clear glass vase",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.florals",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "florals.jpeg",
+        "alt": "Eucalyptus leaves against a white wall",
+        "width": 2000,
+        "height": 1500
+      }
+    },
+    {
+      "id": "media.headshotdanielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "headshotdanielle.png",
+        "alt": "Therapist picture",
+        "width": 1590,
+        "height": 1044
+      }
+    },
+    {
+      "id": "media.headshotdanielle.16",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about/daniellekirshenbaum.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "headshotdanielle.png",
+        "alt": "Danielle Kirshenbaum, therapist specialized in anxiety, OCD, Perinatal mental health and psychosis.",
+        "width": 1590,
+        "height": 1044
+      }
+    },
+    {
+      "id": "media.homepage",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/index.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "homepage.jpeg",
+        "alt": "A white desk and chair against a white wall",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.homepage.14",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "homepage.jpeg",
+        "alt": "Our team specializes in supporting individuals with obsessive-compulsive disorder and anxiety disorders. With extensive training and experience, we welcome the opportunity to work with you.",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.homepage.35",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/consultation.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "homepage.jpeg",
+        "alt": "Grounded Minds offers clinical consultation to fellow therapists. There is a growing need for clinicians with expertise in OCD and anxiety disorders. We are passionate about supporting you in doing this important work.",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.homepagepic",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/index.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "homepagepic.jpeg",
+        "alt": "Pink flowers against a pale sky",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.homepg",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/index.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "homepg.jpeg",
+        "alt": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.insta-icon",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 src/components/NavBar.jsx, src/components/Footer.jsx"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "Insta-icon.png",
+        "alt": "instagram logo",
+        "width": 374,
+        "height": 381
+      }
+    },
+    {
+      "id": "media.natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "natasha.jpeg",
+        "alt": "Therapist picture",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "id": "media.natasha-sudenis-team-page",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "natasha_sudenis_team_page.jpeg",
+        "alt": "natasha sudenis therapist",
+        "width": 692,
+        "height": 686
+      }
+    },
+    {
+      "id": "media.natasha-sudenis-team-page.21",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/individual-therapy.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "natasha_sudenis_team_page.jpeg",
+        "alt": "Natasha Sudenis therapist",
+        "width": 692,
+        "height": 686
+      }
+    },
+    {
+      "id": "media.natasha.17",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about/natashasudenis.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "natasha.jpeg",
+        "alt": "Natasha Sudenis therapist specialized in anxiety, OCD, PTSD, eating disorders and borderline personality disorder",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "id": "media.ocdcycle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/ocd.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "OCDCycle.png",
+        "alt": "Online therapy setting",
+        "width": 1138,
+        "height": 996
+      }
+    },
+    {
+      "id": "media.portrait",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "portrait.jpeg",
+        "alt": "Therapist picture",
+        "width": 886,
+        "height": 887
+      }
+    },
+    {
+      "id": "media.portrait.15",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about/angieblandford.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "portrait.jpeg",
+        "alt": "Angie Blandford OCD, PTSD and anxiety Specialist",
+        "width": 886,
+        "height": 887
+      }
+    },
+    {
+      "id": "media.servicestree",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/index.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "servicestree.jpeg",
+        "alt": "Eucalyptus stems in a glass bottle",
+        "width": 2000,
+        "height": 1333
+      }
+    },
+    {
+      "id": "media.thumbnaildk",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "thumbnaildk.png",
+        "alt": "danielle Kirshenbaum therapist",
+        "width": 738,
+        "height": 734
+      }
+    },
+    {
+      "id": "media.tictok-icon",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 src/components/NavBar.jsx, src/components/Footer.jsx"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "TicTok-icon.png",
+        "alt": "TikTok Icon",
+        "width": 38,
+        "height": 38
+      }
+    },
+    {
+      "id": "media.trauma",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/trauma.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "trauma.jpeg",
+        "alt": "Online therapy setting",
+        "width": 2000,
+        "height": 1500
+      }
+    },
+    {
+      "id": "media.trauma.33",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/trauma.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "trauma.jpeg",
+        "alt": "Are you struggling to regain your life after a traumatic event? Therapy can help you process trauma, get un-stuck and move forward.",
+        "width": 2000,
+        "height": 1500
+      }
+    },
+    {
+      "id": "media.traumapic",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/trauma.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "traumapic.jpeg",
+        "alt": "Online therapy setting",
+        "width": 2000,
+        "height": 1305
+      }
+    },
+    {
+      "id": "media.verified-by-pt",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 src/components/NavBar.jsx, src/components/Footer.jsx"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "Verified_By_PT.png",
+        "alt": "Verified by Psychology Today",
+        "width": 1777,
+        "height": 559
+      }
+    },
+    {
+      "id": "media.virtualtherapy",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/index.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "virtualtherapy.jpeg",
+        "alt": "Online therapy setting",
+        "width": 2000,
+        "height": 1334
+      }
+    },
+    {
+      "id": "media.virtualtherapy.20",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/index.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "virtualtherapy.jpeg",
+        "alt": "Grounded Minds offers virtual counselling and consultation services to individuals across Ontario. We combine compassionate talk therapy with skills-based techniques to support people with anxiety, OCD and PTSD.",
+        "width": 2000,
+        "height": 1334
+      }
+    },
+    {
+      "id": "media.virtualtherapy.22",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/individual-therapy.js"
+        }
+      ],
+      "data": {
+        "kind": "media",
+        "file": "virtualtherapy.jpeg",
+        "alt": "Our therapists are passionate about supporting adults with anxiety disorders, OCD, and other mental health concerns. Together, we will explore your concerns, address your symptoms, and help you find a way forward.",
+        "width": 2000,
+        "height": 1334
+      }
+    }
+  ]
+}
