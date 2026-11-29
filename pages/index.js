@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../src/components/SEO';
-import { orgJsonLd } from '../src/data/seoSchema';
+import { orgJsonLd, websiteJsonLd } from '../src/data/seoSchema';
 import Link from 'next/link';
 
 const Home = () => {
@@ -16,7 +16,7 @@ const Home = () => {
                 imageAlt={descriptionString}
                 imageWidth={6000}
                 imageHeight={4000}
-                jsonLd={orgJsonLd()}
+                jsonLd={[orgJsonLd(), websiteJsonLd()]}
             />
             
             {/* Main Content */}

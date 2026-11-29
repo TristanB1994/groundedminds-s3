@@ -1,6 +1,7 @@
 import React from 'react';
 import Head from 'next/head';
 import Link from 'next/link';
+import { orgJsonLd, websiteJsonLd } from '../../src/data/seoSchema';
 
 const ServicesAll = () => {
     const bannerLabel = "Services";
@@ -24,34 +25,19 @@ const ServicesAll = () => {
                 <meta property="og:image:width" content="8192" />
                 <script
                     type="application/ld+json"
-                    dangerouslySetInnerHTML={{ __html: JSON.stringify({
-                        "@context": "https://schema.org",
-                        "@type": "MedicalBusiness",
-                        name: "Grounded Minds Therapy",
-                        url: "https://www.groundedminds.ca/",
-                        description: descriptionString,
-                        telephone: "+1-289-212-6486",
-                        email: "hello@groundedminds.ca",
-                        address: {
-                            "@type": "PostalAddress",
-                            addressCountry: "CA",
-                            addressRegion: "ON",
-                            addressLocality: "Orillia",
-                        },
-                        areaServed: { "@type": "State", name: "Ontario" },
-                        sameAs: [
-                            "https://www.instagram.com/groundedmindstherapy/",
-                            "https://www.facebook.com/groundedmindstherapy",
-                        ],
-                    }) }}
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd()) }}
+                />
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd()) }}
                 />
             </Head>
             <section className="content">        
-                <p className="pb40 pt20" id="servicetag">       
+                <h1 className="pb40 pt20" id="servicetag">       
                     Grounded Minds offers virtual counselling and psychotherapy services to individuals across Ontario.      
                     <br/><br/> 
                     We combine compassionate talk therapy with skills-based techniques so that you feel understood, supported <i>and</i> equipped to manage life's ups and downs.          
-                </p>
+                </h1>
                 <div className="serviceimg" id="serviceuppertea">            
                     <img alt="Online therapy setting" src="/virtualtherapy.jpeg"/>    
                 </div>

@@ -1,6 +1,6 @@
 import React from 'react';
 import SEO from '../src/components/SEO';
-import { orgJsonLd } from '../src/data/seoSchema';
+import { orgJsonLd, websiteJsonLd } from "../src/data/seoSchema";
 
 const Contact = () => {
     const bannerText = "Get In Touch"
@@ -14,7 +14,7 @@ const Contact = () => {
                 description={descriptionString}
                 image="https://www.groundedminds.ca/contact_banner.jpg"
                 imageAlt={descriptionString}
-                jsonLd={orgJsonLd()}
+                jsonLd={[orgJsonLd(), websiteJsonLd()]}
                 imageWidth={2678}
                 imageHeight={1785}
             />
