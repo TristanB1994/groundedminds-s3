@@ -1,6 +1,7 @@
 import React from 'react';
 import Head from 'next/head';
 import { useRouter } from 'next/router';
+import { webPageJsonLd } from '../data/seoSchema';
 
 /**
  * SEO component for consistent metadata handling
@@ -28,7 +29,9 @@ const SEO = ({
   const router = useRouter();
   const fullPath = router.asPath;
   const canonicalUrl = `https://www.groundedminds.ca${fullPath}`;
-  const blocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+  // Every route carries a WebPage node on the entity graph (AEO identity).
+  const blocks = [webPageJsonLd({ name: title, url: canonicalUrl, description })];
+  if (jsonLd) blocks.push(...(Array.isArray(jsonLd) ? jsonLd : [jsonLd]));
 
   return (
     <Head>

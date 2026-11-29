@@ -8,10 +8,18 @@ const SITE = "https://www.groundedminds.ca";
 const PHONE = "+1-289-212-6486";
 const EMAIL = "hello@groundedminds.ca";
 
+/** Stable entity IDs for the graph (same node referenced from every route). */
+export const ENTITY_IDS = {
+  org: SITE + "/#organization",
+  faqPage: SITE + "/faq/#webpage",
+  faqSchema: SITE + "/faq/#faq",
+};
+
 /** Organization-level graph: practice entity + sameAs social profiles. */
 export const orgJsonLd = () => ({
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
+  "@id": ENTITY_IDS.org,
   name: "Grounded Minds Therapy",
   url: SITE + "/",
   description:
@@ -38,10 +46,41 @@ export const orgJsonLd = () => ({
 export const personJsonLd = ({ name, jobTitle, url, description }) => ({
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": url.replace(/\/?$/, "/") + "#person",
   name,
   jobTitle,
   url,
   description,
+  memberOf: { "@id": ENTITY_IDS.org },
+});
+
+/**
+ * WebPage node for a route. Strings mirror the page's own title/description.
+ * `about` optionally points at the entity the page is about (org or person).
+ */
+export const webPageJsonLd = ({ url, name, description, about }) => ({
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": url + "#webpage",
+  url,
+  name,
+  description,
+  ...(about ? { about: { "@id": about } } : {}),
+});
+
+/**
+ * Service node for a condition/service page. name and description must be
+ * copied verbatim from that page's own copy (S5).
+ */
+export const serviceJsonLd = ({ url, name, description }) => ({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": url + "#service",
+  url,
+  name,
+  description,
+  provider: { "@id": ENTITY_IDS.org },
+  areaServed: { "@type": "State", name: "Ontario" },
 });
 
 /**
@@ -52,6 +91,8 @@ export const personJsonLd = ({ name, jobTitle, url, description }) => ({
 export const faqJsonLd = (questions) => ({
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": ENTITY_IDS.faqSchema,
+  url: SITE + "/faq/",
   mainEntity: questions.map(({ q, a }) => ({
     "@type": "Question",
     name: q,
