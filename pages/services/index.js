@@ -1,5 +1,6 @@
 import React from 'react';
 import Head from 'next/head';
+import { webPageJsonLd } from '../../src/data/seoSchema';
 import Link from 'next/link';
 
 const ServicesAll = () => {
@@ -44,6 +45,10 @@ const ServicesAll = () => {
                             "https://www.facebook.com/groundedmindstherapy",
                         ],
                     }) }}
+                />
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd({ name: titleString, url: 'https://www.groundedminds.ca/services/', description: descriptionString })) }}
                 />
             </Head>
             <section className="content">        

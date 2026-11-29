@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import SEO from '../../src/components/SEO';
-import { orgJsonLd } from '../../src/data/seoSchema';
+import { orgJsonLd, serviceJsonLd } from '../../src/data/seoSchema';
 
 const ServicesClinicalConsult = () => {
     const bannerLabel = "Consultation";
@@ -22,7 +22,7 @@ const ServicesClinicalConsult = () => {
                 imageAlt={descriptionString}
                 imageWidth={3500}
                 imageHeight={2333}
-                jsonLd={orgJsonLd()}
+                jsonLd={[serviceJsonLd({ name: titleString, url: 'https://www.groundedminds.ca/services/consultation/', description: descriptionString }), orgJsonLd()]}
             />
             <div>
                 {/* <!-- Jump Angie's Picture to Angie's title -->  */}
