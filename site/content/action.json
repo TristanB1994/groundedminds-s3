@@ -1,0 +1,773 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "action.about.angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book with Angie",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/1",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.about.book",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book a Therapy Session",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.about.danielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book with Danielle",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/6",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.about.meet-angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet Angie",
+        "target": {
+          "to": "page",
+          "page": "about",
+          "section": "angie"
+        }
+      }
+    },
+    {
+      "id": "action.about.meet-danielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet Danielle",
+        "target": {
+          "to": "page",
+          "page": "about",
+          "section": "danielle"
+        }
+      }
+    },
+    {
+      "id": "action.about.meet-natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet Natasha",
+        "target": {
+          "to": "page",
+          "page": "about",
+          "section": "natasha"
+        }
+      }
+    },
+    {
+      "id": "action.about.natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book with Natasha",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/11",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.angie.book",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about/angieblandford.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book with Angie",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/1",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.anxiety.call",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/anxiety.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "BOOK A FREE CONSULTATION CALL",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.anxiety.start",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/anxiety.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "GET STARTED TODAY",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.consultation.bio",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/consultation.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "View Angie's Bio",
+        "target": {
+          "to": "page",
+          "page": "consultation",
+          "section": "angie"
+        }
+      }
+    },
+    {
+      "id": "action.consultation.book",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/consultation.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "BOOK WITH ANGIE",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/1",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.contact.booking",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/contact.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Online Booking",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.danielle.book",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about/daniellekirshenbaum.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book with Danielle",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/6",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.faq.touch",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/faq.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Get in Touch",
+        "target": {
+          "to": "page",
+          "page": "contact"
+        }
+      }
+    },
+    {
+      "id": "action.footer.facebook",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 src/components/NavBar.jsx, src/components/Footer.jsx"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "groundedmindstherapy",
+        "target": {
+          "to": "external",
+          "url": "https://www.facebook.com/groundedmindstherapy",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.footer.instagram",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 src/components/NavBar.jsx, src/components/Footer.jsx"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "groundedmindstherapy",
+        "target": {
+          "to": "external",
+          "url": "https://www.instagram.com/groundedmindstherapy/",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.get-in-touch.home",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/index.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Get In Touch",
+        "target": {
+          "to": "page",
+          "page": "contact"
+        }
+      }
+    },
+    {
+      "id": "action.header.book",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 src/components/NavBar.jsx, src/components/Footer.jsx"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book Now",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.header.facebook",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 src/components/NavBar.jsx, src/components/Footer.jsx"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Facebook",
+        "target": {
+          "to": "external",
+          "url": "https://www.facebook.com/groundedmindstherapy",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.header.instagram",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 src/components/NavBar.jsx, src/components/Footer.jsx"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "@groundedmindstherapy",
+        "target": {
+          "to": "external",
+          "url": "https://www.instagram.com/groundedmindstherapy/",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.header.tiktok",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 src/components/NavBar.jsx, src/components/Footer.jsx"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "TikTok",
+        "target": {
+          "to": "external",
+          "url": "https://www.tiktok.com/@groundedmindstherapy",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.home.consult",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/index.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Schedule a Complimentary Consultation",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.home.faq",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/index.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Learn more",
+        "target": {
+          "to": "page",
+          "page": "faq"
+        }
+      }
+    },
+    {
+      "id": "action.home.services",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/index.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Virtual Therapy for Anxiety + OCD",
+        "target": {
+          "to": "page",
+          "page": "services"
+        }
+      }
+    },
+    {
+      "id": "action.home.team",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/index.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet our team",
+        "target": {
+          "to": "page",
+          "page": "about"
+        }
+      }
+    },
+    {
+      "id": "action.home.virtual",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/index.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Virtual Therapy",
+        "target": {
+          "to": "page",
+          "page": "services"
+        }
+      }
+    },
+    {
+      "id": "action.llms.booking",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 public/llms.txt"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Booking",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.natasha.book",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about/natashasudenis.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Book with Natasha",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/#/staff_member/11",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.ocd.call",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/ocd.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "BOOK A FREE CONSULTATION CALL",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.ocd.ready",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/ocd.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "I'm Ready, Let's Get Started",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.resources.touch",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/resources.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Get in Touch",
+        "target": {
+          "to": "page",
+          "page": "contact"
+        }
+      }
+    },
+    {
+      "id": "action.services.book",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/index.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "BOOK AN APPOINTMENT",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.services.call",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/index.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "BOOK A CONSULTATION CALL",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.therapy.consult",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/individual-therapy.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Schedule a Free Consultation Call",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.therapy.meet-angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/individual-therapy.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet Angie",
+        "target": {
+          "to": "page",
+          "page": "angie"
+        }
+      }
+    },
+    {
+      "id": "action.therapy.meet-danielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/individual-therapy.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet Danielle",
+        "target": {
+          "to": "page",
+          "page": "danielle"
+        }
+      }
+    },
+    {
+      "id": "action.therapy.meet-natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/individual-therapy.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Meet Natasha",
+        "target": {
+          "to": "page",
+          "page": "natasha"
+        }
+      }
+    },
+    {
+      "id": "action.therapy.touch",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/individual-therapy.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "GET IN TOUCH",
+        "target": {
+          "to": "page",
+          "page": "contact"
+        }
+      }
+    },
+    {
+      "id": "action.trauma.book",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/trauma.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "ONLINE BOOKING",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/",
+          "new_tab": true
+        }
+      }
+    },
+    {
+      "id": "action.trauma.help",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/services/trauma.js"
+        }
+      ],
+      "data": {
+        "kind": "action",
+        "label": "Sound familiar? We can help.",
+        "target": {
+          "to": "external",
+          "url": "https://groundedmindstherapy.janeapp.com/",
+          "new_tab": true
+        }
+      }
+    }
+  ]
+}

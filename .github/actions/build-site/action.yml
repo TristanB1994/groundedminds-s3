@@ -1,0 +1,66 @@
+name: Build site
+description: Install the pinned sitekit, render site/ and check it in a browser
+
+inputs:
+  sitekit-token:
+    description: Token that can read rootstack-ai/sitekit
+    required: true
+
+outputs:
+  directory:
+    description: Rendered and checked files, ready to upload
+    value: ${{ steps.render.outputs.directory }}
+
+runs:
+  using: composite
+  steps:
+    - name: Require sitekit access
+      shell: bash
+      env:
+        SITEKIT_TOKEN: ${{ inputs.sitekit-token }}
+      run: |
+        if [ -z "$SITEKIT_TOKEN" ]; then
+          echo "::error::Repository secret SITEKIT_TOKEN is not set. See docs/sitekit.md."
+          exit 1
+        fi
+
+    - name: Fetch sitekit
+      uses: actions/checkout@v4
+      with:
+        repository: rootstack-ai/sitekit
+        # The pinned library version. Change it here only.
+        ref: 839ffca6a4c13a5b246896e225b9a71baedc4bd4
+        token: ${{ inputs.sitekit-token }}
+        path: .sitekit-src
+        persist-credentials: false
+
+    - uses: dtolnay/rust-toolchain@master
+      with:
+        toolchain: "1.97.0"
+
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+
+    - name: Install sitekit and the browser checker
+      shell: bash
+      run: |
+        cargo install --locked --path .sitekit-src/crates/cli
+        python -m pip install playwright==1.63.0
+        python -m playwright install --with-deps chromium
+
+    - name: Render and check
+      id: render
+      shell: bash
+      run: |
+        out="$RUNNER_TEMP/site-public"
+        evidence="$RUNNER_TEMP/browser.json"
+        report="$RUNNER_TEMP/report.json"
+        sitekit build site --out "$out"
+        python .sitekit-src/tools/browser_check.py "$out" --evidence "$evidence" --channel chromium
+        # --preview allows content that is not yet approved. Never use it for production.
+        if ! sitekit evaluate site --browser-evidence "$evidence" --preview > "$report"; then
+          cat "$report"
+          exit 1
+        fi
+        echo "directory=$out" >> "$GITHUB_OUTPUT"

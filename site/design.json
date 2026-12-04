@@ -1,0 +1,49 @@
+{
+  "schema": "sitekit.design/1",
+  "name": "Grounded Minds",
+  "colors": {
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#000000",
+    "text_muted": "#333333",
+    "accent": "#bed6b3",
+    "on_accent": "#000000",
+    "link": "#000000",
+    "border": "#bed6b3",
+    "focus": "#3f6132",
+    "highlight": "#4f6f40"
+  },
+  "typography": {
+    "body": [
+      "Open Sans"
+    ],
+    "heading": [
+      "Open Sans"
+    ],
+    "display": [
+      "Petit Formal Script"
+    ],
+    "faces": [
+      {
+        "family": "Petit Formal Script",
+        "file": "fonts/petit-formal-script-400.woff2",
+        "weight": 400
+      }
+    ],
+    "base_px": 16
+  },
+  "shape": {
+    "radius_px": 0,
+    "space_px": 8,
+    "content_width_rem": 62
+  },
+  "style": {
+    "align": "center",
+    "heading_case": "upper",
+    "label_case": "upper",
+    "tracking": "wide",
+    "plain_lists": true,
+    "heading_rule": true,
+    "open_sections": true
+  }
+}

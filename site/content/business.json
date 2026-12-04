@@ -1,0 +1,39 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "business",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 src/data/seoSchema.js, src/components/Footer.jsx"
+        }
+      ],
+      "data": {
+        "kind": "business",
+        "name": "Grounded Minds Therapy",
+        "summary": "Virtual therapy for adults across Ontario. Treatment for anxiety, OCD and PTSD.",
+        "email": "hello@groundedminds.ca",
+        "phone": "289-212-6486",
+        "address": {
+          "attention": "Angie Blandford",
+          "street": "PO BOX 99900 QF 685 798",
+          "line2": "STN MAIN",
+          "locality": "Orillia",
+          "region": "ON",
+          "postal_code": "L3V 0G1",
+          "country": "Canada"
+        },
+        "hours": [],
+        "schema_type": "MedicalBusiness",
+        "phone_international": "+1-289-212-6486",
+        "area_served": "Ontario",
+        "same_as": [
+          "https://www.instagram.com/groundedmindstherapy/",
+          "https://www.facebook.com/groundedmindstherapy"
+        ]
+      }
+    }
+  ]
+}

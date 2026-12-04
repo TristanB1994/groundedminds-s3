@@ -1,0 +1,62 @@
+{
+  "schema": "sitekit.content/1",
+  "records": [
+    {
+      "id": "person.angie",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about/angieblandford.js"
+        }
+      ],
+      "data": {
+        "kind": "person",
+        "name": "Angie Blandford",
+        "role": "MSW, RSW | Founder of Grounded Minds",
+        "pronouns": "pronouns: she/her",
+        "photo": "media.portrait",
+        "job_title": "Registered Social Worker (MSW, RSW), Founder of Grounded Minds",
+        "credentials": []
+      }
+    },
+    {
+      "id": "person.danielle",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about/daniellekirshenbaum.js"
+        }
+      ],
+      "data": {
+        "kind": "person",
+        "name": "Danielle Kirshenbaum",
+        "role": "MSW, RSW | Psychotherapist",
+        "pronouns": "pronouns: she/her",
+        "photo": "media.headshotdanielle",
+        "job_title": "Registered Social Worker (MSW, RSW), Psychotherapist",
+        "credentials": []
+      }
+    },
+    {
+      "id": "person.natasha",
+      "status": "in_review",
+      "revision": 1,
+      "sources": [
+        {
+          "reference": "TristanB1994/groundedminds-s3@1d2e2568 pages/about/natashasudenis.js"
+        }
+      ],
+      "data": {
+        "kind": "person",
+        "name": "Natasha Sudenis",
+        "role": "MA | Registered Psychotherapist (Qualifying)",
+        "pronouns": "pronouns: she/her",
+        "photo": "media.natasha",
+        "job_title": "Registered Psychotherapist (Qualifying), MA",
+        "credentials": []
+      }
+    }
+  ]
+}

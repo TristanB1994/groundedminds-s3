@@ -50,3 +50,6 @@ dist/
 
 .next
 out
+
+# sitekit source fetched by the build action
+.sitekit-src/
