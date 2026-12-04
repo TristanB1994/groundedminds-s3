@@ -44,5 +44,13 @@ module "route53" {
   cloudfront_domain_name = module.cloudfront.cloudfront_domain_name
   cloudfront_zone_id     = "Z2FDTNDATAQYW2"
   # txt_records            = module.acm.txt_records
+  txt_records = {
+    # Gandi email verification record
+    mailsa = {
+      name  = "mailsa"
+      ttl   = 10800
+      value = "9f3f9d747b604bb96c655ff01d15c7e418be671c078461efc1db5ceb0ab105ad"
+    }
+  }
   tags                   = var.tags
 }

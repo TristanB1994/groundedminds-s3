@@ -24,9 +24,13 @@ variable "cloudfront_zone_id" {
 }
 
 variable "txt_records" {
-  description = "Map of TXT records for DNS validation."
-  type        = map(string)
-  default     = {}
+  description = "Map of TXT records to create in the zone (key = record label, use \"@\" for the apex)."
+  type = map(object({
+    name  = string
+    ttl   = optional(number, 300)
+    value = string
+  }))
+  default = {}
 }
 
 variable "tags" {
